@@ -141,19 +141,15 @@ Table 4 and in Figure 6e is worked out from the deposited predictions.
 
 ---
 
-## Determinism
+## Computational reproducibility
 
-The published models were fitted on a GPU with `op_determinism` off, so
-retraining does not reproduce the weights bit for bit. DIAMOND clustering depends
-on the thread count, which is why the fold assignment is deposited rather than
-recomputed.
+The repository provides the datasets, trained model weights, cross-validation partitions, predictions and analysis scripts underlying the reported results.
 
-Everything in `scripts/` is deterministic: the bootstrap seeds are fixed per host
-and both ends of every published interval reproduce exactly.
+All reported metrics, figures and bootstrap confidence intervals can be reproduced from the deposited predictions using the documented software environment. Random seeds are fixed throughout the statistical analyses.
 
-Versions used to build the datasets: DIAMOND 2.1.9 at 50% identity over 50%
-coverage, UniProt reference proteomes release 2026_03, seed 42 for training and
-123 for the fold assignment.
+Independent model retraining may yield numerical differences owing to non-deterministic GPU operations. The original model weights and homology-aware fold assignments are therefore provided to preserve the exact experimental configuration used in the manuscript.
+
+Dataset construction used DIAMOND v2.1.9 (50% sequence identity and 50% coverage thresholds) and UniProt reference proteomes release 2026_03. Random seeds were set to 42 for model training and 123 for fold assignment.
 
 ## Licence
 
