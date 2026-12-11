@@ -1,0 +1,9 @@
+method,precision,recall,f1,mcc,source
+iapred,0.713,0.817,0.762,0.453,Zai et al. 2025
+plgdl,0.8,0.84,0.82,0.6,Zai et al. 2025
+vaxi-dl,0.67,0.92,0.7,0.46,Zai et al. 2025
+vaxign,0.79,0.32,0.56,0.27,Zai et al. 2025
+vaxign-dl,0.73,0.83,0.74,0.49,Zai et al. 2025
+vaxign-ml,0.75,0.81,0.76,0.51,Zai et al. 2025
+vaxijen,0.68,0.69,0.66,0.32,Zai et al. 2025
+vaxijen3,0.71,0.78,0.71,0.42,Zai et al. 2025

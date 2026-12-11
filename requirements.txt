@@ -1,0 +1,12 @@
+# Para los scripts de scripts/, que son los que comprueban el manuscrito.
+# El entrenamiento (training/) tiene su propio entorno: requirements-training.txt.
+# La construccion del dataset (pipeline/) necesita ademas R, DIAMOND y SeqKit;
+# las versiones estan en el README.
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+matplotlib>=3.8
+scikit-learn>=1.5
+openpyxl>=3.1         # Source_Data.xlsx y los libros del corpus
+python-docx>=1.1      # solo para scripts/_extract_reported.py
+tensorflow>=2.19      # solo para scripts/13_transfer_predictions.py

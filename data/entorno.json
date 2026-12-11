@@ -1,0 +1,23 @@
+{
+  "python": "3.13.16",
+  "tensorflow": "2.21.0",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "scipy": "1.16.3",
+  "optuna": "5.0.0",
+  "seed": 42,
+  "op_determinism": false,
+  "gpu": [
+    "/physical_device:GPU:0"
+  ],
+  "gpu_details": [
+    {
+      "compute_capability": [
+        8,
+        9
+      ],
+      "device_name": "NVIDIA L4"
+    }
+  ]
+}

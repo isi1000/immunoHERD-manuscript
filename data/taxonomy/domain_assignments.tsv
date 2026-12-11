@@ -1,0 +1,654 @@
+organism	genus_original	domain_group	decided_by	records
+Human alphaherpesvirus 1		Viruses	named_virus	4
+Measles morbillivirus		Viruses	named_virus	4
+Anatid herpesvirus 1 Clone-03		Viruses	named_virus	2
+Hu/GII.4/RockvilleD1/US/2012		Viruses	named_virus	2
+Human betaherpesvirus 5		Viruses	named_virus	2
+ZIKV/H. sapiens/Brazil/SPH/2015		Viruses	named_virus	2
+Bat SARS-like coronavirus | Bat SARS-like coronavirus Rs4081		Viruses	named_virus	1
+Bat coronavirus RaTG13 | Bat SARS-like coronavirus Rs4081 | SARS coronavirus GZ50		Viruses	named_virus	1
+Human alphaherpesvirus 1 | Human alphaherpesvirus 1 strain F | Human alphaherpesvirus 1 strain KOS | Human herpesvirus 1 HE | Human herpesvirus 2 strain MS		Viruses	named_virus	1
+Human alphaherpesvirus 2		Viruses	named_virus	1
+Human alphaherpesvirus 3		Viruses	named_virus	1
+Human betaherpesvirus 5 strain PAN23 (Human cytomegalovirus (strain PAN23)) | Human betaherpesvirus 5 strain VR1814 (Human cytomegalovirus (strain VR1814)) | Human herpesvirus 5 strain AD169 | Human herpesvirus 5 strain Toledo | Human herpesvirus 5 TB40		Viruses	named_virus	1
+Human betaherpesvirus 5 | Human betaherpesvirus 5 strain VHL/E | Human herpesvirus 5 TB40		Viruses	named_virus	1
+Human betaherpesvirus 5 | Human betaherpesvirus 5 strain VR1814 (Human cytomegalovirus (strain VR1814))		Viruses	named_virus	1
+Human herpesvirus 4 (strain GD1)		Viruses	named_virus	1
+Human rotavirus (SEROTYPE 2 / STRAIN DS1) | Human rotavirus (SEROTYPE 2 / STRAIN HN126) | Human rotavirus (serotype 2 / strain RV-5) | Human rotavirus 4 strain Hochi | Human rotavirus G4 strain St. Thomas 3 | Human rotavirus G9 isolate F45 | Human rotavirus serotype 2 / strain 1076 | Human rotavirus strain KU | Human rotavirus strain P | Human rotavirus strain WA | Rotavirus G3 strain RV-3 | Rotavirus G9 | Simian rotavirus A/SA11 | Simian rotavirus A/SA11-both		Viruses	named_virus	1
+Human rotavirus A		Viruses	named_virus	1
+Porcine astrovirus 5 China/HNPDS-01-P10/2021		Viruses	named_virus	1
+SARS-CoV1		Viruses	named_virus	1
+ZIKV/H. sapiens/Brazil/BEH823339/2015		Viruses	named_virus	1
+ZIKV/H. sapiens/Suriname/Z1106033/2015		Viruses	named_virus	1
+human gammaherpesvirus 4 | Human herpesvirus 4 Akata | Human herpesvirus 4 strain B95-8		Viruses	named_virus	1
+Human herpesvirus 4 strain M81 (Epstein-Barr virus (strain M81))		Viruses	resolved_as_virus	4
+Borna disease virus Giessen strain He/80		Viruses	resolved_as_virus	2
+Hepatitis E virus SAR-55		Viruses	resolved_as_virus	2
+Cucumber mosaic virus (strain M2) | Cucumber mosaic virus (strain MY17) | Cucumber mosaic virus (strain Pepo) | Cucumber mosaic virus (strain Y)		Viruses	resolved_as_virus	1
+H5N1 subtype | H5N1 subtype Influenza A/chicken/Egypt/CL-61/2007 | Influenza A virus | Influenza A virus (A/Adachi/2/1957(H2N2)) | Influenza A virus (A/Aichi/2/1968(H3N2)) | Influenza A virus (A/Anhui/1/2005(H5N1)) | Influenza A virus (A/Bangkok/1/1979(H3N2)) | Influenza A virus (A/bar-headed goose/Qinghai/1A/2005(H5N1)) | Influenza A virus (A/Bar-headed Goose/Qinghai/59/05(H5N1)) | Influenza A virus (A/Brisbane/59/2007(H1N1)) | Influenza A virus (A/California/07/2009(H1N1)) | Influenza A virus (A/Castilla La Mancha/4430/2009(H1N1)) | Influenza A virus (A/Castilla La Mancha/5911/2009(H1N1)) | Influenza A virus (A/chicken/Anhui/1/2008(H9N2)) | Influenza A virus (A/chicken/Henan/12/2004(H5N1)) | Influenza A virus (A/chicken/Huadong/4/2008(H5N1)) | Influenza A virus (A/chicken/Italy/9097/1997(H5N9)) | Influenza A virus (A/chicken/Jiangsu/NTTZ/2013(H9N2)) | Influenza A virus (A/chicken/Jiangsu/W1-8/2015(H7N9)) | Influenza A virus (A/chicken/Jiangsu/x1/2004(H9N2)) | Influenza A virus (A/chicken/Jiangsu/YZ4/2012(H9N2)) | Influenza A virus (A/chicken/Jiangyin/JY010220/2019(H9N2)) | Influenza A virus (A/chicken/Jiangyin/JY020616/2019(H9N2)) | Influenza A virus (A/chicken/Jiangyin/JY040218/2019(H9N2)) | Influenza A virus (A/chicken/Jiangyin/JY110318/2018(H9N2)) | Influenza A virus (A/chicken/Jiangyin/JY110712/2018(H9N2)) | Influenza A virus (A/chicken/Jiangyin/JY120118/2018(H9N2)) | Influenza A virus (A/chicken/Jiangyin/JY120205/2018(H9N2)) | Influenza A virus (A/chicken/Jiangyin/JYC090408/2019(H9N2)) | Influenza A virus (A/chicken/Jiangyin/JYC090412/2019(H9N2)) | Influenza A virus (A/chicken/Miaoli/2896/2000(H6N1)) | Influenza A virus (A/chicken/Miyazaki/K11/2007(H5N1)) | Influenza A virus (A/chicken/Pakistan/2/1999(H9N2)) | Influenza A virus (A/chicken/Shandong/6/96(H9N2)) | Influenza A virus (A/chicken/Shandong/7/96(H9N2)) | Influenza A virus (A/Chicken/Shanghai/F/98(H9N2)) | Influenza A virus (A/chicken/Shanxi/2/2006(H5N1)) | Influenza A virus (A/chicken/Taiwan/2838V/00(H6N1)) | Influenza A virus (A/chicken/Taixing/10/2010(H9N2)) | Influenza A virus (A/chicken/Wuxi/W131210/2017(H9N2)) | Influenza A virus (A/chicken/Wuxi/W6323/2018(H9N2)) | Influenza A virus (A/chicken/Wuxi/WX040804/2019(H9N2)) | Influenza A virus (A/chicken/Wuxi/WX050801/2019(H9N2)) | Influenza A virus (A/chicken/Wuxi/WX110614/2018(H9N2)) | Influenza A virus (A/chicken/Wuxi/WX120920/2018(H9N2)) | Influenza A virus (A/chicken/Wuxi/WXC090312/2018(H9N2)) | Influenza A virus (A/chicken/Yamaguchi/7/2004(H5N1)) | Influenza A virus (A/crow/Kyoto/53/2004(H5N1)) | Influenza A virus (A/duck/Hokkaido/13/00(H9N2)) | Influenza A virus (A/duck/Hokkaido/31/97(H9N2)) | Influenza A virus (A/duck/Hokkaido/5/1977(H3N2)) | Influenza A virus (A/duck/Hokkaido/8/1980(H3N8)) | Influenza A virus (A/duck/Hong Kong/820/1980(H5N3)) | Influenza A virus (A/duck/Hong Kong/836/1980(H3N1)) | Influenza A virus (A/duck/Hong Kong/W213/1997(H9N2)) | Influenza A virus (A/duck/Japan/11OG1032/2011(H5N2)) | Influenza A virus (A/duck/Japan/11OG1083/2011(H5N2)) | Influenza A virus (A/duck/Japan/11UO0023/2011(H5N2)) | Influenza A virus (A/duck/Jiangyin/JY110903/2018(H9N2)) | Influenza A virus (A/duck/Novosibirsk/56/2005(H5N1)) | Influenza A virus (A/duck/Pennsylvania/10218/1984(H5N2)) | Influenza A virus (A/duck/Primorie/2633/2001(H5N3)) | Influenza A virus (A/duck/Singapore/3/1997(H5N3)) | Influenza A virus (A/duck/Ukraine/1/1963(H3N8)) | Influenza A virus (A/duck/Wuxi/7/2010(H9N2)) | Influenza A virus (A/Egypt/2321-NAMRU3/2007(H5N1)) | Influenza A virus (A/environment/Hong Kong/156/1997(H5N1)) | Influenza A virus (A/equine/Miami/1963(H3N8)) | Influenza A virus (A/goose/Guiyang/337/2006(H5N1)) | Influenza A virus (A/goose/Jiangyin/JY100405/2018(H9N2)) | Influenza A virus (A/goose/Jiangyin/JYG110704/2019(H9N2)) | Influenza A virus (A/gull/Maryland/704/1977(H13N6)) | Influenza A virus (A/Hong Kong/1073/99(H9N2)) | Influenza A virus (A/Hong Kong/156/97(H5N1)) | Influenza A virus (A/Hong Kong/213/2003(H5N1)) | Influenza A virus (A/Indonesia/5/2005(H5N1)) | Influenza A virus (A/Indonesia/CDC1031/2007(H5N1)) | Influenza A virus (A/Indonesia/CDC594/2006(H5N1)) | Influenza A virus (A/Indonesia/CDC669/2006(H5N1)) | Influenza A virus (A/Japanese white eye/Hong Kong/1038/2006(H5N1)) | Influenza A virus (A/Jiangsu/2/2007(H5N1)) | Influenza A virus (A/Kamata/14/91(H3N2)) | Influenza A virus (A/mallard/Hokkaido/24/2009(H5N1)) | Influenza A virus (A/Memphis/1/1971(H3N2)) | Influenza A virus (A/Memphis/1/1996(H3N2)) | Influenza A virus (A/Memphis/102/1972(H3N2)) | Influenza A virus (A/Minnesota/11/2010(H3N2)) | Influenza A virus (A/Muscovy duck/Vietnam/33/2007(H5N1)) | Influenza A virus (A/New Caledonia/20/1999(H1N1)) | Influenza A virus (A/Nigeria/6e/07(H5N1)) | Influenza A virus (A/Okuda/1957(H2N2)) | Influenza A virus (A/Perth/16/2009(H3N2)) | Influenza A virus (A/pigeon/Jiangyin/JY030308/2019(H9N2)) | Influenza A virus (A/pigeon/Jiangyin/JYP090603/2019(H9N2)) | Influenza A virus (A/pigeon/Jiangyin/JYP100318/2019(H9N2)) | Influenza A virus (A/pigeon/Xuzhou/1/2011(H9N2)) | Influenza A virus (A/Port Chalmers/1/1973(H3N2)) | Influenza A virus (A/Puerto Rico/8/1934(H1N1)) | Influenza A virus (A/Puerto Rico/8/34/Mount Sinai(H1N1)) | Influenza A virus (A/quail/Jiangsu/WX3/2013(H9N2)) | Influenza A virus (A/quail/Wuxi/7/2010(H9N2)) | Influenza A virus (A/Quebec/144147/2009(H1N1)) | Influenza A virus (A/ruddy turnstone/Delaware/244/91 (H5N2)) | Influenza A virus (A/Shaanxi/2014(H1N1)) | Influenza A virus (A/Singapore/1/1957(H2N2)) | Influenza A virus (A/swan/Hokkaido/67/1996(H5N3)) | Influenza A virus (A/swine/Hong Kong/10/98(H9N2)) | Influenza A virus (A/swine/Hong Kong/9/98(H9N2)) | Influenza A virus (A/swine/Taizhou/5/2008(H9N2)) | Influenza A virus (A/swine/Yangzhou/1/2008(H9N2)) | Influenza A virus (A/tern/South Africa/1961(H5N3)) | Influenza A virus (A/Turkey/12/2006(H5N1)) | Influenza A virus (A/turkey/England/N28/1973(H5N2)) | Influenza A virus (A/turkey/Minnesota/38391-6/95(H9N2)) | Influenza A virus (A/turkey/Turkey/1/2005(H5N1)) | Influenza A virus (A/USSR/90/1977(H1N1)) | Influenza A virus (A/Victoria/361/2011(H3N2)) | Influenza A virus (A/Viet Nam/1203/2004(H5N1)) | Influenza A virus (A/Vietnam/1194/2004(H5N1)) | Influenza A virus (A/Vietnam/VP-12-03/2012(H5N1)) | Influenza A virus (A/VM113-V1(H1N1)) | Influenza A virus (A/whooper swan/Hamanaka/2011(H5N1)) | Influenza A virus (A/whooper swan/Hokkaido/1/2008(H5N1)) | Influenza A virus (A/whooper swan/Mongolia/244/2005(H5N1)) | Influenza A virus (A/WSN/1933(H1N1)) | Influenza A virus (A/X-31(H3N2)) | Influenza A virus (Eurasian teal/Jiangxi/WB0049/2018(H6N2)) | Influenza A virus (Eurasian teal/Jiangxi/WB0417/2018(H6N2)) | Influenza A virus (Eurasian wigeon/Jiangxi/WB0158/2018((H6N2)) | Influenza A virus H3N2		Viruses	resolved_as_virus	1
+H5N1 subtype | H7N9 subtype | H9N2 subtype | Influenza A virus | Influenza A virus (A/Aichi/2/1968(H3N2)) | Influenza A virus (A/Anhui/1/2005(H5N1)) | Influenza A virus (A/Anhui/PA-1/2013(H7N9)) | Influenza A virus (A/Ann Arbor/6/1960(H2N2)) | Influenza A virus (A/bar-headed goose/Qinghai/1A/2005(H5N1)) | Influenza A virus (A/Bayern/69/2009( H1N1)) | Influenza A virus (A/Bayern/7/1995(H1N1)) | Influenza A virus (A/Beijing/01/2003(H5N1)) | Influenza A virus (A/Beijing/262/1995(H1N1)) | Influenza A virus (A/Bethesda/956/2006(H3N2)) | Influenza A virus (A/blackbird/Hunan/1/2004(H5N1)) | Influenza A virus (A/Brazil/11/1978(H1N1)) | Influenza A virus (A/Brisbane/59/2007(H1N1)) | Influenza A virus (A/British Columbia/1/2015(H7N9)) | Influenza A virus (A/California/04/2009(H1N1)) | Influenza A virus (A/California/07/2009(H1N1)) | Influenza A virus (A/California/12/2012(H1N1)) | Influenza A virus (A/Cambodia/P0322095/2005(H5N1)) | Influenza A virus (A/Canada/rv504/2004(H7N3)) | Influenza A virus (A/chicken/Bangladesh/OP-4/2013(H9N2)) | Influenza A virus (A/chicken/British Columbia/CN-7/2004(H7N3)) | Influenza A virus (A/chicken/Guangxi/12/2004(H5N1)) | Influenza A virus (A/chicken/Henan/16/2004(H5N1)) | Influenza A virus (A/chicken/Hong Kong/369/2003(H5N1)) | Influenza A virus (A/Chicken/Hong Kong/SF219/01) | Influenza A virus (A/chicken/Jalisco/12283/2012(H7N3)) | Influenza A virus (A/chicken/Korea/es/2003(H5N1)) | Influenza A virus (A/chicken/Netherlands/2586/2003(H7N7)) | Influenza A virus (A/chicken/Vietnam/NCVD-016/2008(H5N1)) | Influenza A virus (A/chicken/Vietnam/NCVD-1156/2011(H9N2)) | Influenza A virus (A/Chile/1/1983(H1N1)) | Influenza A virus (A/common magpie/Hong Kong/5052/2007(H5N1)) | Influenza A virus (A/duck/Guangxi/1378/2004(H5N1)) | Influenza A virus (A/duck/Hubei/wg/2002(H5N1)) | Influenza A virus (A/duck/Menia/1543S/2015(H5N1)) | Influenza A virus (A/duck/Vietnam/NCVD-0035/2012(H10N7)) | Influenza A virus (A/duck/Vietnam/NCVD-664/2010(H5N1)) | Influenza A virus (A/duck/Vietnam/NCVD-680/2011(H5N1)) | Influenza A virus (A/duck/Vietnam/NCVD-9/2007(H5N1)) | Influenza A virus (A/Egypt/N03072/2010(H5N1)) | Influenza A virus (A/England/195/2009(H1N1)) | Influenza A virus (A/England/268/1996(H7N7)) | Influenza A virus (A/environment/Bangladesh/OE-09/2013(H9N2)) | Influenza A virus (A/Florida/2/1993(H1N1)) | Influenza A virus (A/Fort Monmouth/1/1947(H1N1)) | Influenza A virus (A/garganey/Ukraine/05835-NAMRU3/2006(H8N4)) | Influenza A virus (A/garganey/Ukraine/05839-NAMRU3/2006(H14N6)) | Influenza A virus (A/goose/Guangdong/08/2005(H5N1)) | Influenza A virus (A/goose/Guiyang/337/2006(H5N1)) | Influenza A virus (A/goose/Jilin/514/2005(H5N1)) | Influenza A virus (A/Goose/Shantou/1621/05(H5N1)) | Influenza A virus (A/Guangdong/17SF003/2016 (H7N9)) | Influenza A virus (A/Guizhou/54/1989(H3N2)) | Influenza A virus (A/gyrfalcon/Washington/41088-6/2014(H5N8)) | Influenza A virus (A/Hiroshima/52/2005(H3)) | Influenza A virus (A/Hong Kong/125/2017(H7N9)) | Influenza A virus (A/Hong Kong/156/97(H5N1)) | Influenza A virus (A/Hong Kong/308/2014(H9N2)) | Influenza A virus (A/Hong Kong/8/1968(H2N2)) | Influenza A virus (A/Hunan/02650/2016(H7N9)) | Influenza A virus (A/Indonesia/5/2005(H5N1)) | Influenza A virus (A/IVR148(Brisbane/59/2007-IVR6)(H1N1)) | Influenza A virus (A/Jiangsu/1/2007(H5N1)) | Influenza A virus (A/Jiangsu/4/2007(H5N1)) | Influenza A virus (A/Jiangsu/6/2008(H5N1)) | Influenza A virus (A/Kawasaki/6/1986(H1N1)) | Influenza A virus (A/KITAKYUSHU/6/2006(H3N2)) | Influenza A virus (A/Louisiana/08/2013 (H1N1)) | Influenza A virus (A/Malaya/302/1954(H1N1)) | Influenza A virus (A/mallard/Netherlands/12/2000(H7N3)) | Influenza A virus (A/Maryland/08/2013(H1N1)) | Influenza A virus (A/Massachusetts/1/1990(H1N1)) | Influenza A virus (A/Mexico/4108/2009(H1N1)) | Influenza A virus (A/Mexico/InDRE4114/2009(H1N1)) | Influenza A virus (A/Michigan/45/2015(H1N1)) | Influenza A virus (A/Milan/UHSR1/2009(H1N1)) | Influenza A virus (A/Minnesota/14/2012(H1N2)) | Influenza A virus (A/Nagasaki/HA-4/2009(H1N1)) | Influenza A virus (A/Nagasaki/HA-52/2009(H1N1)) | Influenza A virus (A/Nagasaki/HA-58/2009(H1N1)) | Influenza A virus (A/Narita/1/2009(H1N1)) | Influenza A virus (A/Netherlands/219/2003(H7N7)) | Influenza A virus (A/Netherlands/602/2009(H1N1)) | Influenza A virus (A/New Caledonia/20/1999(H1)) | Influenza A virus (A/New Caledonia/20/1999(H1N1)) | Influenza A virus (A/New York/107/2003(H7N2)) | Influenza A virus (A/New York/55/2004(H3)) | Influenza A virus (A/New_York/1/18(H1N1)) | Influenza A virus (A/North Carolina/3/2003(H1N1)) | Influenza A virus (A/North Carolina/AF1292/2008(H1N1)) | Influenza A virus (A/North Carolina/UR06-0365/2007(H1N1)) | Influenza A virus (A/Northern pintail/Washington/40964/2014(H5N2)) | Influenza A virus (A/Ohio/88/2012(H3N2)) | Influenza A virus (A/Osaka/47/2009(H1N1)) | Influenza A virus (A/Phalacrocorax carbo/Hubei/HH179/2013 (H7N7)) | Influenza A virus (A/Port Chalmers/1/1973(H3N2)) | Influenza A virus (A/Puerto Rico/8/1934(H1N1)) | Influenza A virus (A/Puerto Rico/8/34/Mount Sinai(H1N1)) | Influenza A virus (A/quail/Bangladesh/337/2013(H9N2)) | Influenza A virus (A/reassortant/NIBRG267(Shanghai/2/2013 x Puerto Rico/8/1934)(H7N9)) | Influenza A virus (A/rhea/North Carolina/39482/1993(H7N1)) | Influenza A virus (A/Shanghai/02/2013(H7N9)) | Influenza A virus (A/shearwater/West Australia/2576/79(H15N9)) | Influenza A virus (A/Shenzhen/406H/2006(H5N1)) | Influenza A virus (A/Siena/10/1989(H1N1)) | Influenza A virus (A/Silky Chicken/Hong Kong/SF189/01 (H5N1)) | Influenza A virus (A/Singapore/1/1957(H2N2)) | Influenza A virus (A/Solomon Islands/3/2006(H1N1)) | Influenza A virus (A/South Carolina/1/1918(H1N1)) | Influenza A virus (A/swine/Iowa/15/1930(H1N1)) | Influenza A virus (A/swine/Parma/1997(H1N1)) | Influenza A virus (A/Taiwan/1/2013(H7N9)) | Influenza A virus (A/Taiwan/2/2013(H6N1)) | Influenza A virus (A/Taiwan/80272/2013(H1N1)) | Influenza A virus (A/Texas/12/2007(H3N2)) | Influenza A virus (A/Texas/23/2012(H1N1)) | Influenza A virus (A/Texas/36/1991(H1N1)) | Influenza A virus (A/Thailand/1(KAN-1A)/2004(H5N1)) | Influenza A virus (A/tree sparrow/Shanghai/01/2013(H7N9)) | Influenza A virus (A/Turkey/65596/2006(H5N1)) | Influenza A virus (A/turkey/Indiana/16-001403-1/2016(H7N8)) | Influenza A virus (A/turkey/Indiana/16-001573-2/2016(H7N8)) | Influenza A virus (A/turkey/Minnesota/833/1980(H4N2)) | Influenza A virus (A/turkey/Turkey/1/2005(H5N1)) | Influenza A virus (A/USSR/90/1977(H1N1)) | Influenza A virus (A/USSR/92/1977(H1N1)) | Influenza A virus (A/Victoria/210/2009(H3N2)) | Influenza A virus (A/Victoria/3/1975(H3N2)) | Influenza A virus (A/Victoria/361/2011(H3N2)) | Influenza A virus (A/Viet Nam/1203/2004(H5N1)) | Influenza A virus (A/Vietnam/1194/2004(H5N1)) | Influenza A virus (A/wedge-tailed shearwater/Western Australia/2576/1979(H15N9)) | Influenza A virus (A/Weiss/1943(H1N1)) | Influenza A virus (A/whooper swan/Mongolia/244/2005(H5N1)) | Influenza A virus (A/Wilson-Smith/1933(H1N1)) | Influenza A virus (A/Wisconsin/67/2005(H3N2)) | Influenza A virus (A/WSN/1933(H1N1)) | Influenza A virus (A/Wuhan/359/1995(H3N2)) | Influenza A virus (A/Wyoming/2/2003(H3)) | Influenza A virus (A/Xinjiang/1/2006(H5N1)) | Influenza A virus H3N2		Viruses	resolved_as_virus	1
+Hepatitis E virus China Xinjiang		Viruses	resolved_as_virus	1
+Hepatitis E virus SAR-55 | Swine hepatitis E virus		Viruses	resolved_as_virus	1
+Hu/GII.4/RockvilleD1/US/2012 | Human calicivirus NLV/J23/1999/US | Murine norovirus 1 | Murine norovirus 1 Mu/NoV/GV/MNV1/2002/USA | Norovirus 08-W-1/2008/GII.4/Apeldoorn/2007 | Norovirus Bo/Newbury2/1976/UK | Norovirus genogroup 2 Hu/NoV/Farmington Hills/2002/USA | Norovirus genogroup 2 Toronto | Norovirus genogroup 3 Bo/Jena/1980/DE | Norovirus genogroup G4.1 Saint Cloud 624/1998/US | Norovirus genogroup GI.3 Desert Shield395/1990/US | Norovirus GI | Norovirus GII | Norovirus GII.17 | Norovirus GII.17/Hu/NoV/Katrina-17/2005/US | Norovirus Hu/Cumberland/2004/USA | Norovirus Hu/GI.1/8FIIa/1968/USA | Norovirus Hu/GI.5/SzUG1/1998 | Norovirus Hu/GI.7/Peru/ONVHH1144/2013 | Norovirus Hu/GI.8/NLV/Boxer/2001/US | Norovirus Hu/GI.9/Vancouver730/2004/CAN | Norovirus Hu/GII-4/Awa/040354/2004/JP | Norovirus Hu/GII.1/7EK/Hawaii/1971/USA | Norovirus Hu/GII.10/Vietnam026/2000 | Norovirus Hu/GII.12/HS210/2010/USA | Norovirus Hu/GII.13/NLV/Fayetteville/1998/US | Norovirus Hu/GII.14/NLV/M7/1999/US | Norovirus Hu/GII.17/Gaithersburg/2014/US | Norovirus Hu/GII.21/Salisbury150/2011/USA | Norovirus Hu/GII.22/Yuri/2003 | Norovirus Hu/GII.3/Maizuru/010524/JP/2001 | Norovirus Hu/GII.4/011617/USA/2017 | Norovirus Hu/GII.4/Arizona/379/96019984/AZ/USA/1996 | Norovirus Hu/GII.4/CHDC4108/1987/US | Norovirus Hu/GII.4/DenHaag89/2006/NL | Norovirus Hu/GII.4/Huzhou121/2012/CHN | Norovirus Hu/GII.4/MD-2004/2004/US | Norovirus Hu/GII.4/NewOrleans/2010SP0168020210VA/Virginia/USA/2010 | Norovirus Hu/GII.4/Sydney/NSW0514/2012/AU | Norovirus Hu/GII.6/BethesdaD1/USA/2012 | Norovirus Hu/GII.7/NLV/Leeds/90/UK | Norovirus Hu/GII/Luckenwalde591/2002/DE | Norovirus Hu/JP/2001/GII.P22_GII.5/Saitama/T49 | Norovirus Hu/NLV/Amsterdam/98-18/1998/NET | Norovirus Hu/NLV/Chiba 407/1987/JP | Norovirus Hu/NLV/Oxford/B6S2/2003/UK | Snow Mountain virus		Viruses	resolved_as_virus	1
+Measles morbillivirus | Measles virus CAM/RB | Measles virus genotype A | Measles virus genotype B3 | Measles virus genotype C2 | Measles virus genotype D3 | Measles virus genotype D4 | Measles virus genotype D5 | Measles virus genotype D6 | Measles virus genotype D7 | Measles virus genotype D8 | Measles virus genotype D9 | Measles virus genotype H1 | Measles virus MVs/Almeria.ESP/13.03/ | Measles virus strain Edmonston | Measles virus strain Edmonston-Zagreb		Viruses	resolved_as_virus	1
+Measles morbillivirus | Morbillivirus canis | Morbillivirus caprinae | Rinderpest virus (strain kuwait 82/1) | Rinderpest virus (strain L) | Rinderpest virus (strain RBOK) | Rinderpest virus (strain rbt1) | Rinderpest virus strain Saudi 1/81		Viruses	resolved_as_virus	1
+Ravn virus - Ravn, Kenya, 1987		Viruses	resolved_as_virus	1
+Visna Maedi virus (strain X)		Viruses	resolved_as_virus	1
+human gammaherpesvirus 4 | Human herpesvirus 4 strain M81 (Epstein-Barr virus (strain M81))		Viruses	resolved_as_virus	1
+SARS-CoV1	Betacoronavirus	Viruses	resolved_by_genus	176
+African swine fever virus pig/China/HLJ/18	Asfivirus	Viruses	resolved_by_genus	15
+Yersinia pestis KIM 5	Yersinia	Prokaryotes	resolved_by_genus	15
+Severe acute respiratory syndrome coronavirus 2 | Severe acute respiratory syndrome coronavirus 2 Wuhan/Hu-1/2019	Betacoronavirus	Viruses	resolved_by_genus	13
+Chlamydia pecorum | Chlamydia pecorum E58	Chlamydia	Prokaryotes	resolved_by_genus	10
+Chlamydia trachomatis | Chlamydia trachomatis D/UW-3/CX	Chlamydia	Prokaryotes	resolved_by_genus	9
+Haemophilus influenzae Serotype B	Haemophilus	Prokaryotes	resolved_by_genus	8
+Severe acute respiratory syndrome coronavirus 2 Wuhan/Hu-1/2019	Betacoronavirus	Viruses	resolved_by_genus	8
+Chlamydia psittaci | Chlamydia psittaci 02DC15	Chlamydia	Prokaryotes	resolved_by_genus	7
+Hepacivirus hominis | Hepatitis C virus subtype 1b	Hepacivirus	Viruses	resolved_by_genus	7
+Newcastle disease virus (strain La Sota)	Orthoavulavirus	Viruses	resolved_by_genus	7
+Schistosoma mansoni Puerto Rico	Schistosoma	Eukaryotes	resolved_by_genus	7
+Equine rhinitis A virus 393/76	Aphthovirus	Viruses	resolved_by_genus	6
+Plasmodium falciparum | Plasmodium falciparum NF54	Plasmodium	Eukaryotes	resolved_by_genus	6
+Toxoplasma gondii Gansu Jingtai	Toxoplasma	Eukaryotes	resolved_by_genus	6
+Chlamydia pneumoniae | Chlamydia pneumoniae CWL029	Chlamydia	Prokaryotes	resolved_by_genus	5
+Chlamydia trachomatis Serovar A	Chlamydia	Prokaryotes	resolved_by_genus	5
+Foot-and-mouth disease virus (strain O1) (O1BFS 1860)	Aphthovirus	Viruses	resolved_by_genus	5
+Human adenovirus B3 | Human mastadenovirus B	Mastadenovirus	Viruses	resolved_by_genus	5
+Plasmodium falciparum | Plasmodium falciparum 3D7	Plasmodium	Eukaryotes	resolved_by_genus	5
+Chlamydia caviae | Chlamydia caviae GPIC	Chlamydia	Prokaryotes	resolved_by_genus	4
+Chlamydia muridarum | Chlamydia muridarum str. Nigg	Chlamydia	Prokaryotes	resolved_by_genus	4
+Chlamydia trachomatis Serovar C	Borreliella	Prokaryotes	resolved_by_genus	4
+Chlamydia trachomatis Serovar L1	Chlamydia	Prokaryotes	resolved_by_genus	4
+Foot-and-mouth disease virus (strain O1) (O1 Kaufbeuren)	Aphthovirus	Viruses	resolved_by_genus	4
+Hepacivirus hominis | hepatitis C virus genotype 1a	Hepacivirus	Viruses	resolved_by_genus	4
+Hepatitis B virus | Hepatitis B virus subtype adw2	Orthohepadnavirus	Viruses	resolved_by_genus	4
+Porcine reproductive and respiratory syndrome virus HuN4	Betaarterivirus	Viruses	resolved_by_genus	4
+Porcine reproductive and respiratory syndrome virus HuN4-F112	Betaarterivirus	Viruses	resolved_by_genus	4
+SARS-CoV2 Delta	Betacoronavirus	Viruses	resolved_by_genus	4
+Severe acute respiratory syndrome coronavirus 2 USA-WA1/2020	Betacoronavirus	Viruses	resolved_by_genus	4
+Treponema pallidum subsp. pallidum (strain Chicago)	Treponema	Prokaryotes	resolved_by_genus	4
+African swine fever virus China/GZ201801/2018	Asfivirus	Viruses	resolved_by_genus	3
+African swine fever virus SY18	Asfivirus	Viruses	resolved_by_genus	3
+African swine fever virus | African swine fever virus China/2018/AnhuiXCGQ	Asfivirus	Viruses	resolved_by_genus	3
+Borreliella burgdorferi | Borreliella burgdorferi B31	Borreliella	Prokaryotes	resolved_by_genus	3
+Chlamydia trachomatis Serovar L2	Borreliella	Prokaryotes	resolved_by_genus	3
+Chlamydia trachomatis serovar K	Chlamydia	Prokaryotes	resolved_by_genus	3
+Chlamydophila abortus B-577	Chlamydia	Prokaryotes	resolved_by_genus	3
+Classical swine fever virus Shimen	Pestivirus	Viruses	resolved_by_genus	3
+Clostridium botulinum C 92-13	Clostridium	Prokaryotes	resolved_by_genus	3
+Clostridium botulinum E Beluga	Clostridium	Prokaryotes	resolved_by_genus	3
+Haemophilus influenzae Variant d1	Haemophilus	Prokaryotes	resolved_by_genus	3
+Hepacivirus hominis | Hepatitis C virus (isolate H77)	Hepacivirus	Viruses	resolved_by_genus	3
+Hepatitis B virus | Hepatitis B virus subtype ayw	Orthohepadnavirus	Viruses	resolved_by_genus	3
+Human rhinovirus 2 Wellcome | rhinovirus A2	Enterovirus	Viruses	resolved_by_genus	3
+Influenza A virus (A/chicken/Shandong/LY1/2017(H9N2))	Alphainfluenzavirus	Viruses	resolved_by_genus	3
+Nipah henipavirus strain NiV Bangladesh	Henipavirus	Viruses	resolved_by_genus	3
+Porcine astrovirus 1 Guangxi/Nanning/PAstV-1/2013	Mamastrovirus	Viruses	resolved_by_genus	3
+Porcine circovirus 2 | Porcine circovirus 2 -A	Circovirus	Viruses	resolved_by_genus	3
+Porcine respiratory and reproductive syndrome virus 111/92	Alphacoronavirus	Viruses	resolved_by_genus	3
+Porcine respiratory and reproductive syndrome virus CH-1a	Alphacoronavirus	Viruses	resolved_by_genus	3
+Porcine respiratory and reproductive syndrome virus Olot/91	Alphacoronavirus	Viruses	resolved_by_genus	3
+SARS-CoV2 Beta	Betacoronavirus	Viruses	resolved_by_genus	3
+Schistosoma mansoni	Schistosoma	Eukaryotes	resolved_by_genus	3
+Senecavirus A China/SVA/HLJ/CHA/2016	Senecavirus	Viruses	resolved_by_genus	3
+African swine fever virus | African swine fever virus pig/China/HLJ/18	Asfivirus	Viruses	resolved_by_genus	2
+Avian reovirus strain 1733 | Avian reovirus strain S1133	Orthoreovirus	Viruses	resolved_by_genus	2
+Bovine herpesvirus 1 Lam	Varicellovirus	Viruses	resolved_by_genus	2
+Canine distemper virus strain 851	Morbillivirus	Viruses	resolved_by_genus	2
+Chikungunya virus Singapore/11/2008	Alphavirus	Viruses	resolved_by_genus	2
+Chlamydia trachomatis D-EC | Chlamydia trachomatis D/UW-3/CX	Chlamydia	Prokaryotes	resolved_by_genus	2
+Chlamydia trachomatis Serovar B	Borreliella	Prokaryotes	resolved_by_genus	2
+Chlamydia trachomatis Serovar D	Chlamydia	Prokaryotes	resolved_by_genus	2
+Chlamydia trachomatis Serovar E	Chlamydia	Prokaryotes	resolved_by_genus	2
+Chlamydia trachomatis Serovar H	Chlamydia	Prokaryotes	resolved_by_genus	2
+Chlamydia trachomatis Serovar L3	Chlamydia	Prokaryotes	resolved_by_genus	2
+Chlamydia trachomatis | Chlamydia trachomatis Serovar E	Chlamydia	Prokaryotes	resolved_by_genus	2
+Clostridium botulinum | Clostridium botulinum A str. Hall | Clostridium botulinum A str. Hall hyper	Clostridium	Prokaryotes	resolved_by_genus	2
+Dengue virus 2 16681-PDK53 | dengue virus type 2	Orthoflavivirus	Viruses	resolved_by_genus	2
+Dengue virus 2 Puerto Rico/PR159-S1/1969 | dengue virus type 2	Orthoflavivirus	Viruses	resolved_by_genus	2
+Dengue virus 2 strain 43	Mesocricetus	Eukaryotes	resolved_by_genus	2
+Dengue virus type 1 strain 16007	Mesocricetus	Eukaryotes	resolved_by_genus	2
+Duck hepatitis A virus 1 HP-1	Avihepatovirus	Viruses	resolved_by_genus	2
+Eastern equine encephalitis virus (strain FL93-939)	Alphavirus	Viruses	resolved_by_genus	2
+Enterobacteria phage PRD1	Alphatectivirus	Viruses	resolved_by_genus	2
+Foot-and-mouth disease virus (strain O1) (O1BFS)	Aphthovirus	Viruses	resolved_by_genus	2
+Foot-and-mouth disease virus (strain O1) Kaufbeuren	Aphthovirus	Viruses	resolved_by_genus	2
+Foot-and-mouth disease virus - type A (strain A22)	Aphthovirus	Viruses	resolved_by_genus	2
+Haemophilus influenzae NTHi 1479	Haemophilus	Prokaryotes	resolved_by_genus	2
+Helicobacter pylori | Helicobacter pylori SS1	Helicobacter	Prokaryotes	resolved_by_genus	2
+Hepacivirus hominis | Hepatitis C virus subtype 1b AD78	Hepacivirus	Viruses	resolved_by_genus	2
+Hepatitis B virus | Hepatitis B virus subtype AD	Orthohepadnavirus	Viruses	resolved_by_genus	2
+Hepatitis B virus | Hepatitis B virus subtype adr	Orthohepadnavirus	Viruses	resolved_by_genus	2
+Hepatovirus A | Human hepatitis A virus Hu/Australia/HM175/1976	Hepatovirus	Viruses	resolved_by_genus	2
+Homo sapiens | Mus musculus	Mus	Eukaryotes	resolved_by_genus	2
+Human coxsackievirus A16 shzh05-1	Enterovirus	Viruses	resolved_by_genus	2
+Human enterovirus 71 NUH0083/SIN/08	Enterovirus	Viruses	resolved_by_genus	2
+Human enterovirus 71 Subgenogroup C4	Enterovirus	Viruses	resolved_by_genus	2
+Human herpesvirus 3 H-551	Varicellovirus	Viruses	resolved_by_genus	2
+Infectious bronchitis virus CK/CH/LDL/97I	Gammacoronavirus	Viruses	resolved_by_genus	2
+Infectious bursal disease virus SHG19	Avibirnavirus	Viruses	resolved_by_genus	2
+Influenza A virus (A/duck/Guizhou/S4184/2017(H5N6))	Alphainfluenzavirus	Viruses	resolved_by_genus	2
+Japanese encephalitis virus strain SA-14 -14-2	Orthoflavivirus	Viruses	resolved_by_genus	2
+Lelystad virus | porcine reproductive and respiratory syndrome virus 1	Betaarterivirus	Viruses	resolved_by_genus	2
+Muscovy duck reovirus S12	Orthoreovirus	Viruses	resolved_by_genus	2
+Neisseria meningitidis serogroup B H44/76	Neisseria	Prokaryotes	resolved_by_genus	2
+Plasmodium falciparum | Plasmodium falciparum 7G8	Plasmodium	Eukaryotes	resolved_by_genus	2
+Plasmodium yoelii yoelii | Plasmodium yoelii yoelii YM	Plasmodium	Eukaryotes	resolved_by_genus	2
+Pneumocystis carinii | Pneumocystis murina | Streptococcus pneumoniae	Streptococcus	Prokaryotes	resolved_by_genus	2
+Porcine reproductive and respiratory syndrome virus JXA1-R	Betaarterivirus	Viruses	resolved_by_genus	2
+Porcine respiratory and reproductive syndrome virus BJ-4	Alphacoronavirus	Viruses	resolved_by_genus	2
+Porphyromonas gingivalis | Porphyromonas gingivalis ATCC 33277	Porphyromonas	Prokaryotes	resolved_by_genus	2
+SARS-CoV2 Alpha	Betacoronavirus	Viruses	resolved_by_genus	2
+SARS-CoV2 Lambda	Betacoronavirus	Viruses	resolved_by_genus	2
+SARS-CoV2 Omicron	Betacoronavirus	Viruses	resolved_by_genus	2
+Severe acute respiratory syndrome coronavirus 2 | Severe acute respiratory syndrome coronavirus 2 Wuhan/Hu-1/2019 | Severe acute respiratory syndrome coronavirus 2 Wuhan/IVDC-HB-01/2019	Betacoronavirus	Viruses	resolved_by_genus	2
+Shigella flexneri | Shigella flexneri 2a	Shigella	Prokaryotes	resolved_by_genus	2
+Streptococcus pneumoniae 2366 | Streptococcus pneumoniae 2521 | Streptococcus pneumoniae 3532	Streptococcus	Prokaryotes	resolved_by_genus	2
+Streptococcus pneumoniae | Streptococcus pneumoniae 2366 | Streptococcus pneumoniae 2521 | Streptococcus pneumoniae 3532 | Streptococcus pneumoniae type 1 | Streptococcus pneumoniae type 18C | Streptococcus pneumoniae type 19A | Streptococcus pneumoniae type 22F | Streptococcus pneumoniae type 23B | Streptococcus pneumoniae type 3 | Streptococcus pneumoniae type 6B	Streptococcus	Prokaryotes	resolved_by_genus	2
+Vaccinia virus Acambis 2000	Orthopoxvirus	Viruses	resolved_by_genus	2
+West Nile virus NY-99	Orthoflavivirus	Viruses	resolved_by_genus	2
+ZIKV/H. sapiens/Uganda/MR-766/1947	Orthoflavivirus	Viruses	resolved_by_genus	2
+hepatitis C virus genotype 1a | Hepatitis C virus subtype 1b	Hepacivirus	Viruses	resolved_by_genus	2
+human gammaherpesvirus 4 | Human herpesvirus 4 strain B95-8	Lymphocryptovirus	Viruses	resolved_by_genus	2
+Actinopterygii | Cyprinus carpio | Gadus morhua | Oncorhynchus mykiss	Oreochromis	Eukaryotes	resolved_by_genus	1
+Actinopterygii | Gadus morhua	Oreochromis	Eukaryotes	resolved_by_genus	1
+African swine fever virus Armenia/07 | African swine fever virus BA71V | African swine fever virus Estonia 2014 | African swine fever virus Georgia 2007/1 | African swine fever virus Ghana Akuse/2020 | African swine fever virus Lillie SI 85 | African swine fever virus Lisbon 61 | African swine fever virus OURT 88/3 | African swine fever virus pig/Kenya/KEN-50/1950	Asfivirus	Viruses	resolved_by_genus	1
+African swine fever virus Lisbon 61	Asfivirus	Viruses	resolved_by_genus	1
+African swine fever virus Sardinia/Italy/47/Ss/2008	Asfivirus	Viruses	resolved_by_genus	1
+African swine fever virus pig/China/Yangzhou/202201	Asfivirus	Viruses	resolved_by_genus	1
+African swine fever virus | African swine fever virus BA71V	Asfivirus	Viruses	resolved_by_genus	1
+African swine fever virus | African swine fever virus Georgia 2007/1	Asfivirus	Viruses	resolved_by_genus	1
+African swine fever virus | African swine fever virus Wuhan 2019-1	Asfivirus	Viruses	resolved_by_genus	1
+Anaplasma marginale | Anaplasma marginale str. St. Maries	Anaplasma	Prokaryotes	resolved_by_genus	1
+Andes orthohantavirus CHI-9717869	Orthohantavirus	Viruses	resolved_by_genus	1
+Andes orthohantavirus CHI-9717869 | Hantaan virus 76-118 | Maporal virus | Orthohantavirus andesense | Orthohantavirus dobravaense | Orthohantavirus hantanense | Orthohantavirus seoulense | Orthohantavirus sinnombreense	Orthohantavirus	Viruses	resolved_by_genus	1
+Andes virus CHI-7913	Orthohantavirus	Viruses	resolved_by_genus	1
+Anopheles gambiae | Anopheles gambiae str. PEST	Anopheles	Eukaryotes	resolved_by_genus	1
+Arcanobacterium pyogenes Strain 42 | Trueperella pyogenes	Trueperella	Prokaryotes	resolved_by_genus	1
+Astrovirus VA1 | Human astrovirus	Mamastrovirus	Viruses	resolved_by_genus	1
+Avian infectious bronchitis virus (strain CHINA/Sczy3/09)	Gammacoronavirus	Viruses	resolved_by_genus	1
+Avian infectious bronchitis virus (strain CHINA/Sczy3/09) | Avian infectious bronchitis virus (strain H120) | Avian infectious bronchitis virus (strain M41) | Infectious bronchitis virus 28/86 | Infectious bronchitis virus 4/91 | Infectious bronchitis virus Avian strain D207 | Infectious bronchitis virus CK/CH/SCEM/09I | Infectious bronchitis virus CK/CH/SCMS/10I | Infectious bronchitis virus CK/CH/SCMY/10I | Infectious bronchitis virus CK/CH/SCYA/10I | Infectious bronchitis virus Ma5 | Infectious bronchitis virus W93	Gammacoronavirus	Viruses	resolved_by_genus	1
+Avian infectious bronchitis virus (strain H120) | Infectious bronchitis virus CK/CH/LDL/97I	Gammacoronavirus	Viruses	resolved_by_genus	1
+Avian infectious bronchitis virus (strain H120) | Infectious bronchitis virus | Infectious bronchitis virus CK/CH/LHLJ/04V	Gammacoronavirus	Viruses	resolved_by_genus	1
+Avian leukemia virus J SX-18-01	Alpharetrovirus	Viruses	resolved_by_genus	1
+Avian leukosis virus ev/J | Avian leukosis virus HPRS103 | Avian leukosis virus isolate CAUHM01	Alpharetrovirus	Viruses	resolved_by_genus	1
+Avian leukosis virus strain HB2018003	Alpharetrovirus	Viruses	resolved_by_genus	1
+Avian leukosis virus | Avian leukosis virus ev/J	Alpharetrovirus	Viruses	resolved_by_genus	1
+Avian leukosis virus | Avian leukosis virus ev/J | Avian leukosis virus HPRS103	Alpharetrovirus	Viruses	resolved_by_genus	1
+Avian myeloblastosis virus | Avian myelocytomatosis virus	Alpharetrovirus	Viruses	resolved_by_genus	1
+Avian orthoreovirus chicken/GA/94826/2012	Orthoreovirus	Viruses	resolved_by_genus	1
+Avian orthoreovirus chicken/TX/117816/2017	Orthoreovirus	Viruses	resolved_by_genus	1
+Babanki virus | Bebaru virus | Buggy Creek virus | Chikungunya virus | Chikungunya virus strain LR2006_OPY1 IMT/Reunion Island/2006 | Chikungunya virus strain S27-African prototype | Chikungunya virus strain Senegal 37997 | Eastern equine encephalitis virus | Getah virus (strain MM 2021) | Mayaro virus | Mayaro virus (strain BeH407) | O'nyong-nyong virus strain MP30 (O'nyong-nyong virus (strain MP30)) | Ockelbo virus | Onyong-nyong virus | Ross River virus | Ross river virus (STRAIN T48) | Sindbis-like virus | Sindbis virus | Una virus | Venezuelan equine encephalitis virus | Western equine encephalitis virus	Alphavirus	Viruses	resolved_by_genus	1
+Babesia bovis Mexico	Babesia	Eukaryotes	resolved_by_genus	1
+Babesia bovis Mexico Mo7	Babesia	Eukaryotes	resolved_by_genus	1
+Bacillus anthracis str. Sterne 34F2	Bacillus	Prokaryotes	resolved_by_genus	1
+Bacillus anthracis | Bacillus anthracis str. Sterne	Bacillus	Prokaryotes	resolved_by_genus	1
+Bacillus thuringiensis | Bacillus thuringiensis serovar kurstaki	Bacillus	Prokaryotes	resolved_by_genus	1
+Bat Coronavirus PDF-2370	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat Coronavirus Rc-mk2	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat Coronavirus Rc-os20	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat Coronavirus RhGB03	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat Coronavirus RshSTT182/200	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat SARS-like coronavirus As6526	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat SARS-like coronavirus Longquan-140	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat SARS-like coronavirus Rf4092	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat SARS-like coronavirus RmYN02	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat SARS-like coronavirus Rs4231	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat SARS-like coronavirus Rs4237	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat SARS-like coronavirus Rs4247	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat SARS-like coronavirus Rs7327	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat SARS-like coronavirus WIV1 | Middle East respiratory syndrome-related coronavirus | SARS-CoV1 | SARS-related bat coronavirus RsSHC014 | SARS coronavirus MA15 | SARS coronavirus Tor2	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat SARS-like coronavirus ZC45	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat SARS-like coronavirus ZXC21	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat coronavirus Anlong-112	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat coronavirus BANAL-20-103/Laos/2020	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat coronavirus BANAL-20-236/Laos/2020	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat coronavirus BANAL-20-247/Laos/2020	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat coronavirus BANAL-20-52/Laos/2020	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat coronavirus LYRa11 | Rhinolophus affinis coronavirus	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat coronavirus PRD-0038	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat coronavirus Yunnan/RsYN04/2020	Betacoronavirus	Viruses	resolved_by_genus	1
+Bat coronavirus | Bat coronavirus BM48-31/BGR/2008 | Bat coronavirus Cp/Yunnan2011 | Bat coronavirus PRD-0038 | Bat coronavirus RaTG13 | Bat coronavirus Rp/Shaanxi2011 | Bat SARS-like coronavirus As6526 | Bat SARS-like coronavirus Khosta-1 | Bat SARS-like coronavirus Khosta-2 | Bat SARS-like coronavirus Rf4092 | Bat SARS-like coronavirus RmYN02 | Bat SARS-like coronavirus Rs3367 | Bat SARS-like coronavirus Rs4084 | Bat SARS-like coronavirus Rs4231 | Bat SARS-like coronavirus Rs4237 | Bat SARS-like coronavirus Rs4255 | Bat SARS-like coronavirus Rs4874 | Bat SARS-like coronavirus Rs7327 | Bat SARS-like coronavirus RsSHC014 | Bat SARS-like coronavirus WIV1 | Bat SARS-like coronavirus ZC45 | Bat SARS-like coronavirus ZXC21 | Bat SARS coronavirus HKU3 | Bat SARS coronavirus HKU3-12 | Bat SARS CoV Rf1/2004 | Bat SARS CoV Rm1/2004 | BtRs-BetaCoV/YN2013 | Civet SARS CoV 007/2004 | Coronavirus Neoromicia/PML-PHE1/RSA/2011 | Feline coronavirus | Homo sapiens | Human betacoronavirus 2c EMC/2012 | Human coronavirus 229E | Human Coronavirus 229E USA/Seattle/SC1073/2016 | Human coronavirus HKU1 | Human coronavirus HKU1 (isolate N5) | Human coronavirus NL63 | Human coronavirus OC43 | Middle East respiratory syndrome-related coronavirus | Mus musculus | Norovirus Hu/GII.P.17/GII.17/LNOV_PA16007/BRAZIL/2016 | Pangolin coronavirus | Pangolin coronavirus Guangdong/1/2019 | Pangolin coronavirus Guangxi/2017 | Porcine deltacoronavirus | Porcine epidemic diarrhea virus | Rhinolophus affinis coronavirus | SARS-CoV1 | SARS-CoV2 Alpha | SARS-CoV2 Beta | SARS-CoV2 Delta | SARS-CoV2 Epsilon | SARS-CoV2 Eta | SARS-CoV2 Gamma | SARS-CoV2 Iota | SARS-CoV2 Kappa | SARS-CoV2 Lambda | SARS-CoV2 Mu | SARS-CoV2 Omicron | SARS-CoV2 Zeta | SARS-like coronavirus WIV16 | SARS coronavirus CUHK-W1 | SARS coronavirus Frankfurt 1 | SARS coronavirus GZ50 | SARS coronavirus MA15 | SARS coronavirus PC4-127 | SARS coronavirus Tor2 | SARS coronavirus Urbani | Severe acute respiratory coronavirus 2 Australia/QLD1520/2020 | Severe acute respiratory coronavirus 2 BF.7/DR-XG-C020/2022 | Severe acute respiratory coronavirus 2 Chile/TA-136612/2021 | Severe acute respiratory coronavirus 2 China//CHN_CVRI-01/2022 | Severe acute respiratory coronavirus 2 China//CHN_CVRI-04/2022 | Severe acute respiratory coronavirus 2 Hong Kong/VM22000325/2022 | Severe acute respiratory coronavirus 2 Japan/FH-229/2021 | Severe acute respiratory coronavirus 2 Japan/QH-329-037/2020 | Severe acute respiratory coronavirus 2 South Africa/CERI-KRISP-K040484/2022 | Severe acute respiratory coronavirus 2 USA/MD-HP38861-PIDNWGWLBA/2022 | Severe acute respiratory coronavirus 2 Yunnan/KMS1/2020 | Severe acute respiratory syndrome-related coronavirus BtKY72 | Severe acute respiratory syndrome coronavirus 2 | Severe acute respiratory syndrome coronavirus 2 Australia/VIC01/2020 | Severe acute respiratory syndrome coronavirus 2 Australia/VIC2089/2020 | Severe acute respiratory syndrome coronavirus 2 B.1.617.2 strain YJ20210707-01 | Severe acute respiratory syndrome coronavirus 2 BA.1 strain YJ20220223 | Severe acute respiratory syndrome coronavirus 2 BA.2 strain YJ20220310 | Severe acute respiratory syndrome coronavirus 2 Bangladesh/SIRS-3473/2023 | Severe acute respiratory syndrome coronavirus 2 Beijing/IMEBJ01/2020 | Severe acute respiratory syndrome coronavirus 2 Beijing/IMEBJ05MASCp6/2020 | Severe acute respiratory syndrome coronavirus 2 Belgium/GHB-03021/2020 | Severe acute respiratory syndrome coronavirus 2 Belgium/rega-12211513/2020 | Severe acute respiratory syndrome coronavirus 2 Belgium/rega-20174/2021 | Severe acute respiratory syndrome coronavirus 2 Belgium/rega-7214/2021 | Severe acute respiratory syndrome coronavirus 2 Belgium/UZA-UA-CV8412993286/2022 | Severe acute respiratory syndrome coronavirus 2 Belguim/hCoV105 19/rega-1920/2021 | Severe acute respiratory syndrome coronavirus 2 Botswana/R40B59_BHP_3321001248/2021 | Severe acute respiratory syndrome coronavirus 2 Botswana/R40B60_BHP_3321001247/2021 | Severe acute respiratory syndrome coronavirus 2 Brazil/AM-992/2020 | Severe acute respiratory syndrome coronavirus 2 Brazil/AM-FIOCRUZ-20143138FN-R2/2020 | Severe acute respiratory syndrome coronavirus 2 California/CAL.20C/2020 | Severe acute respiratory syndrome coronavirus 2 Canada/ONON-VIDO-01-2/2020 | Severe acute respiratory syndrome coronavirus 2 Chile/MA-CADIUMAG-00881/2021 | Severe acute respiratory syndrome coronavirus 2 China/AP100/2021 | Severe acute respiratory syndrome coronavirus 2 China/CAS-B001/2020 | Severe acute respiratory syndrome coronavirus 2 China/WH-09/2020 | Severe acute respiratory syndrome coronavirus 2 CHN/Beijing_IME-BJ05-MASCp36/2020 | Severe acute respiratory syndrome coronavirus 2 CHN/SH01/2020 | Severe acute respiratory syndrome coronavirus 2 CMA3p20 | Severe acute respiratory syndrome coronavirus 2 Czech Republic/KNL_110119140/2021 | Severe acute respiratory syndrome coronavirus 2 CzechRepublic/951/2020 | Severe acute respiratory syndrome coronavirus 2 D614G virus LSPQ/231457/2020 | Severe acute respiratory syndrome coronavirus 2 Denmark/DCGC-352605/2022 | Severe acute respiratory syndrome coronavirus 2 Denmark/DCGC-493190/2022 | Severe acute respiratory syndrome coronavirus 2 Denmark/DCGC-647646/2023 | Severe acute respiratory syndrome coronavirus 2 Denmark/MinkCluster5/2020 | Severe acute respiratory syndrome coronavirus 2 Denmark/MinkVariant16/2020 | Severe acute respiratory syndrome coronavirus 2 DEU/Vero E6 cells/2021 | Severe acute respiratory syndrome coronavirus 2 DEU/VeroE6_210226_P2/2021 | Severe acute respiratory syndrome coronavirus 2 DNK/7023000080/2023 | Severe acute respiratory syndrome coronavirus 2 England/02/2020 | Severe acute respiratory syndrome coronavirus 2 England/204820464/2020 | Severe acute respiratory syndrome coronavirus 2 England/205261299/2020 | Severe acute respiratory syndrome coronavirus 2 England/20I/501Y.V1.HMPP1/2020 | Severe acute respiratory syndrome coronavirus 2 England/BristolplusE484K/2021 | Severe acute respiratory syndrome coronavirus 2 England/CAMC-14C9C71/2021 | Severe acute respiratory syndrome coronavirus 2 England/H204661641/2020 | Severe acute respiratory syndrome coronavirus 2 England/MIG457/2020 | Severe acute respiratory syndrome coronavirus 2 England/MILK-2D6B000/2021 | Severe acute respiratory syndrome coronavirus 2 England/MILK-9E05B3/2020 | Severe acute respiratory syndrome coronavirus 2 FRA/IHUCOVID-S0044/2023 | Severe acute respiratory syndrome coronavirus 2 FRA/IHUCOVID-S0085/2023 | Severe acute respiratory syndrome coronavirus 2 France/CVL-IPP25260/2022 | Severe acute respiratory syndrome coronavirus 2 France/CVL-SC719/2020 | Severe acute respiratory syndrome coronavirus 2 France/GES-1973/2020 | Severe acute respiratory syndrome coronavirus 2 France/GES-HMN-21112100277/2021 | Severe acute respiratory syndrome coronavirus 2 France/IDF-APHP-HEGP-20-23-2131905084/2021 | Severe acute respiratory syndrome coronavirus 2 France/IDF-CERBAHC-AHF55VBGXJ-S83/2021 | Severe acute respiratory syndrome coronavirus 2 France/IDF-IPP00078/2021 | Severe acute respiratory syndrome coronavirus 2 France/PAC-IHU-102340/2023 | Severe acute respiratory syndrome coronavirus 2 France/un-IHUMI-088071/2022 | Severe acute respiratory syndrome coronavirus 2 France/un-IHUMI-089580/2022 | Severe acute respiratory syndrome coronavirus 2 France/un-IHUMI-095448/2022 | Severe acute respiratory syndrome coronavirus 2 France/un-IHUMI-096119/2022 | Severe acute respiratory syndrome coronavirus 2 Germany/BavPat1/2020 | Severe acute respiratory syndrome coronavirus 2 Guangzhou/IQTC01/2020 | Severe acute respiratory syndrome coronavirus 2 HKG/HKU-001a/2020 | Severe acute respiratory syndrome coronavirus 2 Hong Kong/HKU-220712-004/2022 | Severe acute respiratory syndrome coronavirus 2 Hong Kong/HKU-691/2021 | Severe acute respiratory syndrome coronavirus 2 Hong Kong/Mesocricetus auratus/13_P2/2020 | Severe acute respiratory syndrome coronavirus 2 Hong Kong/VM21044713-1/2021 | Severe acute respiratory syndrome coronavirus 2 India/GJ-GBRC619/2021 | Severe acute respiratory syndrome coronavirus 2 India/KA-NIMH-SEQ-280/2021 | Severe acute respiratory syndrome coronavirus 2 India/MAR/CNRST-IND2/2021 | Severe acute respiratory syndrome coronavirus 2 India/MH-INSACOG-CSIR-NEERI1874/2022 | Severe acute respiratory syndrome coronavirus 2 India/MH-NCCS-DHW50453/2021 | Severe acute respiratory syndrome coronavirus 2 Infectious clone/Wash-B.1.1.28/2021 | Severe acute respiratory syndrome coronavirus 2 Infectious clone/Wash-B.1.351/2021 | Severe acute respiratory syndrome coronavirus 2 ITA/INMI1/2020 | Severe acute respiratory syndrome coronavirus 2 Italy/CAM-INM1-118/2020 | Severe acute respiratory syndrome coronavirus 2 Japan/ TY11-927-P1/2021 | Severe acute respiratory syndrome coronavirus 2 Japan/IC-0562/2021 | Severe acute respiratory syndrome coronavirus 2 Japan/QHN001/2020 | Severe acute respiratory syndrome coronavirus 2 Japan/QHN002/2020 | Severe acute respiratory syndrome coronavirus 2 Japan/TY/WK-521/ 2020 | Severe acute respiratory syndrome coronavirus 2 Japan/TY11-330-P1/2021 | Severe acute respiratory syndrome coronavirus 2 Japan/TY38-873P0/2021 | Severe acute respiratory syndrome coronavirus 2 Japan/TY40-158-P2/2022 | Severe acute respiratory syndrome coronavirus 2 Japan/TY40-385-P1/2022 | Severe acute respiratory syndrome coronavirus 2 Japan/TY41-702-P1/2022 | Severe acute respiratory syndrome coronavirus 2 Japan/TY41-716-P0/2022 | Severe acute respiratory syndrome coronavirus 2 Japan/TY41-795-P0/2022 | Severe acute respiratory syndrome coronavirus 2 Japan/TY41-795-P1/2022 | Severe acute respiratory syndrome coronavirus 2 Japan/TY41-796-P1/2022 | Severe acute respiratory syndrome coronavirus 2 Japan/TY7-501/2021 | Severe acute respiratory syndrome coronavirus 2 Japan/TY7-503/2021 | Severe acute respiratory syndrome coronavirus 2 Japan/TY8-612-P1/2021 | Severe acute respiratory syndrome coronavirus 2 Japan/UT-NCD1288-2N/2022 | Severe acute respiratory syndrome coronavirus 2 Japan/UT-NCGM02/2020 | Severe acute respiratory syndrome coronavirus 2 Jiangsu/JS02/2020 | Severe acute respiratory syndrome coronavirus 2 KOR/NCCP 43439/2023 | Severe acute respiratory syndrome coronavirus 2 Mouse-Adapted MA10 Variant | Severe acute respiratory syndrome coronavirus 2 Munich isolate 984 | Severe acute respiratory syndrome coronavirus 2 Munster/FI110320/1/2020 | Severe acute respiratory syndrome coronavirus 2 Netherlands/NoordHolland_10159/2021 | Severe acute respiratory syndrome coronavirus 2 Netherlands/NoordHolland_10915/2021 | Severe acute respiratory syndrome coronavirus 2 Omicron KP.3 (EPI_SET_240529sa) | Severe acute respiratory syndrome coronavirus 2 Pseudovirus/Wu01/Wuhan-Hu-1/2020 | Severe acute respiratory syndrome coronavirus 2 Shenzhen/SZTH-003/2020 | Severe acute respiratory syndrome coronavirus 2 Singapore/1466/2020 | Severe acute respiratory syndrome coronavirus 2 Singapore/239/2021 | Severe acute respiratory syndrome coronavirus 2 South Africa/20I/501.V2.HV001/2020 | Severe acute respiratory syndrome coronavirus 2 South Africa/C.1.2/2021 | Severe acute respiratory syndrome coronavirus 2 South Africa/CERI-KRISP-K032307/2021 | Severe acute respiratory syndrome coronavirus 2 South Africa/KRISP-EC-K005321/2020 | Severe acute respiratory syndrome coronavirus 2 South Africa/KRISP-K005325/2020 | Severe acute respiratory syndrome coronavirus 2 South Africa/NHLS-UCT-GS-0683/2020 | Severe acute respiratory syndrome coronavirus 2 South Africa/NICD-N21671/2021 | Severe acute respiratory syndrome coronavirus 2 South Africa/NICD-N22239/2021 | Severe acute respiratory syndrome coronavirus 2 South Africa/NICD-R13515/2023 | Severe acute respiratory syndrome coronavirus 2 South Africa/Tygerberg-461/2020 | Severe acute respiratory syndrome coronavirus 2 South Korea/KUMC17/2020 | Severe acute respiratory syndrome coronavirus 2 South Korea/NMC-nCoV02/2020 | Severe acute respiratory syndrome coronavirus 2 Spain/MC-HCUVA-20054722/2022 | Severe acute respiratory syndrome coronavirus 2 Switzerland/GE9586/2020 | Severe acute respiratory syndrome coronavirus 2 Taiwan/CGMH-CGU-01/2020 | Severe acute respiratory syndrome coronavirus 2 Tokyo/UT-NCGM02/2020 | Severe acute respiratory syndrome coronavirus 2 Turkey/HSGM-FS976/2021 | Severe acute respiratory syndrome coronavirus 2 Uganda/A23.1/2020 | Severe acute respiratory syndrome coronavirus 2 USA-WA1/2020 | Severe acute respiratory syndrome coronavirus 2 USA/AZ-CDC-LC0521423/2022 | Severe acute respiratory syndrome coronavirus 2 USA/CA-CDC-STM-000017247/2021 | Severe acute respiratory syndrome coronavirus 2 USA/CA-CDPH-3000033435/2021 | Severe acute respiratory syndrome coronavirus 2 USA/CA-CDPH-3000048336/2021 | Severe acute respiratory syndrome coronavirus 2 USA/CA-COLOR-UCSF-CC353/2021 | Severe acute respiratory syndrome coronavirus 2 USA/CA-LACPHL-AH01469/2021 | Severe acute respiratory syndrome coronavirus 2 USA/CA-Stanford-15_S02/2021 | Severe acute respiratory syndrome coronavirus 2 USA/CA_CDC_5574/2020 | Severe acute respiratory syndrome coronavirus 2 USA/CO-CDPHE-2103721049/2022 | Severe acute respiratory syndrome coronavirus 2 USA/COR-22-063113/2022 | Severe acute respiratory syndrome coronavirus 2 USA/EHC_C19_2811C/2021 | Severe acute respiratory syndrome coronavirus 2 USA/IL-CDC-02983522-001/2020 | Severe acute respiratory syndrome coronavirus 2 USA/IL-CDC-STM-G6D8GUH6S/2022 | Severe acute respiratory syndrome coronavirus 2 USA/MA-CDC-LC1103680/2024 | Severe acute respiratory syndrome coronavirus 2 USA/MD-HP01542/2021 | Severe acute respiratory syndrome coronavirus 2 USA/MD-HP20874-PIDUYWZOWA/2021 | Severe acute respiratory syndrome coronavirus 2 USA/MD-HP24556-PIDGTQRIGP/2022 | Severe acute respiratory syndrome coronavirus 2 USA/MD-HP30386-PIDNBNVCCQ/2022 | Severe acute respiratory syndrome coronavirus 2 USA/MD-HP40900-PIDYSWHNUB/2022 | Severe acute respiratory syndrome coronavirus 2 USA/MD-HP47946-PIDOZJUORR/2023 | Severe acute respiratory syndrome coronavirus 2 USA/MDH-0841/2021 | Severe acute respiratory syndrome coronavirus 2 USA/MDHP24556/2022 | Severe acute respiratory syndrome coronavirus 2 USA/MI-UM-10052670540/2023 | Severe acute respiratory syndrome coronavirus 2 USA/NC-CDC-LC0928151/2022 | Severe acute respiratory syndrome coronavirus 2 USA/NJ-CDC-QDX48956285/2023 | Severe acute respiratory syndrome coronavirus 2 USA/NV-CDC-QDX39324200/2022 | Severe acute respiratory syndrome coronavirus 2 USA/NV-CDC-QDX39324276/2022 | Severe acute respiratory syndrome coronavirus 2 USA/NY-CDC-2-4242372/2021 | Severe acute respiratory syndrome coronavirus 2 USA/NY-CDC-LC1050334/2023 | Severe acute respiratory syndrome coronavirus 2 USA/NY-CDC-STM-JZW2JVBAH/2022 | Severe acute respiratory syndrome coronavirus 2 USA/NY-MSHSPSP-PV29995/2021 | Severe acute respiratory syndrome coronavirus 2 USA/NY-MSHSPSP-PV56475/2022 | Severe acute respiratory syndrome coronavirus 2 USA/NY-NP-DOH1/2021 | Severe acute respiratory syndrome coronavirus 2 USA/NY/NYCPHL-004382/2021 | Severe acute respiratory syndrome coronavirus 2 USA/PA-CDC-LC0583069/2022 | Severe acute respiratory syndrome coronavirus 2 USA/PHC658/2021 | Severe acute respiratory syndrome coronavirus 2 USA/VA-CDC-QDX39366627/2022 | Severe acute respiratory syndrome coronavirus 2 USA/WA-S16116/2022 | Severe acute respiratory syndrome coronavirus 2 USA/WA2/2020 | Severe acute respiratory syndrome coronavirus 2 USA/WI-UW-5250/2021 | Severe acute respiratory syndrome coronavirus 2 USA/WI-WSLH-221686/2021 | Severe acute respiratory syndrome coronavirus 2 Victoria/01/2020 | Severe acute respiratory syndrome coronavirus 2 VOC-202101/02 | Severe acute respiratory syndrome coronavirus 2 Wuhan/AMMS01/2020 | Severe acute respiratory syndrome coronavirus 2 Wuhan/Hu-1/2019 | Severe acute respiratory syndrome coronavirus 2 Wuhan/IVDC-HB-01/2019 | Severe acute respiratory syndrome coronavirus 2 Wuhan/IVDC-HB-envF13/2020 | Severe acute respiratory syndrome coronavirus 2 Wuhan/WIV04/2019 | Severe acute respiratory syndrome coronavirus Singapore/1017/2020 | Severe acute respiratory syndrome coronavirus USA/WY-WYPHL-24010663/2024 | Tylonycteris bat coronavirus HKU4	Betacoronavirus	Viruses	resolved_by_genus	1
+Bebaru virus | Chikungunya virus | Chikungunya virus CHIKV/ID/1985 RSUI | Chikungunya virus CHIKV/LR/2006 OPY1 | Chikungunya virus CHIKV/NI/1964 IBH35 | Chikungunya virus strain LR2006_OPY1 IMT/Reunion Island/2006 | Chikungunya virus strain S27-African prototype | Chikungunya virus strain Senegal 37997 | Mayaro virus | Onyong-nyong virus | Ross river virus (STRAIN T48) | Semliki Forest virus | Una virus	Alphavirus	Viruses	resolved_by_genus	1
+Betacoronavirus England 1 | Human betacoronavirus 2c EMC/2012 | Human betacoronavirus 2c Jordan-N3/2012 | Middle East respiratory syndrome-related coronavirus	Betacoronavirus	Viruses	resolved_by_genus	1
+Betapolyomavirus hominis | JC polyomavirus	Betapolyomavirus	Viruses	resolved_by_genus	1
+Bluetongue virus (serotype 1 / isolate Australia) | Bluetongue virus (serotype 13 / isolate USA) | Bluetongue virus 10 | Bluetongue virus 17	Orbivirus	Viruses	resolved_by_genus	1
+Bluetongue virus (serotype 1 / isolate Australia) | Epizootic hemorrhagic disease virus	Orbivirus	Viruses	resolved_by_genus	1
+Bluetongue virus 1 | Bluetongue virus 10 | Bluetongue virus 11 | Bluetongue virus 12 | Bluetongue virus 13 | Bluetongue virus 14 | Bluetongue virus 15 | Bluetongue virus 16 | Bluetongue virus 17 | Bluetongue virus 18 | Bluetongue virus 19 | Bluetongue virus 2 | Bluetongue virus 20 | Bluetongue virus 21 | Bluetongue virus 22 | Bluetongue virus 23 | Bluetongue virus 24 | Bluetongue virus 3 | Bluetongue virus 4 | Bluetongue virus 5 | Bluetongue virus 6 | Bluetongue virus 7 | Bluetongue virus 8 | Bluetongue virus 9	Orbivirus	Viruses	resolved_by_genus	1
+Bluetongue virus 16 BN96/16	Orbivirus	Viruses	resolved_by_genus	1
+Borreliella burgdorferi | Chlamydia pneumoniae | Chlamydia psittaci | Chlamydia trachomatis A/HAR-13 | Chlamydia trachomatis Serovar B | Chlamydia trachomatis Serovar C | Chlamydia trachomatis Serovar L2 | Mycobacterium tuberculosis	Borreliella	Prokaryotes	resolved_by_genus	1
+Bos taurus | Homo sapiens | Human betaherpesvirus 5 | Human herpesvirus 5 strain AD169	Cytomegalovirus	Viruses	resolved_by_genus	1
+Bovine Schmallenberg virus BH80/Germany/2011 | Schmallenberg virus	Orthobunyavirus	Viruses	resolved_by_genus	1
+Bovine coronavirus | Bovine coronavirus 66/H | Bovine coronavirus Kakegawa	Betacoronavirus	Viruses	resolved_by_genus	1
+Bovine ephemeral fever virus BB7721	Ephemerovirus	Viruses	resolved_by_genus	1
+Bovine orthopneumovirus | human respiratory syncytial virus | Human Respiratory syncytial virus 9320 | Human respiratory syncytial virus A | Human respiratory syncytial virus A strain Long | Human respiratory syncytial virus A2	Orthopneumovirus	Viruses	resolved_by_genus	1
+Bovine viral diarrhea virus 1 BJ-11	Pestivirus	Viruses	resolved_by_genus	1
+Bovine viral diarrhea virus 1 | Bovine viral diarrhea virus 1-CP7 | Bovine viral diarrhea virus 1-NADL | Bovine viral diarrhea virus strain Oregon C24V | Bovine viral diarrhea virus strain Trangie Y546	Pestivirus	Viruses	resolved_by_genus	1
+Brucella abortus bv. 1 | Brucella anthropi | Brucella melitensis bv. 1 str. 16M | Brucella suis 1330 | Phyllobacterium myrsinacearum	Brucella	Prokaryotes	resolved_by_genus	1
+Brucella melitensis bv. 1 str. 16M | Brucella ovis 020 | Brucella ovis 63/290	Brucella	Prokaryotes	resolved_by_genus	1
+Brucella melitensis | Brucella melitensis biovar Melitensis	Brucella	Prokaryotes	resolved_by_genus	1
+Brucella ovis 020	Brucella	Prokaryotes	resolved_by_genus	1
+Brucella ovis Reo 198	Brucella	Prokaryotes	resolved_by_genus	1
+Bundibugyo virus | Ebola virus | Ebola virus - Mayinga, Zaire, 1976 | Reston ebolavirus - Reston | Sudan ebolavirus | Tai Forest ebolavirus | Zaire ebolavirus | Zaire ebolavirus Makona	Orthoebolavirus	Viruses	resolved_by_genus	1
+Bundibugyo virus | Ebola virus | Ebola virus - Mayinga, Zaire, 1976 | Reston ebolavirus | Sudan ebolavirus | Zaire ebolavirus | Zaire ebolavirus Makona	Orthoebolavirus	Viruses	resolved_by_genus	1
+Bundibugyo virus | Sudan ebolavirus | Zaire ebolavirus	Orthoebolavirus	Viruses	resolved_by_genus	1
+California encephalitis virus | Jamestown Canyon virus | Jerry Slough virus | Keystone virus | La Crosse virus | San Angelo virus | Snowshoe hare virus	Orthobunyavirus	Viruses	resolved_by_genus	1
+Candida albicans KIT 1113	Candida	Eukaryotes	resolved_by_genus	1
+Candida albicans | Pseudomonas aeruginosa | Pseudomonas aeruginosa PAK	Pseudomonas	Prokaryotes	resolved_by_genus	1
+Canine Distemper Virus strain PS	Morbillivirus	Viruses	resolved_by_genus	1
+Canine distemper virus strain 202401	Morbillivirus	Viruses	resolved_by_genus	1
+Canine distemper virus strain 851 | Canine distemper virus strain Onderstepoort	Morbillivirus	Viruses	resolved_by_genus	1
+Canine distemper virus strain NJ(11)2	Morbillivirus	Viruses	resolved_by_genus	1
+Canine distemper virus strain Onderstepoort | Phocine distemper virus 2558/Han 88	Morbillivirus	Viruses	resolved_by_genus	1
+Canine parvovirus | Feline panleukopenia virus | Mink enteritis virus strain Abashiri	Protoparvovirus	Viruses	resolved_by_genus	1
+Chikungunya virus MY/08/065	Alphavirus	Viruses	resolved_by_genus	1
+Chikungunya virus strain LR2006_OPY1 IMT/Reunion Island/2006	Alphavirus	Viruses	resolved_by_genus	1
+Chionoecetes opilio | Gallus gallus | Haliotis rufescens | Homarus americanus | Penaeus chinensis | Penaeus monodon	Penaeus	Eukaryotes	resolved_by_genus	1
+Chlamydia abortus | Chlamydophila abortus B-577	Chlamydia	Prokaryotes	resolved_by_genus	1
+Chlamydia trachomatis Serovar A | Chlamydia trachomatis Serovar H | Chlamydia trachomatis Serovar J | Chlamydia trachomatis serovar K	Chlamydia	Prokaryotes	resolved_by_genus	1
+Chlamydia trachomatis Serovar B | Chlamydia trachomatis Serovar C	Borreliella	Prokaryotes	resolved_by_genus	1
+Chlamydia trachomatis Serovar C | Chlamydia trachomatis Serovar I	Borreliella	Prokaryotes	resolved_by_genus	1
+Chlamydia trachomatis Serovar Da	Chlamydia	Prokaryotes	resolved_by_genus	1
+Chlamydia trachomatis Serovar F	Chlamydia	Prokaryotes	resolved_by_genus	1
+Chlamydia trachomatis Serovar I	Chlamydia	Prokaryotes	resolved_by_genus	1
+Chlamydia trachomatis Serovar I | Chlamydia trachomatis Serovar J	Chlamydia	Prokaryotes	resolved_by_genus	1
+Chlamydia trachomatis Serovar J	Chlamydia	Prokaryotes	resolved_by_genus	1
+Chlamydia trachomatis | Chlamydia trachomatis A/HAR-13 | Chlamydia trachomatis D/UW-3/CX | Chlamydia trachomatis E/Bour | Chlamydia trachomatis L2/434/Bu(i) | Chlamydia trachomatis Serovar A | Chlamydia trachomatis Serovar B | Chlamydia trachomatis Serovar C | Chlamydia trachomatis Serovar D | Chlamydia trachomatis Serovar Da | Chlamydia trachomatis Serovar E | Chlamydia trachomatis Serovar F | Chlamydia trachomatis Serovar H | Chlamydia trachomatis Serovar I | Chlamydia trachomatis serovar K | Chlamydia trachomatis Serovar L1 | Chlamydia trachomatis Serovar L2 | Chlamydia trachomatis Serovar L3	Borreliella	Prokaryotes	resolved_by_genus	1
+Chlamydia trachomatis | Chlamydia trachomatis Serovar L2	Borreliella	Prokaryotes	resolved_by_genus	1
+Chlamydia trachomatis | Chlamydia trachomatis serovar K	Chlamydia	Prokaryotes	resolved_by_genus	1
+Chlorocebus aethiops | Escherichia coli | Homo sapiens | Human alphaherpesvirus 1 | Human alphaherpesvirus 2 | Human alphaherpesvirus 3 | Human betaherpesvirus 5 | human gammaherpesvirus 4	Simplexvirus	Viruses	resolved_by_genus	1
+Chlorocebus aethiops | Mus musculus	Mus	Eukaryotes	resolved_by_genus	1
+Classical swine fever virus LPC/AHRI	Pestivirus	Viruses	resolved_by_genus	1
+Classical swine fever virus | Classical swine fever virus 94.4/IL/94/TWN	Pestivirus	Viruses	resolved_by_genus	1
+Clostridioides difficile | Clostridioides difficile genomovar ribotype_087	Clostridioides	Prokaryotes	resolved_by_genus	1
+Clostridioides difficile | Clostridium difficile VPI 10463	Clostridioides	Prokaryotes	resolved_by_genus	1
+Clostridium botulinum A 1	Clostridium	Prokaryotes	resolved_by_genus	1
+Clostridium botulinum B 111	Clostridium	Prokaryotes	resolved_by_genus	1
+Clostridium botulinum D | Clostridium botulinum D 1873	Clostridium	Prokaryotes	resolved_by_genus	1
+Clostridium botulinum E | Clostridium botulinum str. Iwanei E	Clostridium	Prokaryotes	resolved_by_genus	1
+Clostridium botulinum F NCTC 10281	Clostridium	Prokaryotes	resolved_by_genus	1
+Clostridium botulinum | Clostridium botulinum A	Clostridium	Prokaryotes	resolved_by_genus	1
+Clostridium difficile VPI 10463	Clostridioides	Prokaryotes	resolved_by_genus	1
+Cowpox virus (strain Brighton KR 2) | Ectromelia virus | Rabbitpox virus | Vaccinia virus IHD-J | Vaccinia virus Lister | Vaccinia virus NYCBH - Dryvax | Vaccinia virus WR	Orthopoxvirus	Viruses	resolved_by_genus	1
+Coxsackievirus B1 | Coxsackievirus B4 | Echovirus E30 | Swine vesicular disease virus (STRAIN H/3 '76) | Swine vesicular disease virus (STRAIN UKG/27/72)	Enterovirus	Viruses	resolved_by_genus	1
+Cricetinae | Dengue virus 1 Nauru/West Pac/1974 | Dengue virus 1 Sri Lanka 3146 | Dengue virus 1 strain 128 | Dengue virus 1 strain TVP-2130 | Dengue virus 1 strain TVP-5175 | Dengue virus 2 16681-PDK53 | Dengue virus 2 Burkina Faso/ArA6894/1986 | Dengue virus 2 Guinea/PM33974/1981 | Dengue virus 2 New Guinea C | Dengue virus 2 Peru/IQT2913/1996 | Dengue virus 2 strain 43 | Dengue virus 2 Thailand/16681/84 | Dengue virus 2 Thailand/C0477 | Dengue virus 2 Thailand/NGS-C/1944 | Dengue virus 3 China/80-2/1980 | Dengue virus 3 Philippines/H87/1956 | Dengue virus 3 strain 16652 | Dengue virus 3 UNC3006 | Dengue virus 3 UNC3018 | Dengue virus 3 UNC3043 | Dengue virus 3 UNC3044 | Dengue virus 3 UNC3046 | Dengue virus 3 UNC3049 | Dengue virus 3 UNC3050 | Dengue virus 4 1036 | Dengue virus 4 P75-514 | Dengue virus 4 Philippines/H241/1956 | Dengue virus 4 strain B5 | Dengue virus 4 TVP-376 | Dengue virus 4 TVP-986 | dengue virus type 1 | Dengue virus type 1 Hawaii | Dengue virus type 1 strain 16007 | dengue virus type 2 | dengue virus type 3 | dengue virus type 4 | Homo sapiens | Japanese encephalitis virus | Japanese encephalitis virus Beijing-1 | Tick-borne encephalitis virus | Tick-borne encephalitis virus (strain Senzhang) | West Nile virus | West Nile virus strain Chin01 | Yellow fever virus 17D	Orthoflavivirus	Viruses	resolved_by_genus	1
+Dengue virus 1 Mochizuki	Orthoflavivirus	Viruses	resolved_by_genus	1
+Dengue virus 1 Nauru/West Pac/1974 | Dengue virus type 1 strain 16007	Mesocricetus	Eukaryotes	resolved_by_genus	1
+Dengue virus 1 Sri Lanka 3146	Mesocricetus	Eukaryotes	resolved_by_genus	1
+Dengue virus 1 strain TVP-5175	Mesocricetus	Eukaryotes	resolved_by_genus	1
+Dengue virus 2 Malaysia M2 | dengue virus type 2	Orthoflavivirus	Viruses	resolved_by_genus	1
+Dengue virus 2 Puerto Rico/PR159-S1/1969 | Dengue virus 2 Thailand/NGS-C/1944 | dengue virus type 2	Orthoflavivirus	Viruses	resolved_by_genus	1
+Dengue virus 2 Thailand/16681/84 | dengue virus type 2	Orthoflavivirus	Viruses	resolved_by_genus	1
+Dengue virus 3 UNC3006 | dengue virus type 3	Mesocricetus	Eukaryotes	resolved_by_genus	1
+Dengue virus 3 strain 16652	Mesocricetus	Eukaryotes	resolved_by_genus	1
+Dengue virus 3 strain 16652 | Dengue virus 3 UNC3049	Mesocricetus	Eukaryotes	resolved_by_genus	1
+Dengue virus 4 1036 | dengue virus type 1 | dengue virus type 2 | Zika virus | ZIKV/H. sapiens/Brazil/KU497555/2015 | ZIKV/H. sapiens/French Polynesia/PF13/2013 | ZIKV/H. sapiens/Italy/10552/2016 | ZIKV/H. sapiens/Malaysia/P6740/1947 | ZIKV/H. sapiens/Martinique/MRS_OPYPaRi/2015 | ZIKV/H. sapiens/PRI/PRVABC59/2015 | ZIKV/H. sapiens/Senegal/41519/1982 | ZIKV/H. sapiens/Uganda/MR-766/1947	Orthoflavivirus	Viruses	resolved_by_genus	1
+Dengue virus 4 Dominica/814669/1981 | Dengue virus 4 Philippines/H241/1956	Orthoflavivirus	Viruses	resolved_by_genus	1
+Dengue virus | Dengue virus 1 Mochizuki | Dengue virus 1 Nauru/West Pac/1974 | Dengue virus 2 New Guinea C | Dengue virus 2 S-16803 | Dengue virus 2 Thailand/16681/84 | Dengue virus 3 Philippines/H87/1956 | Dengue virus 4 1036 | Dengue virus 4 Cambodia/U0811386/2010 | Dengue virus 4 French Polynesia/PF09/220709-54/2009 | Dengue virus 4 Sri Lanka/KJ160504/1992 | Dengue virus 4 TVP-376 | dengue virus type 1 | Dengue virus type 1 Hawaii | dengue virus type 2 | dengue virus type 3 | Dengue virus type 3 CH53489 | dengue virus type 4 | Japanese encephalitis virus JaGAr-01 | West Nile virus | ZIKV/H. sapiens/French Polynesia/PF13/2013 | ZIKV/H. sapiens/PRI/PRVABC59/2015	Orthoflavivirus	Viruses	resolved_by_genus	1
+Dengue virus | Japanese encephalitis virus | Tick-borne encephalitis virus | Tick-borne encephalitis virus (STRAIN SOFJIN) | Tick-borne encephalitis virus (WESTERN SUBTYPE) - Neudoerfl | West Nile virus | Zika virus	Orthoflavivirus	Viruses	resolved_by_genus	1
+Dengue virus | dengue virus type 1	Orthoflavivirus	Viruses	resolved_by_genus	1
+Dengue virus | dengue virus type 2	Orthoflavivirus	Viruses	resolved_by_genus	1
+Dengue virus | dengue virus type 4	Orthoflavivirus	Viruses	resolved_by_genus	1
+Dermatophagoides farinae | Dermatophagoides pteronyssinus	Dermatophagoides	Eukaryotes	resolved_by_genus	1
+Dermatophagoides farinae | Dermatophagoides pteronyssinus | Euroglyphus maynei	Dermatophagoides	Eukaryotes	resolved_by_genus	1
+Dragon grouper nervous necrosis virus | Redspotted grouper nervous necrosis virus	Betanodavirus	Viruses	resolved_by_genus	1
+Duck circovirus SXD1	Circovirus	Viruses	resolved_by_genus	1
+Duck hepatitis A virus 1 LY0801	Avihepatovirus	Viruses	resolved_by_genus	1
+Duck hepatitis A virus 1 LY0801 | Duck hepatitis A virus 3 SD1201	Avihepatovirus	Viruses	resolved_by_genus	1
+Duck hepatitis A virus 3 SD1201	Avihepatovirus	Viruses	resolved_by_genus	1
+Eastern equine encephalitis virus (strain PE-6)	Alphavirus	Viruses	resolved_by_genus	1
+Eastern equine encephalitis virus | Eastern equine encephalitis virus SV	Alphavirus	Viruses	resolved_by_genus	1
+Ebola virus - Mayinga, Zaire, 1976 | Zaire ebolavirus	Orthoebolavirus	Viruses	resolved_by_genus	1
+Enterovirus A71 | Human enterovirus 71 (strain BRCR)	Enterovirus	Viruses	resolved_by_genus	1
+Enterovirus C | Human poliovirus 1 Mahoney	Enterovirus	Viruses	resolved_by_genus	1
+Enterovirus C | Human poliovirus 1 Mahoney | Human poliovirus 1 strain Sabin | Human poliovirus 2 (strain MEF-1) | Human poliovirus 2 (strain Sabin) | Human poliovirus 3 strain Sabin | Poliovirus 1 | Poliovirus 3	Enterovirus	Viruses	resolved_by_genus	1
+Epstein-barr virus strain p3hr-1 | human gammaherpesvirus 4 | Human herpesvirus 4 strain B95-8	Lymphocryptovirus	Viruses	resolved_by_genus	1
+Equid alphaherpesvirus 4 | Equid herpesvirus 4 TH20	Varicellovirus	Viruses	resolved_by_genus	1
+Equine arteritis virus | Equine arteritis virus Bucyrus	Alphaarterivirus	Viruses	resolved_by_genus	1
+Equine rhinitis B virus 2 strain 313/75	Erbovirus	Viruses	resolved_by_genus	1
+Escherichia coli JK002 | Escherichia coli O157:H7 str. EDL933	Escherichia	Prokaryotes	resolved_by_genus	1
+Escherichia coli | Homo sapiens | Human alphaherpesvirus 1 | Human alphaherpesvirus 3 | Human betaherpesvirus 5 | human gammaherpesvirus 4 | Human herpesvirus 4 strain B95-8	Simplexvirus	Viruses	resolved_by_genus	1
+Escherichia coli | Homo sapiens | Human alphaherpesvirus 1 | human gammaherpesvirus 4	Simplexvirus	Viruses	resolved_by_genus	1
+Escherichia coli | Homo sapiens | Human betaherpesvirus 5 | human gammaherpesvirus 4 | Human herpesvirus 4 strain B95-8	Cytomegalovirus	Viruses	resolved_by_genus	1
+European bat lyssavirus 1 | European bat lyssavirus 2 | Lyssavirus aravan | Lyssavirus australis | Lyssavirus duvenhage | Lyssavirus irkut | Lyssavirus khujand | Lyssavirus rabies | Rabies virus CVS | Rabies virus CVS-11 | Rabies virus ERA | Rabies virus HEP-FLURY | Rabies virus Ontario skunk | Rabies virus RC-HL | Rabies virus silver-haired bat-associated SHBRV | Rabies virus strain Pasteur vaccin	Lyssavirus	Viruses	resolved_by_genus	1
+Feline calicivirus strain CFI/68 FIV | Feline calicivirus strain F9 | Feline calicivirus strain Japanese F4	Vesivirus	Viruses	resolved_by_genus	1
+Feline infectious peritonitis virus (strain 79-1146) | Porcine transmissible gastroenteritis coronavirus strain Purdue | Transmissible gastroenteritis virus	Alphacoronavirus	Viruses	resolved_by_genus	1
+Foot-and-mouth disease virus (strain O1) (O/Taiwan/1/97) | Foot and mouth disease virus O/TAI/189/1987	Aphthovirus	Viruses	resolved_by_genus	1
+Foot-and-mouth disease virus (strain O1) (O1 Brugge)	Aphthovirus	Viruses	resolved_by_genus	1
+Foot-and-mouth disease virus (strain O1) (O1 Kaufbeuren) | Foot-and-mouth disease virus (strain O1) Kaufbeuren	Aphthovirus	Viruses	resolved_by_genus	1
+Foot-and-mouth disease virus (strain O1) | Foot-and-mouth disease virus (strain O1) (O1BFS 1860)	Aphthovirus	Viruses	resolved_by_genus	1
+Foot-and-mouth disease virus - type A (strain A22 Iraq)	Aphthovirus	Viruses	resolved_by_genus	1
+Foot-and-mouth disease virus - type A (strain A22 Iraq) | Foot-and-mouth disease virus (strain A12) | Foot-and-mouth disease virus (strain O1) (O1 Campos) | Foot-and-mouth disease virus (strain O1) (O1 Kaufbeuren) | Foot-and-mouth disease virus A/HuBWH/CHA/2009 | Foot-and-mouth disease virus O | Foot-and-mouth disease virus O/HN/CHA/93 | Foot-and-mouth disease virus O/Mya/98 | Foot-and-mouth disease virus O/Tibet/CHA/99 | Foot and mouth disease virus A/AF72	Aphthovirus	Viruses	resolved_by_genus	1
+Foot-and-mouth disease virus - type Asia 1 Shamir | Foot-and-mouth disease virus (strain A24 Cruzeiro) | Foot-and-mouth disease virus (strain O1) (O1BFS 1860) | Foot-and-mouth disease virus A/TUR/14/98 | Foot-and-mouth disease virus C1 | Foot-and-mouth disease virus O	Aphthovirus	Viruses	resolved_by_genus	1
+Foot-and-mouth disease virus - type Asia 1 YS/CHA/05	Aphthovirus	Viruses	resolved_by_genus	1
+Foot-and-mouth disease virus - type O (O/SKR/2002)	Aphthovirus	Viruses	resolved_by_genus	1
+Foot-and-mouth disease virus - type SAT 1 (Strain Bot 1/68)	Aphthovirus	Viruses	resolved_by_genus	1
+Foot-and-mouth disease virus - type SAT 2 (Strain Ken 3/57)	Aphthovirus	Viruses	resolved_by_genus	1
+Foot-and-mouth disease virus - type SAT 3 (Strain Bec 1/65)	Aphthovirus	Viruses	resolved_by_genus	1
+Foot-and-mouth disease virus C-S8c1 | Foot-and-mouth disease virus O	Aphthovirus	Viruses	resolved_by_genus	1
+Foot-and-mouth disease virus C1 CS8	Aphthovirus	Viruses	resolved_by_genus	1
+Foot-and-mouth disease virus | Foot-and-mouth disease virus - type A (strain A22 Iraq) | Foot-and-mouth disease virus - type Asia 1 IND63/1972 | Foot-and-mouth disease virus - type Asia 1 Nepal 29/97 | Foot-and-mouth disease virus - type Asia 1 YS/CHA/05 | Foot-and-mouth disease virus - type SAT 2 (strain Rho 1/48) | Foot-and-mouth disease virus - type SAT 3 (strain ZIM 4/81) | Foot-and-mouth disease virus (strain A10-61) | Foot-and-mouth disease virus (strain A12) | Foot-and-mouth disease virus (strain A24 Cruzeiro) | Foot-and-mouth disease virus (strain C1-Santa Pau) | Foot-and-mouth disease virus (strain C3 Indaial) | Foot-and-mouth disease virus (strain O1) (O/Taiwan/1/97) | Foot-and-mouth disease virus (strain O1) (O1 Brugge) | Foot-and-mouth disease virus (strain O1) (O1 Manisa) | Foot-and-mouth disease virus (strain O1) (O1BFS 1860) | Foot-and-mouth disease virus (strain O1) (O1BFS) | Foot-and-mouth disease virus (strain O1) Kaufbeuren | Foot-and-mouth disease virus A | Foot-and-mouth disease virus A10/Holland | Foot-and-mouth disease virus Asia 1 | Foot-and-mouth disease virus C-S8c1 | Foot-and-mouth disease virus C1 | Foot-and-mouth disease virus C1 (strain Noville) | Foot-and-mouth disease virus C1 Brescia It/64 | Foot-and-mouth disease virus C3 | Foot-and-mouth disease virus C3 (strain Resendne-Br/55) | Foot-and-mouth disease virus O | Foot-and-mouth disease virus O/Mya/98 | Foot-and-mouth disease virus SAT 2 | Foot and mouth disease virus A/TAI/ASIA/Sea97/NP05/2019 | Foot and mouth disease virus C | Foot and mouth disease virus O/TAI/189/1987	Aphthovirus	Viruses	resolved_by_genus	1
+Francisella tularensis subsp. holarctica LVS | Francisella tularensis subsp. tularensis SCHU S4 | Homo sapiens | Mus musculus	Mus	Eukaryotes	resolved_by_genus	1
+Getah virus (strain GX201808)	Alphavirus	Viruses	resolved_by_genus	1
+Goose astrovirus SCG3	Avastrovirus	Viruses	resolved_by_genus	1
+Goose astrovirus TZ03	Avastrovirus	Viruses	resolved_by_genus	1
+Goose parvovirus NP5	Dependoparvovirus	Viruses	resolved_by_genus	1
+Guertu virus strain DXM	Bandavirus	Viruses	resolved_by_genus	1
+Guertu virus strain DXM | Severe fever with thrombocytopenia syndrome virus strain WCH	Bandavirus	Viruses	resolved_by_genus	1
+H1N1 subtype | Influenza A virus (A/England/333/1980(H1N1)) | Influenza A virus (A/Puerto Rico/8/1934(H1N1))	Alphainfluenzavirus	Viruses	resolved_by_genus	1
+H7N1 subtype | Influenza A virus (A/environment/Suzhou/SZ19/2014(H7N9)) | Influenza A virus (A/Puerto Rico/8/1934(H1N1)) | Influenza A virus (A/X-31(H3N2))	Alphainfluenzavirus	Viruses	resolved_by_genus	1
+H7N3 subtype | Influenza A virus (A/Anhui/1-JCVI1_RG2/2013(H7N9)) | Influenza A virus (A/chicken/Huadong/4/2008(H5N1)) | Influenza A virus (A/chicken/Pakistan/UDL-01/2008(H9N2)) | Influenza A virus (A/chicken/Shanxi/2/2006(H5N1))	Alphainfluenzavirus	Viruses	resolved_by_genus	1
+H7N9 subtype | Influenza A virus (A/Anhui/PA-1/2013(H7N9))	Alphainfluenzavirus	Viruses	resolved_by_genus	1
+H7N9 subtype | Influenza A virus (A/Shanghai/02/2013(H7N9)) | Influenza A virus (A/tree sparrow/Shanghai/01/2013(H7N9))	Alphainfluenzavirus	Viruses	resolved_by_genus	1
+HIV-1 CRF01_AE | HIV-1 group M | HIV-1 M:A | HIV-1 M:B | HIV-1 M:B_HXB2R | HIV-1 M:C | HIV-1 M:CRF01_AE | HIV-1 M:D | HIV-1 M:G | Homo sapiens | Human immunodeficiency virus 1 | Human immunodeficiency virus type 1 (isolate YU2) | Human immunodeficiency virus type 1 (JRCSF ISOLATE) | Human immunodeficiency virus type 1 (SF162 ISOLATE) | Simian-Human immunodeficiency virus	Lentivirus	Viruses	resolved_by_genus	1
+HIV-1 M:B | Human immunodeficiency virus 1	Lentivirus	Viruses	resolved_by_genus	1
+HIV-1 M:C | Human immunodeficiency virus 1	Lentivirus	Viruses	resolved_by_genus	1
+Haemophilus influenzae 6U	Haemophilus	Prokaryotes	resolved_by_genus	1
+Haemophilus influenzae MinnA | Haemophilus influenzae Serotype B	Haemophilus	Prokaryotes	resolved_by_genus	1
+Haemophilus influenzae NTHi 1479 | Haemophilus influenzae strain 1479	Haemophilus	Prokaryotes	resolved_by_genus	1
+Haemophilus influenzae Strain Eagan	Haemophilus	Prokaryotes	resolved_by_genus	1
+Haemophilus influenzae strain 1479	Haemophilus	Prokaryotes	resolved_by_genus	1
+Haemophilus influenzae | Haemophilus influenzae ATCC 9795	Haemophilus	Prokaryotes	resolved_by_genus	1
+Hantaan virus 76-118 | Orthohantavirus prospectense | Puumala virus sotkamo/v-2969/81 | Seoul virus SR11	Orthohantavirus	Viruses	resolved_by_genus	1
+Hendra virus genotype 2	Henipavirus	Viruses	resolved_by_genus	1
+Hendra virus genotype 2 | Henipavirus hendraense	Henipavirus	Viruses	resolved_by_genus	1
+Henipavirus nipahense	Henipavirus	Viruses	resolved_by_genus	1
+Hepacivirus hominis | Hepatitis C virus (isolate 1) | Hepatitis C virus (isolate Con1) | Hepatitis C virus (isolate H) | Hepatitis C virus (isolate H77) | Hepatitis C virus ED43 | Hepatitis C virus genotype 1 | hepatitis C virus genotype 1a | Hepatitis C virus genotype 2 | Hepatitis C virus genotype 2 x | Hepatitis C virus genotype 3 | Hepatitis C virus genotype 4 | Hepatitis C virus genotype 4 UNK4.11.1 | Hepatitis C virus genotype 4 UNK4.21.16 | Hepatitis C virus genotype 5 | Hepatitis C virus genotype 5 UNK5.15.7 | Hepatitis C virus genotype 6 | Hepatitis C virus genotype 6 UNK6.5.340 | Hepatitis C virus isolate HC-J4 | Hepatitis C virus isolate HC-J6 | Hepatitis C virus isolate HC-J8 | Hepatitis C virus JFH-1 | Hepatitis C virus S52 | Hepatitis C virus SA13 | Hepatitis C virus subtype 1a KP-S9 | Hepatitis C virus subtype 1b | Hepatitis C virus subtype 1b AD78 | Hepatitis C virus subtype 1b OH8 | Hepatitis C virus subtype 1b UKN1b12.6 | Hepatitis C virus subtype 1b UKN1b5.23 | Hepatitis C virus subtype 2a | Hepatitis C virus subtype 2a J6E3 | Hepatitis C virus subtype 2b | Hepatitis C virus subtype 2b UNK2B1.1 | Hepatitis C virus subtype 2c | Hepatitis C virus subtype 2i UNK2a1.2 | Hepatitis C virus subtype 3a | Hepatitis C virus subtype 3a UNK3a1.28 | Hepatitis C virus subtype 3a UNK3a1.9 | Hepatitis C virus subtype 4a | Hepatitis C virus subtype 4d | Hepatitis C virus subtype 5a | Hepatitis C virus subtype 6a | Hepatitis C virus subtype 6a HK6a | Recombinant Hepatitis C virus ED43(5'UTR-NS2)/JFH1_T827A,T977S | Recombinant Hepatitis C virus H77(5'UTR-NS2)/JFH1_V787A,Q1247L | Recombinant Hepatitis C virus HK6a(5'UTR-NS2)/JFH1_F350S,N417T | Recombinant Hepatitis C virus J4(5'UTR-NS2)/JFH1_F886L,Q1496L | Recombinant Hepatitis C virus J6(5'UTR-NS2)/JFH1 | Recombinant Hepatitis C virus S52(5'UTR-NS2)/JFH1_I793S, K1404Q	Hepacivirus	Viruses	resolved_by_genus	1
+Hepacivirus hominis | Hepatitis C virus (isolate 1) | hepatitis C virus genotype 1a	Hepacivirus	Viruses	resolved_by_genus	1
+Hepacivirus hominis | Hepatitis C virus (isolate BK)	Hepacivirus	Viruses	resolved_by_genus	1
+Hepacivirus hominis | Hepatitis C virus (isolate BK) | Hepatitis C virus subtype 1b	Hepacivirus	Viruses	resolved_by_genus	1
+Hepacivirus hominis | Hepatitis C virus (isolate Con1)	Hepacivirus	Viruses	resolved_by_genus	1
+Hepacivirus hominis | Hepatitis C virus (isolate H)	Hepacivirus	Viruses	resolved_by_genus	1
+Hepacivirus hominis | Hepatitis C virus (isolate H) | Hepatitis C virus (isolate Japanese)	Hepacivirus	Viruses	resolved_by_genus	1
+Hepacivirus hominis | Hepatitis C virus (isolate H77) | Hepatitis C virus (isolate Japanese) | Hepatitis C virus genotype 1 | Hepatitis C virus subtype 1a (isolate Gla) | Hepatitis C virus subtype 3a | Hepatitis C virus subtype 3a (isolate Gla)	Hepacivirus	Viruses	resolved_by_genus	1
+Hepacivirus hominis | Hepatitis C virus (isolate H77) | hepatitis C virus genotype 1a | Hepatitis C virus subtype 1b	Hepacivirus	Viruses	resolved_by_genus	1
+Hepacivirus hominis | Hepatitis C virus ED43	Hepacivirus	Viruses	resolved_by_genus	1
+Hepacivirus hominis | Hepatitis C virus SA13	Hepacivirus	Viruses	resolved_by_genus	1
+Hepacivirus hominis | Hepatitis C virus genotype 3	Hepacivirus	Viruses	resolved_by_genus	1
+Hepacivirus hominis | Hepatitis C virus isolate HC-J8	Hepacivirus	Viruses	resolved_by_genus	1
+Hepacivirus hominis | Hepatitis C virus subtype 2a	Hepacivirus	Viruses	resolved_by_genus	1
+Hepacivirus hominis | hepatitis C virus genotype 1a | Hepatitis C virus subtype 1b	Hepacivirus	Viruses	resolved_by_genus	1
+Hepatitis B virus ay/ad	Orthohepadnavirus	Viruses	resolved_by_genus	1
+Hepatitis B virus ayw2 | Hepatitis B virus ayw3	Orthohepadnavirus	Viruses	resolved_by_genus	1
+Hepatitis B virus | Hepatitis B virus ayw2 | Hepatitis B virus subtype ayw	Orthohepadnavirus	Viruses	resolved_by_genus	1
+Hepatitis B virus | Hepatitis B virus ayw4 | Hepatitis B virus subtype adw2 | Hepatitis B virus subtype AY	Orthohepadnavirus	Viruses	resolved_by_genus	1
+Hepatitis B virus | Hepatitis B virus subtype AD | Hepatitis B virus subtype AY	Orthohepadnavirus	Viruses	resolved_by_genus	1
+Hepatitis B virus | Hepatitis B virus subtype AY	Orthohepadnavirus	Viruses	resolved_by_genus	1
+Hepatitis B virus | Hepatitis B virus subtype AY | Hepatitis B virus subtype ayw	Orthohepadnavirus	Viruses	resolved_by_genus	1
+Hepatitis B virus | Hepatitis B virus subtype adw2 | Hepatitis B virus subtype ayw | Homo sapiens	Orthohepadnavirus	Viruses	resolved_by_genus	1
+Hepatitis B virus | Hepatitis B virus subtype adyw	Orthohepadnavirus	Viruses	resolved_by_genus	1
+Hepatitis B virus | hepatitis B virus genotype C	Orthohepadnavirus	Viruses	resolved_by_genus	1
+Hepatitis B virus | hepatitis B virus genotype D | Hepatitis B virus subtype adw | Hepatitis B virus subtype ayw	Orthohepadnavirus	Viruses	resolved_by_genus	1
+Hepatitis C virus (isolate H77) | hepatitis C virus genotype 1a	Hepacivirus	Viruses	resolved_by_genus	1
+Hepatitis C virus genotype 2 | Hepatitis C virus isolate HC-J6	Hepacivirus	Viruses	resolved_by_genus	1
+Homo sapiens | Human T-cell leukemia virus type I	Deltaretrovirus	Viruses	resolved_by_genus	1
+Homo sapiens | Human papillomavirus 16	Alphapapillomavirus	Viruses	resolved_by_genus	1
+Homo sapiens | Trypanosoma cruzi	Trypanosoma	Eukaryotes	resolved_by_genus	1
+Homo sapiens | human gammaherpesvirus 4	Lymphocryptovirus	Viruses	resolved_by_genus	1
+Human T-cell leukemia virus type I | Human T-cell lymphotrophic virus type 1 (strain ATK)	Deltaretrovirus	Viruses	resolved_by_genus	1
+Human adenovirus 2 | Human adenovirus 5	Mastadenovirus	Viruses	resolved_by_genus	1
+Human adenovirus B strain Harbin04B	Mastadenovirus	Viruses	resolved_by_genus	1
+Human alphaherpesvirus 1 | Human alphaherpesvirus 1 strain KOS | Human herpesvirus 2 strain G	Simplexvirus	Viruses	resolved_by_genus	1
+Human alphaherpesvirus 1 | Human alphaherpesvirus 2	Simplexvirus	Viruses	resolved_by_genus	1
+Human betacoronavirus 2c EMC/2012 | Middle East respiratory syndrome-related coronavirus	Betacoronavirus	Viruses	resolved_by_genus	1
+Human betaherpesvirus 5 | Human herpesvirus 5 strain AD169 | Human herpesvirus 5 strain Merlin	Cytomegalovirus	Viruses	resolved_by_genus	1
+Human coronavirus OC43 USA/ATCC VR-759/1967	Betacoronavirus	Viruses	resolved_by_genus	1
+Human herpesvirus 1 SP140 | Human herpesvirus 2 strain 333 | Human herpesvirus 2 strain G	Simplexvirus	Viruses	resolved_by_genus	1
+Human herpesvirus 5 strain AD169 | Human herpesvirus 5 TB40	Roseolovirus	Viruses	resolved_by_genus	1
+Human herpesvirus 6B HST	Roseolovirus	Viruses	resolved_by_genus	1
+Human immunodeficiency virus 1 IIIB	Lentivirus	Viruses	resolved_by_genus	1
+Human metapneumovirus A1 NL/1/00	Metapneumovirus	Viruses	resolved_by_genus	1
+Human papillomavirus 16 | human papillomavirus 18	Alphapapillomavirus	Viruses	resolved_by_genus	1
+Human parainfluenza 3 virus (strain NIH 47885) | Respirovirus bovis	Respirovirus	Viruses	resolved_by_genus	1
+Human respiratory syncytial virus (subgroup B / strain 18537) | Human respiratory syncytial virus (subgroup B / strain 8/60) | Human respiratory syncytial virus A | Human respiratory syncytial virus A Mon/3/88 | Human respiratory syncytial virus A2	Orthopneumovirus	Viruses	resolved_by_genus	1
+Human respiratory syncytial virus (subgroup B / strain 18537) | Human respiratory syncytial virus A2 | Human respiratory syncytial virus B	Orthopneumovirus	Viruses	resolved_by_genus	1
+Human respiratory syncytial virus A | Human respiratory syncytial virus A2	Orthopneumovirus	Viruses	resolved_by_genus	1
+Human rhinovirus 2 Wellcome | rhinovirus A2 | rhinovirus A89	Enterovirus	Viruses	resolved_by_genus	1
+Human rotavirus (SEROTYPE 2 / STRAIN DS1) | Human rotavirus strain WA | Simian rotavirus A/SA11	Rotavirus	Viruses	resolved_by_genus	1
+Human rotavirus G9 isolate F45 | Human rotavirus G9 WI61 | Human rotavirus strain KU | Porcine rotavirus strain Gottfried | Simian rotavirus A strain RRV | Simian rotavirus A/SA11-both	Rotavirus	Viruses	resolved_by_genus	1
+Human rotavirus P[4] | Human rotavirus P[8] | Human rotavirus strain WA | Rotavirus A | Rotavirus A isolates	Rotavirus	Viruses	resolved_by_genus	1
+Infectious bursal disease virus Gx	Avibirnavirus	Viruses	resolved_by_genus	1
+Infectious bursal disease virus HT	Avibirnavirus	Viruses	resolved_by_genus	1
+Infectious bursal disease virus | Infectious bursal disease virus E | Infectious bursal disease virus STC	Avibirnavirus	Viruses	resolved_by_genus	1
+Influenza A virus (A/Anas platyrhynchos/Korea/W612/2017(H5N6))	Alphainfluenzavirus	Viruses	resolved_by_genus	1
+Influenza A virus (A/Brisbane/59/2007(H1N1)) | Influenza A virus (A/California/04/2009(H1N1)) | Influenza A virus (A/chicken/Anhui/QD1/2014(H5N1)) | Influenza A virus (A/chicken/Eastern China/0923/2015(H9N2)) | Influenza A virus (A/chicken/Eastern China/1404/2014(H5N1)) | Influenza A virus (A/chicken/Yangzhou/YD1/2014(H5N6)) | Influenza A virus (A/chicken/Yangzhou/YJD/2014(H5N6)) | Influenza A virus (A/chicken/Zhejiang/JX164/2015(H7N9)) | Influenza A virus (A/duck/Anhui/AHd38/2014(H4N6)) | Influenza A virus (A/duck/Beijing/BJ7/2014(H5N2)) | Influenza A virus (A/duck/Hubei/1115/2019(H2N3)) | Influenza A virus (A/duck/Jiangsu/119/2015(H6N2)) | Influenza A virus (A/duck/Jiangsu/XZd53/2014(H10N7)) | Influenza A virus (A/duck/Jiangsu/YZD1/2013(H11N9)) | Influenza A virus (A/duck/Jiangsu/YZD3/2013(H3N2)) | Influenza A virus (A/duck/Shandong/SDd11/2013(H1N1)) | Influenza A virus (A/duck/Yangzhou/02/2005(H8N4)) | Influenza A virus (A/goose/Yangzhou/0420/2014(H5N8)) | Influenza A virus (A/Jiangsu/202/2010(H3N2)) | Influenza A virus (A/swine/Anhui/SZ14/2019(H3N2)) | Influenza A virus (A/swine/Shandong/SG03/2019(H1N1)) | Influenza A virus (A/WSN/1933(H1N1))	Alphainfluenzavirus	Viruses	resolved_by_genus	1
+Influenza A virus (A/California/07/2009(H1N1)) | Influenza A virus (A/USSR/90/1977(H1N1))	Alphainfluenzavirus	Viruses	resolved_by_genus	1
+Influenza A virus (A/Hatay/2004/(H5N1)) | Influenza A virus (A/USSR/90/1977(H1N1))	Alphainfluenzavirus	Viruses	resolved_by_genus	1
+Influenza A virus (A/chicken/Anhui/BRI99/2016(H9N2))	Alphainfluenzavirus	Viruses	resolved_by_genus	1
+Influenza A virus (A/chicken/Hunan/S12753/2016(H7N9)) | Influenza A virus (A/Shanghai/02/2013(H7N9))	Alphainfluenzavirus	Viruses	resolved_by_genus	1
+Influenza A virus (A/chicken/Jiangsu/JT157/2016(H7N9))	Alphainfluenzavirus	Viruses	resolved_by_genus	1
+Influenza A virus (A/environment/Suzhou/SZ19/2014(H7N9))	Alphainfluenzavirus	Viruses	resolved_by_genus	1
+Influenza A virus (A/equine/GanSu/2022(H3N8)) | Influenza A virus (A/equine/hulunbeier/1/2023(H3N8)) | Influenza A virus (A/equine/Jilin/1/1989(H3N8)) | Influenza A virus (A/equine/Xinjiang/3/2007(H3N8))	Alphainfluenzavirus	Viruses	resolved_by_genus	1
+Influenza A virus (A/swan/Poland/305-135V08/2006(H5N1))	Alphainfluenzavirus	Viruses	resolved_by_genus	1
+Influenza A virus | Influenza A virus (A/Beijing/PUMCH06/2017(H3N2)) | Influenza A virus (A/Bethesda/NIH107-D0/2009(H1N1)) | Influenza A virus (A/Bethesda/NIH50/2009(H1N1)) | Influenza A virus (A/Brevig Mission/1/1918(H1N1)) | Influenza A virus (A/Brisbane/59/2007(H1N1)) | Influenza A virus (A/California/07/2009(H1N1)) | Influenza A virus (A/California/7/2009(H1N1)) | Influenza A virus (A/canine/Jiangsu/06/2010(H3N2)) | Influenza A virus (A/Chicken/Jiangsu/H1/2019(H9N2)) | Influenza A virus (A/Chongqing-Yuzhong/150/2007(H1N1)) | Influenza A virus (A/duck/Eastern China/1/2008(H6N1)) | Influenza A virus (A/duck/Ukraine/1/1963(H3N8)) | Influenza A virus (A/Guangdong-Baoan/51/2008(H1N1)) | Influenza A virus (A/Hong Kong/4801/2014(H3N2)) | Influenza A virus (A/Indiana/10/2011(H3N2)) | Influenza A virus (A/Minnesota/11/2010(H3N2)) | Influenza A virus (A/New Caledonia/20/1999(H1N1)) | Influenza A virus (A/Panama/2007/1999(H3N2)) | Influenza A virus (A/reassortant/NYMC X-179A(California/07/2009 x NYMC X-157)(H1N1)) | Influenza A virus (A/Solomon Islands/3/2006(H1N1)) | Influenza A virus (A/Texas/36/1991(H1N1)) | Influenza A virus (A/Victoria/361/2011(H3N2)) | Influenza A virus (A/Viet Nam/1203/2004(H5N1)) | Influenza A virus (A/Wisconsin/67/2005(H3N2)) | Influenza A virus (A/Wuhan/359/1995(H3N2))	Alphainfluenzavirus	Viruses	resolved_by_genus	1
+Influenza A virus | Influenza A virus (A/California/VRDL4/2009(H1N1)) | Influenza A virus (A/environment/Viet Nam/1203/2004(H5N1)) | Influenza A virus (A/Fort Worth/1950(H1N1)) | Influenza A virus (A/Hong Kong/483/1997(H5N1)) | Influenza A virus (A/Memphis/14/1996(H1N1)) | Influenza A virus (A/Puerto Rico/8/1934(H1N1)) | Influenza A virus (A/Wisconsin/67/2005(H3N2))	Alphainfluenzavirus	Viruses	resolved_by_genus	1
+Influenza A virus | Influenza A virus (A/Victoria/3/1975(H3N2)) | Influenza A virus (A/X-47(H3N2))	Alphainfluenzavirus	Viruses	resolved_by_genus	1
+Influenza B virus (B/Florida/4/2006) | Influenza B virus (B/Ibaraki/2/85) | Influenza B virus (B/Johannesburg/5/99) | Influenza B virus (B/Malaysia/2506/2004) | Influenza B virus (B/Mie/01/1993) | Influenza B virus (B/Shandong/7/97) | Influenza B virus (B/Shanghai/361/2002) | Influenza B virus (B/Victoria/2/1987) | Influenza B virus (B/Yamanashi/166/1998)	Betainfluenzavirus	Viruses	resolved_by_genus	1
+Influenza B virus (B/Kadoma/122/99) | Influenza B virus (B/Oregon/5/80) | Influenza B virus (B/Victoria/2/1987)	Betainfluenzavirus	Viruses	resolved_by_genus	1
+Influenza C virus (C/Aichi/1/81) | Influenza C virus (C/Ann Arbor/1/50) | Influenza C virus (C/Aomori/74) | Influenza C virus (C/Fukuoka/1/2005) | Influenza C virus (C/Georgia/1/69) | Influenza C virus (C/Great Lakes/1167/1954) | Influenza C virus (C/Greece/1/79) | Influenza C virus (C/Johannesburg/1/66) | Influenza C virus (C/Kanagawa/1/76) | Influenza C virus (C/Mississippi/80) | Influenza C virus (C/Miyagi/2/92) | Influenza C virus (C/Miyagi/77) | Influenza C virus (C/Miyagi/9/96) | Influenza C virus (C/Paris/1/67) | Influenza C virus (C/Sao Paulo/378/82) | Influenza C virus (C/Sapporo/71) | Influenza C virus (C/Taylor/1233/1947) | Influenza C virus (C/Yamagata/13/2014) | Influenza C virus (C/Yamagata/15/2004) | Influenza C virus (C/Yamagata/26/2004) | Influenza C virus (C/Yamagata/26/81) | Influenza C virus (C/Yamagata/30/2014) | Influenza C virus (C/Yamagata/33/2014) | Influenza C virus (C/Yamagata/4/92) | Influenza C virus (C/Yamagata/64)	Gammainfluenzavirus	Viruses	resolved_by_genus	1
+Influenza C virus (C/Aichi/1/81) | Influenza C virus (C/Ann Arbor/1/50) | Influenza C virus (C/Aomori/74) | Influenza C virus (C/Fukuoka/1/2005) | Influenza C virus (C/Georgia/1/69) | Influenza C virus (C/Great Lakes/1167/1954) | Influenza C virus (C/Johannesburg/1/66) | Influenza C virus (C/Kanagawa/1/76) | Influenza C virus (C/Miyagi/2/92) | Influenza C virus (C/Miyagi/77) | Influenza C virus (C/Miyagi/9/96) | Influenza C virus (C/Sao Paulo/378/82) | Influenza C virus (C/Sapporo/71) | Influenza C virus (C/Taylor/1233/1947) | Influenza C virus (C/Yamagata/13/2014) | Influenza C virus (C/Yamagata/15/2004) | Influenza C virus (C/Yamagata/26/81) | Influenza C virus (C/Yamagata/30/2014) | Influenza C virus (C/Yamagata/33/2014) | Influenza C virus (C/Yamagata/4/92) | Influenza C virus (C/Yamagata/64)	Gammainfluenzavirus	Viruses	resolved_by_genus	1
+Japanese encephalitis virus 2372 | Japanese encephalitis virus Bennett | Japanese encephalitis virus JKT 7887 | Japanese encephalitis virus MAR 859 | Japanese encephalitis virus strain Nakayama | Japanese encephalitis virus strain SA-14 | Japanese encephalitis virus strain SA-14 -14-2	Orthoflavivirus	Viruses	resolved_by_genus	1
+Japanese encephalitis virus CH2195LA	Orthoflavivirus	Viruses	resolved_by_genus	1
+Japanese encephalitis virus | Japanese encephalitis virus 2372 | Japanese encephalitis virus Bennett | Japanese encephalitis virus JKT 7887 | Japanese encephalitis virus MAR 859 | Japanese encephalitis virus strain Nakayama | Japanese encephalitis virus strain SA-14 | Japanese encephalitis virus strain SA-14 -14-2 | West Nile virus	Orthoflavivirus	Viruses	resolved_by_genus	1
+Japanese encephalitis virus | Japanese encephalitis virus strain JAOARS982	Orthoflavivirus	Viruses	resolved_by_genus	1
+Japanese encephalitis virus | Japanese encephalitis virus strain SA-14 -14-2	Orthoflavivirus	Viruses	resolved_by_genus	1
+Japanese encephalitis virus | West Nile virus | West Nile virus strain 385-99 | West Nile virus strain 68856	Orthoflavivirus	Viruses	resolved_by_genus	1
+Junin virus strain XJ13	Mammarenavirus	Viruses	resolved_by_genus	1
+Lactate dehydrogenase-elevating virus | Lactate dehydrogenase elevating virus Plagemann	Gammaarterivirus	Viruses	resolved_by_genus	1
+Lake Victoria marburgvirus - Angola2005 | Marburg virus - Musoke, Kenya, 1980 | Orthomarburgvirus marburgense	Orthomarburgvirus	Viruses	resolved_by_genus	1
+Langat virus | Powassan virus | Tick-borne encephalitis virus	Orthoflavivirus	Viruses	resolved_by_genus	1
+Lassa virus Josiah | Lymphocytic choriomeningitis virus (strain Armstrong) (clone 13) | Mammarenavirus lassaense	Mammarenavirus	Viruses	resolved_by_genus	1
+Lelystad virus | Porcine reproductive and respiratory syndrome virus	Betaarterivirus	Viruses	resolved_by_genus	1
+Lelystad virus | Porcine reproductive and respiratory syndrome virus 07V063 | Porcine reproductive and respiratory syndrome virus Lena	Betaarterivirus	Viruses	resolved_by_genus	1
+Louping ill virus | Louping ill virus (strain SB 526)	Orthoflavivirus	Viruses	resolved_by_genus	1
+Lymphocytic choriomeningitis virus (strain Armstrong) (clone 4) | Mammarenavirus caliense | Mammarenavirus choriomeningitidis | Mammarenavirus juninense | Mammarenavirus lassaense | Mammarenavirus mopeiaense | Mammarenavirus paranaense | Mammarenavirus tacaribeense	Mammarenavirus	Viruses	resolved_by_genus	1
+Lyssavirus rabies | Rabies virus CVS	Lyssavirus	Viruses	resolved_by_genus	1
+Lyssavirus rabies | Rabies virus CVS-11	Lyssavirus	Viruses	resolved_by_genus	1
+Lyssavirus rabies | Rabies virus HEP-FLURY | Rabies virus Nishigahara RCEH	Lyssavirus	Viruses	resolved_by_genus	1
+Machupo virus strain Carvallo	Mammarenavirus	Viruses	resolved_by_genus	1
+Machupo virus strain Carvallo | Mammarenavirus juninense | Mammarenavirus machupoense	Mammarenavirus	Viruses	resolved_by_genus	1
+Maporal virus | Orthohantavirus andesense | Orthohantavirus sinnombreense	Orthohantavirus	Viruses	resolved_by_genus	1
+Mayaro virus | Mayaro virus (strain BeH407)	Alphavirus	Viruses	resolved_by_genus	1
+Middle East respiratory syndrome-related coronavirus | SARS-CoV1 | Severe acute respiratory syndrome coronavirus 2 | Severe acute respiratory syndrome coronavirus 2 Wuhan/Hu-1/2019	Betacoronavirus	Viruses	resolved_by_genus	1
+Mink enteritis virus strain SD-Z-2020	Protoparvovirus	Viruses	resolved_by_genus	1
+Monkeypox virus | Monkeypox virus USA-2003-044 | Monkeypox virus USA_2022_MA001 | Vaccinia virus | Vaccinia virus IHD-J | Vaccinia virus WR	Orthopoxvirus	Viruses	resolved_by_genus	1
+Morbillivirus caprinae | Peste-des-petits-ruminants virus (strain Nigeria 75/1)	Morbillivirus	Viruses	resolved_by_genus	1
+Murine hepatitis virus strain A59 | Murine hepatitis virus strain JHM	Betacoronavirus	Viruses	resolved_by_genus	1
+Murine norovirus 1 | Norovirus GI.11 | Norovirus GII.1 | Norovirus GII.10 | Norovirus GII.12 | Norovirus GII.17 | Norovirus GII.2 | Norovirus GII.4	Norovirus	Viruses	resolved_by_genus	1
+Mycobacterium tuberculosis | Mycobacterium tuberculosis CDC1551 | Mycobacterium tuberculosis H37Ra | Mycobacterium tuberculosis H37Rv | Mycobacterium tuberculosis variant bovis BCG	Mycobacterium	Prokaryotes	resolved_by_genus	1
+Mycobacterium tuberculosis | Mycobacterium tuberculosis str. Erdman = ATCC 35801	Mycobacterium	Prokaryotes	resolved_by_genus	1
+Neisseria meningitidis serogroup B CU385	Neisseria	Prokaryotes	resolved_by_genus	1
+Neisseria meningitidis serogroup B Strain 2996	Neisseria	Prokaryotes	resolved_by_genus	1
+Neisseria meningitidis serogroup B Strain 7967	Neisseria	Prokaryotes	resolved_by_genus	1
+Neisseria meningitidis serogroup B Strain 7967 | Neisseria meningitidis serogroup B Strain S3446	Neisseria	Prokaryotes	resolved_by_genus	1
+Neisseria meningitidis serogroup B Strain 8047	Neisseria	Prokaryotes	resolved_by_genus	1
+Neisseria meningitidis serogroup B Strain M1239	Neisseria	Prokaryotes	resolved_by_genus	1
+Neisseria meningitidis serogroup B Strain S3446	Neisseria	Prokaryotes	resolved_by_genus	1
+Neisseria meningitidis | Neisseria meningitidis serogroup B	Neisseria	Prokaryotes	resolved_by_genus	1
+Neisseria meningitidis | Neisseria meningitidis serogroup B H44/76	Neisseria	Prokaryotes	resolved_by_genus	1
+Neisseria meningitidis | Neisseria meningitidis serogroup B | Neisseria meningitidis serogroup B H44/76	Neisseria	Prokaryotes	resolved_by_genus	1
+Nipah henipavirus strain NiV Malaysia	Henipavirus	Viruses	resolved_by_genus	1
+Norovirus GI.1 | Norovirus GI.3 | Norovirus GI.4 | Norovirus GII.1 | Norovirus GII.14 | Norovirus GII.17 | Norovirus GII.2 | Norovirus GII.3 | Norovirus GII.4 | Norovirus Hu/GII.13/VA173/2010/USA | Norovirus Hu/GII.3/Jingzhou/2013402/CHN | Norovirus Hu/GII.4/Farmington Hills/2004/USA | Norovirus Hu/GII.4/Sydney/NSW0514/2012/AU | Norovirus Hu/GII/JP/2014/GII.P17_GII.17/Kawasaki323 | Norovirus Hu/USA/2015/GII.P16_GII.4_Sydney/CA3477 | Norwalk-like virus NLV/Miami/292/1994/US	Norovirus	Viruses	resolved_by_genus	1
+Norovirus GII.4 | Norovirus Hu/GII.4/Minerva/CS1258/2006/USA	Norovirus	Viruses	resolved_by_genus	1
+Norovirus GII.6 | Norovirus Hu/GII.6/Ehime120246/2012/JP	Norovirus	Viruses	resolved_by_genus	1
+Norovirus genogroup 1 isolates 96-908	Norovirus	Viruses	resolved_by_genus	1
+Norovirus genogroup 1 isolates 96-908 | Southampton virus	Norovirus	Viruses	resolved_by_genus	1
+Orientia tsutsugamushi Karp	Orientia	Prokaryotes	resolved_by_genus	1
+Orthohantavirus puumalaense | Puumala virus (STRAIN HALLNAS B1) Vranica/Hallnas	Orthohantavirus	Viruses	resolved_by_genus	1
+Pangolin coronavirus Guangdong/1/2019	Betacoronavirus	Viruses	resolved_by_genus	1
+Pangolin coronavirus Guangxi/2017	Betacoronavirus	Viruses	resolved_by_genus	1
+Pangolin coronavirus Guangxi/2017 | SARS-CoV1	Betacoronavirus	Viruses	resolved_by_genus	1
+Pangolin coronavirus | Pangolin coronavirus Guangdong/1/2019	Betacoronavirus	Viruses	resolved_by_genus	1
+Pangolin coronavirus | Pangolin coronavirus Guangdong/1/2019 | SARS-CoV1	Betacoronavirus	Viruses	resolved_by_genus	1
+Peste-des-petits-ruminants virus (strain Nigeria 75/1)	Morbillivirus	Viruses	resolved_by_genus	1
+Phocine distemper virus 2558/Han 88	Morbillivirus	Viruses	resolved_by_genus	1
+Plasmodium berghei ANKA | Plasmodium falciparum | Plasmodium falciparum NF54 | Plasmodium vivax	Plasmodium	Eukaryotes	resolved_by_genus	1
+Plasmodium berghei | Plasmodium berghei ANKA | Plasmodium falciparum NF54	Plasmodium	Eukaryotes	resolved_by_genus	1
+Plasmodium berghei | Plasmodium berghei NK65	Plasmodium	Eukaryotes	resolved_by_genus	1
+Plasmodium falciparum 3D7 | Plasmodium falciparum FC27/Papua New Guinea	Plasmodium	Eukaryotes	resolved_by_genus	1
+Plasmodium falciparum 3D7 | Plasmodium falciparum W2mef | Toxoplasma gondii	Plasmodium	Eukaryotes	resolved_by_genus	1
+Plasmodium falciparum F32	Plasmodium	Eukaryotes	resolved_by_genus	1
+Plasmodium falciparum UF-5	Plasmodium	Eukaryotes	resolved_by_genus	1
+Plasmodium falciparum | Plasmodium falciparum 3D7 | Plasmodium falciparum D10	Plasmodium	Eukaryotes	resolved_by_genus	1
+Plasmodium falciparum | Plasmodium falciparum 3D7 | Plasmodium falciparum FC27/Papua New Guinea	Plasmodium	Eukaryotes	resolved_by_genus	1
+Plasmodium falciparum | Plasmodium falciparum 7G8 | Plasmodium falciparum NF54	Plasmodium	Eukaryotes	resolved_by_genus	1
+Plasmodium falciparum | Plasmodium falciparum FCR-3/Gambia	Plasmodium	Eukaryotes	resolved_by_genus	1
+Plasmodium falciparum | Plasmodium falciparum HB3	Plasmodium	Eukaryotes	resolved_by_genus	1
+Plasmodium falciparum | Plasmodium vivax	Plasmodium	Eukaryotes	resolved_by_genus	1
+Plasmodium falciparum | Plasmodium yoelii	Plasmodium	Eukaryotes	resolved_by_genus	1
+Plasmodium knowlesi | Plasmodium knowlesi strain H	Plasmodium	Eukaryotes	resolved_by_genus	1
+Plasmodium yoelii | Plasmodium yoelii yoelii	Plasmodium	Eukaryotes	resolved_by_genus	1
+Plasmodium yoelii | Plasmodium yoelii yoelii | Plasmodium yoelii yoelii 17XNL	Plasmodium	Eukaryotes	resolved_by_genus	1
+Plum pox virus (strain W)	Potyvirus	Viruses	resolved_by_genus	1
+Porcine Deltacoronavirus NH/China/2015	Deltacoronavirus	Viruses	resolved_by_genus	1
+Porcine Epidemic Diarrhea Virus CH/HNAY/2015	Alphacoronavirus	Viruses	resolved_by_genus	1
+Porcine Epidemic Diarrhea Virus CH/HNXX/2016	Alphacoronavirus	Viruses	resolved_by_genus	1
+Porcine Epidemic Diarrhea Virus CH/Hubei/2016	Alphacoronavirus	Viruses	resolved_by_genus	1
+Porcine circovirus 1 strain 1/G	Circovirus	Viruses	resolved_by_genus	1
+Porcine circovirus 2 -A | Porcine circovirus type 2-B	Circovirus	Viruses	resolved_by_genus	1
+Porcine circovirus 2 | Porcine circovirus 2 -A | Porcine circovirus type 2-B	Circovirus	Viruses	resolved_by_genus	1
+Porcine circovirus 2 | Porcine circovirus type 2-B	Circovirus	Viruses	resolved_by_genus	1
+Porcine circovirus 3 TW16	Circovirus	Viruses	resolved_by_genus	1
+Porcine circovirus type 2-B strain SH	Circovirus	Viruses	resolved_by_genus	1
+Porcine deltacoronavirus CHN-SC2015	Deltacoronavirus	Viruses	resolved_by_genus	1
+Porcine deltacoronavirus SD2018/10	Deltacoronavirus	Viruses	resolved_by_genus	1
+Porcine epidemic diarrhea virus AJ1102	Alphacoronavirus	Viruses	resolved_by_genus	1
+Porcine epidemic diarrhea virus CH/SHH/06	Alphacoronavirus	Viruses	resolved_by_genus	1
+Porcine epidemic diarrhea virus strain HeB/TS/2016/325b	Alphacoronavirus	Viruses	resolved_by_genus	1
+Porcine epidemic diarrhea virus | Porcine epidemic diarrhea virus AH2012/12	Alphacoronavirus	Viruses	resolved_by_genus	1
+Porcine epidemic diarrhea virus | Porcine epidemic diarrhea virus CV777	Alphacoronavirus	Viruses	resolved_by_genus	1
+Porcine epidemic diarrhea virus | Porcine epidemic diarrhea virus CV777 | Porcine epidemic diarrhea virus HuN-YZ | Porcine epidemic diarrhea virus MSCH | Transmissible gastroenteritis virus	Alphacoronavirus	Viruses	resolved_by_genus	1
+Porcine epidemic diarrhea virus | Porcine epidemic diarrhea virus MSCH	Alphacoronavirus	Viruses	resolved_by_genus	1
+Porcine reproductive and respiratory syndrome virus 07V063	Betaarterivirus	Viruses	resolved_by_genus	1
+Porcine reproductive and respiratory syndrome virus 08V204	Betaarterivirus	Viruses	resolved_by_genus	1
+Porcine reproductive and respiratory syndrome virus 2 SD17-38	Betaarterivirus	Viruses	resolved_by_genus	1
+Porcine reproductive and respiratory syndrome virus GD-HD	Betaarterivirus	Viruses	resolved_by_genus	1
+Porcine reproductive and respiratory syndrome virus GDQY	Betaarterivirus	Viruses	resolved_by_genus	1
+Porcine reproductive and respiratory syndrome virus GXFS20220129	Betaarterivirus	Viruses	resolved_by_genus	1
+Porcine reproductive and respiratory syndrome virus HLJMZ | Porcine reproductive and respiratory syndrome virus HuN4-F112 | Porcine reproductive and respiratory syndrome virus JXA1 | Porcine reproductive and respiratory syndrome virus TJM | Porcine respiratory and reproductive syndrome virus CH-1a | Porcine respiratory and reproductive syndrome virus Olot/91 | Porcine respiratory and reproductive syndrome virus Quebec 807/94	Alphacoronavirus	Viruses	resolved_by_genus	1
+Porcine reproductive and respiratory syndrome virus HuN4 | Porcine reproductive and respiratory syndrome virus HuN4-F112 | Porcine reproductive and respiratory syndrome virus JXA1 | Porcine reproductive and respiratory syndrome virus TJM | Porcine reproductive and respiratory syndrome virus VP-046 BIS	Betaarterivirus	Viruses	resolved_by_genus	1
+Porcine reproductive and respiratory syndrome virus SY0608	Betaarterivirus	Viruses	resolved_by_genus	1
+Porcine reproductive and respiratory syndrome virus | PRRSV VR2332	Betaarterivirus	Viruses	resolved_by_genus	1
+Porcine reproductive and respiratory syndrome virus | Porcine respiratory and reproductive syndrome virus Olot/91	Alphacoronavirus	Viruses	resolved_by_genus	1
+Porcine respiratory coronavirus 1/90‐DK	Alphacoronavirus	Viruses	resolved_by_genus	1
+Porcine transmissible gastroenteritis coronavirus strain Pur46-MAD	Alphacoronavirus	Viruses	resolved_by_genus	1
+Potato virus Y strain N | Potato virus Y strain NTN | Potato virus Y strain O	Potyvirus	Viruses	resolved_by_genus	1
+Proteus mirabilis CFT322	Proteus	Prokaryotes	resolved_by_genus	1
+Pseudomonas aeruginosa | Pseudomonas aeruginosa IID1001 | Pseudomonas aeruginosa PA103	Pseudomonas	Prokaryotes	resolved_by_genus	1
+Puumala virus Kazan	Orthohantavirus	Viruses	resolved_by_genus	1
+Rabbit Hemorrhagic Disease Virus N11	Lagovirus	Viruses	resolved_by_genus	1
+Rabbit hemorrhagic disease virus Olot/89	Lagovirus	Viruses	resolved_by_genus	1
+Rabbit hemorrhagic disease virus | Rabbit Hemorrhagic Disease Virus N11	Lagovirus	Viruses	resolved_by_genus	1
+Rabies virus CVS	Lyssavirus	Viruses	resolved_by_genus	1
+Rabies virus Nishigahara RCEH | Rabies virus RC-HL	Lyssavirus	Viruses	resolved_by_genus	1
+Reticuloendotheliosis virus strain HLJ07I	Gammaretrovirus	Viruses	resolved_by_genus	1
+Rift Valley fever virus | Rift Valley fever virus ZH501	Phlebovirus	Viruses	resolved_by_genus	1
+Rinderpest virus (strain L) | Rinderpest virus (strain RBOK) | Rinderpest virus LATC	Morbillivirus	Viruses	resolved_by_genus	1
+Rotavirus A Hu/Wa-20-MA/USA/1974/G1P[8]	Rotavirus	Viruses	resolved_by_genus	1
+SARS-CoV1 | SARS coronavirus BJ01 | SARS coronavirus Frankfurt 1	Betacoronavirus	Viruses	resolved_by_genus	1
+SARS-CoV1 | SARS coronavirus GD01	Betacoronavirus	Viruses	resolved_by_genus	1
+SARS-CoV1 | SARS coronavirus GD03T0013	Betacoronavirus	Viruses	resolved_by_genus	1
+SARS-CoV1 | SARS coronavirus HKU-39849 | SARS coronavirus Tor2	Betacoronavirus	Viruses	resolved_by_genus	1
+SARS-CoV1 | SARS coronavirus MA15	Betacoronavirus	Viruses	resolved_by_genus	1
+SARS-CoV1 | SARS coronavirus Rs_672/2006	Betacoronavirus	Viruses	resolved_by_genus	1
+SARS-CoV1 | SARS-CoV2 Alpha | SARS-CoV2 Beta | SARS-CoV2 Delta | SARS-CoV2 Gamma | Severe acute respiratory syndrome coronavirus 2 South Korea/NMC-nCoV02/2020 | Severe acute respiratory syndrome coronavirus 2 Wuhan/Hu-1/2019	Betacoronavirus	Viruses	resolved_by_genus	1
+SARS-CoV1 | Severe acute respiratory syndrome-related coronavirus BtKY72	Betacoronavirus	Viruses	resolved_by_genus	1
+SARS-CoV2 Alpha | Severe acute respiratory syndrome coronavirus 2 DEU/VeroE6_210226_P2/2021 | Severe acute respiratory syndrome coronavirus 2 England/MIG457/2020	Betacoronavirus	Viruses	resolved_by_genus	1
+SARS-CoV2 Alpha | Severe acute respiratory syndrome coronavirus 2 | Severe acute respiratory syndrome coronavirus 2 England/204820464/2020	Betacoronavirus	Viruses	resolved_by_genus	1
+SARS-CoV2 Beta | Severe acute respiratory syndrome coronavirus 2 | Severe acute respiratory syndrome coronavirus 2 DEU/Vero E6 cells/2021 | Severe acute respiratory syndrome coronavirus 2 South Africa/20I/501.V2.HV001/2020 | Severe acute respiratory syndrome coronavirus 2 South Africa/KRISP-EC-K005321/2020 | Severe acute respiratory syndrome coronavirus 2 South Africa/KRISP-K005325/2020	Betacoronavirus	Viruses	resolved_by_genus	1
+SARS-CoV2 Delta | Severe acute respiratory syndrome coronavirus 2 | Severe acute respiratory syndrome coronavirus 2 India/GJ-GBRC619/2021 | Severe acute respiratory syndrome coronavirus 2 Japan/ TY11-927-P1/2021	Betacoronavirus	Viruses	resolved_by_genus	1
+SARS-CoV2 Epsilon | Severe acute respiratory syndrome coronavirus 2 USA/CA-CDC-STM-000017247/2021	Betacoronavirus	Viruses	resolved_by_genus	1
+SARS-CoV2 Eta	Betacoronavirus	Viruses	resolved_by_genus	1
+SARS-CoV2 Gamma	Betacoronavirus	Viruses	resolved_by_genus	1
+SARS-CoV2 Gamma | Severe acute respiratory syndrome coronavirus 2 | Severe acute respiratory syndrome coronavirus 2 Brazil/AM-992/2020 | Severe acute respiratory syndrome coronavirus 2 Japan/TY7-503/2021	Betacoronavirus	Viruses	resolved_by_genus	1
+SARS-CoV2 Kappa | Severe acute respiratory syndrome coronavirus 2 | Severe acute respiratory syndrome coronavirus 2 India/MAR/CNRST-IND2/2021	Betacoronavirus	Viruses	resolved_by_genus	1
+SARS-CoV2 Omicron | Severe acute respiratory coronavirus 2 China//CHN_CVRI-01/2022 | Severe acute respiratory syndrome coronavirus 2 Botswana/R40B59_BHP_3321001248/2021 | Severe acute respiratory syndrome coronavirus 2 Hong Kong/VM21044713-1/2021 | Severe acute respiratory syndrome coronavirus 2 Japan/TY38-873P0/2021 | Severe acute respiratory syndrome coronavirus 2 USA/MD-HP20874-PIDUYWZOWA/2021	Betacoronavirus	Viruses	resolved_by_genus	1
+SARS-CoV2 Omicron | Severe acute respiratory syndrome coronavirus 2 | Severe acute respiratory syndrome coronavirus 2 Botswana/R40B59_BHP_3321001248/2021	Betacoronavirus	Viruses	resolved_by_genus	1
+Schistosoma mansoni | Schistosoma mansoni Puerto Rico	Schistosoma	Eukaryotes	resolved_by_genus	1
+Senecavirus A China/Fujian/CH-FuJ/SVA/2017	Senecavirus	Viruses	resolved_by_genus	1
+Senecavirus A China/Henan/SVA/HeNNY-1/2018	Senecavirus	Viruses	resolved_by_genus	1
+Senecavirus A China/SSV/LNSY01/2017	Senecavirus	Viruses	resolved_by_genus	1
+Senecavirus A China/SVA/CH-HuB/2017	Senecavirus	Viruses	resolved_by_genus	1
+Senecavirus A China/SVA/SDta/2018	Senecavirus	Viruses	resolved_by_genus	1
+Senecavirus A | Senecavirus A China/SSV/LNSY01/2017 | Senecavirus A Guangdong/SVA/GD05/2017	Senecavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory coronavirus 2 China//CHN_CVRI-04/2022 | Severe acute respiratory syndrome coronavirus 2 Denmark/DCGC-352605/2022 | Severe acute respiratory syndrome coronavirus 2 England/MILK-2D6B000/2021 | Severe acute respiratory syndrome coronavirus 2 Japan/TY40-385-P1/2022 | Severe acute respiratory syndrome coronavirus 2 South Africa/CERI-KRISP-K032307/2021	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory coronavirus 2 South Africa/CERI-KRISP-K040484/2022 | Severe acute respiratory syndrome coronavirus 2 France/CVL-IPP25260/2022	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory coronavirus 2 South Africa/CERI-KRISP-K040484/2022 | Severe acute respiratory syndrome coronavirus 2 Hong Kong/HKU-220712-004/2022 | Severe acute respiratory syndrome coronavirus 2 USA/PA-CDC-LC0583069/2022	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory coronavirus 2 USA/MD-HP38861-PIDNWGWLBA/2022	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 Belgium/UZA-UA-CV8412993286/2022	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 Belgium/rega-20174/2021	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 Denmark/DCGC-352605/2022	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 Denmark/DCGC-493190/2022 | Severe acute respiratory syndrome coronavirus 2 USA/NV-CDC-QDX39324276/2022	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 Denmark/DCGC-647646/2023	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 Denmark/MinkCluster5/2020	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 Germany/BavPat1/2020	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 India/MH-INSACOG-CSIR-NEERI1874/2022 | Severe acute respiratory syndrome coronavirus 2 Japan/TY41-716-P0/2022 | Severe acute respiratory syndrome coronavirus 2 USA/IL-CDC-STM-G6D8GUH6S/2022	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 Japan/Hu_DP_Kng_19-020/2020	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 Japan/TY41-702-P1/2022 | Severe acute respiratory syndrome coronavirus 2 USA/COR-22-063113/2022 | Severe acute respiratory syndrome coronavirus 2 USA/NV-CDC-QDX39324200/2022	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 Japan/TY41-716-P0/2022	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 Japan/TY41-795-P0/2022 | Severe acute respiratory syndrome coronavirus 2 USA/CO-CDPHE-2103721049/2022	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 South Africa/NICD-N21671/2021	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 South Africa/NICD-N22239/2021	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 USA/AZ-CDC-LC0521423/2022	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 USA/IL-CDC-02983522-001/2020	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 USA/MD-HP20874-PIDUYWZOWA/2021	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 USA/MD-HP40900-PIDYSWHNUB/2022	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 USA/NV-CDC-QDX39324200/2022	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 USA/NV-CDC-QDX39324276/2022	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 USA/WA-S16116/2022	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 | Severe acute respiratory syndrome coronavirus 2 Australia/VIC01/2020	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 | Severe acute respiratory syndrome coronavirus 2 Taiwan/NTU13/2020	Betacoronavirus	Viruses	resolved_by_genus	1
+Severe acute respiratory syndrome coronavirus 2 | Severe acute respiratory syndrome coronavirus 2 USA-WA1/2020	Betacoronavirus	Viruses	resolved_by_genus	1
+Sin Nombre virus NM H10	Orthohantavirus	Viruses	resolved_by_genus	1
+Small ruminant lentivirus strain It-561	Lentivirus	Viruses	resolved_by_genus	1
+Small ruminant lentivirus strain It-Pi1	Lentivirus	Viruses	resolved_by_genus	1
+Staphylococcus aureus | Staphylococcus aureus LAC	Staphylococcus	Prokaryotes	resolved_by_genus	1
+Staphylococcus aureus | Staphylococcus aureus subsp. aureus str. Newman	Staphylococcus	Prokaryotes	resolved_by_genus	1
+Streptococcus agalactiae | Streptococcus mutans | Streptococcus pneumoniae	Streptococcus	Prokaryotes	resolved_by_genus	1
+Streptococcus mutans | Streptococcus mutans MT 8148	Streptococcus	Prokaryotes	resolved_by_genus	1
+Streptococcus mutans | Streptococcus mutans OMZ175	Streptococcus	Prokaryotes	resolved_by_genus	1
+Streptococcus pyogenes 88/25	Streptococcus	Prokaryotes	resolved_by_genus	1
+Streptococcus pyogenes serotype M12 A374	Streptococcus	Prokaryotes	resolved_by_genus	1
+Streptococcus pyogenes serotype M5 | Streptococcus pyogenes str. Manfredo	Streptococcus	Prokaryotes	resolved_by_genus	1
+Streptococcus pyogenes | Streptococcus pyogenes M1 GAS	Streptococcus	Prokaryotes	resolved_by_genus	1
+Streptococcus pyogenes | Streptococcus pyogenes serotype M24	Streptococcus	Prokaryotes	resolved_by_genus	1
+Streptococcus pyogenes | Streptococcus pyogenes serotype M5	Streptococcus	Prokaryotes	resolved_by_genus	1
+Swine acute diarrhea syndrome coronavirus CN/GDWT/2017	Alphacoronavirus	Viruses	resolved_by_genus	1
+Swine vesicular disease virus SPA/1/93	Enterovirus	Viruses	resolved_by_genus	1
+Tembusu virus TC2B/duck/shandong/2011	Orthoflavivirus	Viruses	resolved_by_genus	1
+Theileria parva | Theileria parva strain Muguga	Theileria	Eukaryotes	resolved_by_genus	1
+Tick-borne encephalitis virus (WESTERN SUBTYPE) - Neudoerfl	Orthoflavivirus	Viruses	resolved_by_genus	1
+Tick-borne encephalitis virus | Tick-borne encephalitis virus (WESTERN SUBTYPE) - Neudoerfl	Orthoflavivirus	Viruses	resolved_by_genus	1
+Toxoplasma gondii 76K	Toxoplasma	Eukaryotes	resolved_by_genus	1
+Treponema pallidum | Treponema pallidum subsp. pallidum str. Nichols	Treponema	Prokaryotes	resolved_by_genus	1
+Vaccinia virus Acambis 2000 | Vaccinia virus WR	Orthopoxvirus	Viruses	resolved_by_genus	1
+Vaccinia virus IHD-J | Vaccinia virus WR	Orthopoxvirus	Viruses	resolved_by_genus	1
+Venezuelan equine encephalitis virus (strain Everglades FE3-7C) | Venezuelan equine encephalitis virus (strain INH9813) | Venezuelan equine encephalitis virus (strain P676) | Venezuelan equine encephalitis virus (strain TC-83) | Venezuelan equine encephalitis virus (strain Trinidad donkey)	Alphavirus	Viruses	resolved_by_genus	1
+Venezuelan equine encephalitis virus (strain TC-83) | Venezuelan equine encephalitis virus (strain Trinidad donkey)	Alphavirus	Viruses	resolved_by_genus	1
+Vibrio alginolyticus | Vibrio parahaemolyticus	Vibrio	Prokaryotes	resolved_by_genus	1
+West Nile virus 3000.0259	Orthoflavivirus	Viruses	resolved_by_genus	1
+Western equine encephalitis virus (strain CBA87)	Alphavirus	Viruses	resolved_by_genus	1
+Yellow fever virus Brazil/ES504/2017	Orthoflavivirus	Viruses	resolved_by_genus	1
+Yersinia pestis | Yersinia pestis CO92	Yersinia	Prokaryotes	resolved_by_genus	1
+Zika virus | Zika virus ZIKV/H. sapiens/FrenchPolynesia/10087PF/2013	Orthoflavivirus	Viruses	resolved_by_genus	1
+adeno-associated virus 2 | adeno-associated virus 5 | adeno-associated virus 8 | Adeno-associated virus 9 | Human adenovirus 1 | Human adenovirus B3	Mastadenovirus	Viruses	resolved_by_genus	1
+adeno-associated virus 8 | Adeno-associated virus 9	Dependoparvovirus	Viruses	resolved_by_genus	1
+bovine alphaherpesvirus 1 | Bovine herpesvirus type 1.1 (strain Cooper)	Varicellovirus	Viruses	resolved_by_genus	1
+dengue virus type 1 | dengue virus type 2 | dengue virus type 3 | dengue virus type 4 | Kunjin virus (STRAIN MRM61C) | West Nile virus | Yellow fever virus | Yellow fever virus 17D | Zika virus	Orthoflavivirus	Viruses	resolved_by_genus	1
+dengue virus type 2 | Japanese encephalitis virus | Tick-borne encephalitis virus | West Nile virus | West Nile virus NY-99	Orthoflavivirus	Viruses	resolved_by_genus	1
+human metapneumovirus | Human metapneumovirus strain Can83 | human respiratory syncytial virus | Human respiratory syncytial virus (subgroup B / strain 18537) | Human respiratory syncytial virus A | Human respiratory syncytial virus A strain Long | Human respiratory syncytial virus A2 | Human respiratory syncytial virus B	Metapneumovirus	Viruses	resolved_by_genus	1
+human metapneumovirus | Human respiratory syncytial virus A strain Long | Human respiratory syncytial virus B | Respiratory syncytial virus	Orthopneumovirus	Viruses	resolved_by_genus	1
+human metapneumovirus | Human respiratory syncytial virus A2	Orthopneumovirus	Viruses	resolved_by_genus	1
+human papillomavirus 11 | Human papillomavirus type 6	Alphapapillomavirus	Viruses	resolved_by_genus	1
+human respiratory syncytial virus | Human respiratory syncytial virus A strain Long	Orthopneumovirus	Viruses	resolved_by_genus	1
+Clostridium botulinum C Stockholm		Prokaryotes	resolved_by_name	2
+Norovirus genogroup 2 Mexico type strain 36		Viruses	resolved_by_name	2
+Borrelia burgdorferi BEP4 | Borreliella burgdorferi B31		Prokaryotes	resolved_by_name	1
+Norovirus genogroup 2 Camberwell 1890		Viruses	resolved_by_name	1
+Norovirus genogroup 2 Mexico type strain 36 | Norovirus isolates		Viruses	resolved_by_name	1
+Norovirus genogroup 3 Bo/Jena/1980/DE		Viruses	resolved_by_name	1
+Rotavirus sp.		Viruses	resolved_by_name	1
+		Unassigned	unresolved	124
+synthetic construct		Unassigned	unresolved	2
+Plasmid ColB2		Unassigned	unresolved	1
+Plasmid F		Unassigned	unresolved	1

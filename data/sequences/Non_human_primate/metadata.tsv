@@ -1,0 +1,113 @@
+id	class	label	confidence_level	type_group	organism	taxid	length	length_bin	cv_homology_fold	cluster_id	cv_lopo_group	genus	source
+EPI_35f6613f66b5	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Hepacivirus hominis	3052230	31	L03_long_peptide	fold_5	FRAG_ad96eae9c0a3	genus:Hepacivirus	Hepacivirus	input_metadata
+EPI_0d59f43ef367	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Homo sapiens	9606	42	L03_long_peptide	fold_4	FRAG_ca8d2fb9b2d1	OTHER_RARE	Homo	input_metadata
+EPI_3786890ec3d6	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Human T-cell leukemia virus type I	11908	44	L03_long_peptide	fold_4	EPI_3786890ec3d6	OTHER_RARE	Deltaretrovirus	input_metadata
+EPI_1c67eac5c813	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Hepacivirus hominis	3052230	31	L03_long_peptide	fold_5	FRAG_ad96eae9c0a3	genus:Hepacivirus	Hepacivirus	input_metadata
+EPI_9ffbbd4ee486	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Plasmodium falciparum	5833	41	L03_long_peptide	fold_3	EPI_9ffbbd4ee486	genus:Plasmodium	Plasmodium	input_metadata
+EPI_b06f7f55c667	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Plasmodium falciparum	5833	34	L03_long_peptide	fold_2	EPI_b06f7f55c667	genus:Plasmodium	Plasmodium	input_metadata
+EPI_18fd495119d1	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Plasmodium falciparum	5833	34	L03_long_peptide	fold_1	EPI_18fd495119d1	genus:Plasmodium	Plasmodium	input_metadata
+FRAG_ad96eae9c0a3	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Hepacivirus hominis	3052230	31	L03_long_peptide	fold_5	FRAG_ad96eae9c0a3	genus:Hepacivirus	Hepacivirus	input_metadata
+FRAG_ca8d2fb9b2d1	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Homo sapiens	9606	42	L03_long_peptide	fold_4	FRAG_ca8d2fb9b2d1	OTHER_RARE	Homo	input_metadata
+FRAG_c5bbdb1516ad	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Plasmodium falciparum	5833	203	L05_medium_protein	fold_1	FRAG_c5bbdb1516ad	genus:Plasmodium	Plasmodium	input_metadata
+FRAG_7bb327405230	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Homo sapiens	9606	31	L03_long_peptide	fold_4	SA_AAB08089.1_6b1512e2155f	OTHER_RARE	Homo	input_metadata
+SA_AAB08089.1_6b1512e2155f	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	223	L05_medium_protein	fold_4	SA_AAB08089.1_6b1512e2155f	OTHER_RARE	Homo	input_metadata
+SA_AAC02715.1_dc2df8dc5722	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	218	L05_medium_protein	fold_4	SA_P01911_f1b181e7b824	OTHER_RARE	Homo	input_metadata
+SA_ABF71024.1_bece80fb6527	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Hepatitis B virus	10407	226	L05_medium_protein	fold_3	SA_ABF71024.1_bece80fb6527	OTHER_RARE	Orthohepadnavirus	input_metadata
+SA_CZT98473.1_817bda8fd1c0	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Plasmodium falciparum	5833	2074	L06_long_protein	fold_4	tr|W7KJG3|W7KJG3_PLAFO	genus:Plasmodium	Plasmodium	input_metadata
+SA_P01911_f1b181e7b824	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	266	L05_medium_protein	fold_4	SA_P01911_f1b181e7b824	OTHER_RARE	Homo	input_metadata
+SA_P13423.2_94274a16dbb8	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Bacillus anthracis	1392	764	L06_long_protein	fold_3	SA_P13423.2_94274a16dbb8	OTHER_RARE	Bacillus	input_metadata
+EPI_7ff0f2dc25fc	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Homo sapiens	9606	40	L03_long_peptide	fold_4	FRAG_ca8d2fb9b2d1	OTHER_RARE	Homo	input_metadata
+EPI_14dd0b4b9f02	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Pseudomonas aeruginosa PAO1	208964	31	L03_long_peptide	fold_3	EPI_14dd0b4b9f02	OTHER_RARE	Pseudomonas	input_metadata
+EPI_2afd81c30127	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Plasmodium falciparum	5833	40	L03_long_peptide	fold_1	FRAG_ba0ed197995c	genus:Plasmodium	Plasmodium	input_metadata
+EPI_eb7d5da87066	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Homo sapiens	9606	45	L03_long_peptide	fold_3	EPI_74080b142758	OTHER_RARE	Homo	input_metadata
+EPI_85365143dfda	positive	POS_EPITOPE_WEAK	weak_positive	epitope			40	L03_long_peptide	fold_2	AS_Q7K740_d78b7cb0a818	OTHER_RARE	NA	input_metadata
+EPI_543f345e10e1	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Plasmodium falciparum	5833	40	L03_long_peptide	fold_5	FRAG_7765ac413aab	genus:Plasmodium	Plasmodium	input_metadata
+EPI_31afc895921d	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Plasmodium falciparum	5833	40	L03_long_peptide	fold_3	AS_P04934.2_42d42132bce1	genus:Plasmodium	Plasmodium	input_metadata
+EPI_74080b142758	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Homo sapiens	9606	36	L03_long_peptide	fold_3	EPI_74080b142758	OTHER_RARE	Homo	input_metadata
+EPI_64d3dd4e7d1a	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Plasmodium falciparum	5833	40	L03_long_peptide	fold_2	FRAG_984362080a09	genus:Plasmodium	Plasmodium	input_metadata
+EPI_faefcb4a378c	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Plasmodium falciparum	5833	40	L03_long_peptide	fold_3	FRAG_d1f5f7224f7c	genus:Plasmodium	Plasmodium	input_metadata
+FRAG_2e1232adcdb9	positive	POS_FRAGMENT_WEAK	weak_positive	fragment	Plasmodium falciparum	5833	40	L03_long_peptide	fold_3	AS_P04934.2_42d42132bce1	genus:Plasmodium	Plasmodium	input_metadata
+FRAG_ba0ed197995c	positive	POS_FRAGMENT_WEAK	weak_positive	fragment	Plasmodium falciparum	5833	40	L03_long_peptide	fold_1	FRAG_ba0ed197995c	genus:Plasmodium	Plasmodium	input_metadata
+FRAG_e37b58ca99c6	positive	POS_FRAGMENT_WEAK	weak_positive	fragment	Plasmodium falciparum	5833	333	L05_medium_protein	fold_5	FRAG_e37b58ca99c6	genus:Plasmodium	Plasmodium	input_metadata
+FRAG_7765ac413aab	positive	POS_FRAGMENT_WEAK	weak_positive	fragment	Plasmodium falciparum	5833	40	L03_long_peptide	fold_5	FRAG_7765ac413aab	genus:Plasmodium	Plasmodium	input_metadata
+FRAG_eb7ff0941d41	positive	POS_FRAGMENT_WEAK	weak_positive	fragment	Plasmodium vivax	5855	77	L04_short_protein	fold_2	AS_Q7K740_d78b7cb0a818	genus:Plasmodium	Plasmodium	input_metadata
+FRAG_984362080a09	positive	POS_FRAGMENT_WEAK	weak_positive	fragment	Plasmodium falciparum	5833	40	L03_long_peptide	fold_2	FRAG_984362080a09	genus:Plasmodium	Plasmodium	input_metadata
+FRAG_d1f5f7224f7c	positive	POS_FRAGMENT_WEAK	weak_positive	fragment	Plasmodium falciparum	5833	40	L03_long_peptide	fold_3	FRAG_d1f5f7224f7c	genus:Plasmodium	Plasmodium	input_metadata
+FRAG_f9d2ac35f7fa	positive	POS_FRAGMENT_WEAK	weak_positive	fragment	Plasmodium vivax	5855	72	L04_short_protein	fold_2	AS_Q7K740_d78b7cb0a818	genus:Plasmodium	Plasmodium	input_metadata
+FRAG_4c92affffb5e	positive	POS_FRAGMENT_WEAK	weak_positive	fragment	Hepatitis C virus (isolate H77)	63746	524	L06_long_protein	fold_1	AS_P27958_0867e79f08f5	genus:Hepacivirus	Hepacivirus	input_metadata
+SA_P40136.1_0024aca4525b	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Bacillus anthracis	1392	800	L06_long_protein	fold_2	SA_P40136.1_0024aca4525b	OTHER_RARE	Bacillus	input_metadata
+AS_AAA29526.1_5ecd29bdd3ab	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Plasmodium vivax	5855	378	L05_medium_protein	fold_2	AS_Q7K740_d78b7cb0a818	genus:Plasmodium	Plasmodium	input_metadata
+AS_AAA29708.1_478f19851668	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Plasmodium falciparum	5833	255	L05_medium_protein	fold_5	AS_NP_704366.1_78f2bb9b0066	genus:Plasmodium	Plasmodium	input_metadata
+AS_AAA45676.1_9c5d64a1dd07	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Hepatitis C virus (isolate H)	11108	3011	L06_long_protein	fold_1	AS_P27958_0867e79f08f5	genus:Hepacivirus	Hepacivirus	input_metadata
+AS_AAB67036.1_23625de91748	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Hepatitis C virus (isolate H77)	63746	3011	L06_long_protein	fold_1	AS_P27958_0867e79f08f5	genus:Hepacivirus	Hepacivirus	input_metadata
+AS_AAB67037.1_848a982354fe	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Hepatitis C virus (isolate H77)	63746	3011	L06_long_protein	fold_1	AS_P27958_0867e79f08f5	genus:Hepacivirus	Hepacivirus	input_metadata
+AS_AAY82030.1_045c59a613ba	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Hepatitis C virus (isolate H)	11108	1644	L06_long_protein	fold_1	AS_P27958_0867e79f08f5	genus:Hepacivirus	Hepacivirus	input_metadata
+AS_BAA00705.1_ea2d5d47a1b4	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Hepatitis C virus (isolate H)	11108	513	L06_long_protein	fold_1	AS_P27958_0867e79f08f5	genus:Hepacivirus	Hepacivirus	input_metadata
+AS_CAA44973.1_9e0e5484fa1d	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Hepatitis delta virus	12475	197	L05_medium_protein	fold_4	AS_CAA44973.1_9e0e5484fa1d	OTHER_RARE	Deltavirus	input_metadata
+AS_NP_704366.1_78f2bb9b0066	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Plasmodium falciparum	5833	677	L06_long_protein	fold_5	AS_NP_704366.1_78f2bb9b0066	genus:Plasmodium	Plasmodium	input_metadata
+AS_P02894.1_6854e0f1d98a	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Plasmodium knowlesi	5850	363	L05_medium_protein	fold_2	AS_Q7K740_d78b7cb0a818	genus:Plasmodium	Plasmodium	input_metadata
+AS_P03070.2_52a3e16e6e51	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Betapolyomavirus macacae	1891767	708	L06_long_protein	fold_4	AS_P03070.2_52a3e16e6e51	OTHER_RARE	Betapolyomavirus	input_metadata
+AS_P04934.2_42d42132bce1	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Plasmodium falciparum CAMP/Malaysia	5835	1726	L06_long_protein	fold_3	AS_P04934.2_42d42132bce1	genus:Plasmodium	Plasmodium	input_metadata
+AS_P17763_62a0154da883	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Dengue virus 4 Dominica/814669/1981 | Dengue virus 4 Philippines/H241/1956	408686 | 408871	3392	L06_long_protein	fold_2	AS_P17763_62a0154da883	OTHER_RARE	Orthoflavivirus	input_metadata
+AS_P27958_0867e79f08f5	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Hepatitis C virus (isolate H)	11108	3011	L06_long_protein	fold_1	AS_P27958_0867e79f08f5	genus:Hepacivirus	Hepacivirus	input_metadata
+AS_P33426.1_8361a7e5010f	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Hepatitis E virus SAR-55	10000520	660	L06_long_protein	fold_5	AS_Q81871_9b19745c70d9	OTHER_RARE	NA	input_metadata
+AS_Q7K740_d78b7cb0a818	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Plasmodium falciparum	5833	397	L05_medium_protein	fold_2	AS_Q7K740_d78b7cb0a818	genus:Plasmodium	Plasmodium	input_metadata
+AS_Q81871_9b19745c70d9	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Hepatitis E virus SAR-55 | Swine hepatitis E virus	10000520 | 63421	660	L06_long_protein	fold_5	AS_Q81871_9b19745c70d9	OTHER_RARE	NA	input_metadata
+AS_Q83884_fdfeed38014e	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Norovirus GI	122928	530	L06_long_protein	fold_5	AS_Q83884_fdfeed38014e	OTHER_RARE	Norovirus	input_metadata
+AS_Q9IZA3_cd9980b1efc8	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Hepatitis C virus (isolate H)	11108	3033	L06_long_protein	fold_1	AS_P27958_0867e79f08f5	genus:Hepacivirus	Hepacivirus	input_metadata
+sp|P0C6L2|SELP_SV40	negative	neg_matched	probable	neg_matched	Simian virus 40	1891767	23	L02_short_peptide	fold_3	sp|P0C6L2|SELP_SV40	genus:Hepacivirus	Hepacivirus	matched_negative
+sp|P0C745|HBZ_HTL1C	negative	neg_matched	probable	neg_matched	Human T-cell leukemia virus 1 (isolate Caribbea HS-35 subtype A)	11927	209	L05_medium_protein	fold_1	sp|P0C745|HBZ_HTL1C	OTHER_RARE	Deltavirus	matched_negative
+sp|P0CK17|P30II_HTL1C	negative	neg_matched	probable	neg_matched	Human T-cell leukemia virus 1 (isolate Caribbea HS-35 subtype A)	11927	241	L05_medium_protein	fold_4	sp|P0CK17|P30II_HTL1C	OTHER_RARE	Orthohepadnavirus	matched_negative
+sp|P29436|RL34_PSEAE	negative	neg_matched	probable	neg_matched	Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1)	208964	44	L03_long_peptide	fold_2	sp|P29436|RL34_PSEAE	OTHER_RARE	Pseudomonas	matched_negative
+sp|Q81L31|SYFB_BACAN	negative	neg_matched	probable	neg_matched	Bacillus anthracis	1392	806	L06_long_protein	fold_4	sp|Q81L31|SYFB_BACAN	OTHER_RARE	Bacillus	matched_negative
+sp|Q8IWZ6|BBS7_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	715	L06_long_protein	fold_2	sp|Q8IWZ6|BBS7_HUMAN	OTHER_RARE	Betapolyomavirus	matched_negative
+tr|A0A0G2JHS1|A0A0G2JHS1_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	43	L03_long_peptide	fold_1	tr|A0A0G2JHS1|A0A0G2JHS1_HUMAN	OTHER_RARE	Homo	matched_negative
+tr|A0A2C9F2R7|A0A2C9F2R7_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	3007	L06_long_protein	fold_2	tr|A0A2C9F2R7|A0A2C9F2R7_HUMAN	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|A0A384KGI1|A0A384KGI1_PLAKH	negative	neg_matched	probable	neg_matched	Plasmodium knowlesi (strain H)	5851	525	L06_long_protein	fold_5	tr|A0A384KGI1|A0A384KGI1_PLAKH	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|A0A384KPG3|A0A384KPG3_PLAKH	negative	neg_matched	probable	neg_matched	Plasmodium knowlesi (strain H)	5851	653	L06_long_protein	fold_4	tr|A0A384KPG3|A0A384KPG3_PLAKH	OTHER_RARE	NA	matched_negative
+tr|A0A384L6Z6|A0A384L6Z6_PLAKH	negative	neg_matched	probable	neg_matched	Plasmodium knowlesi (strain H)	5851	364	L05_medium_protein	fold_5	tr|A0A384L6Z6|A0A384L6Z6_PLAKH	genus:Plasmodium	Plasmodium	matched_negative
+tr|A0A679L0H1|A0A679L0H1_PLAKH	negative	neg_matched	probable	neg_matched	Plasmodium knowlesi (strain H)	5851	3031	L06_long_protein	fold_5	tr|A0A679L0H1|A0A679L0H1_PLAKH	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|A0A6L8P7E9|A0A6L8P7E9_BACAN	negative	neg_matched	probable	neg_matched	Bacillus anthracis	1392	765	L06_long_protein	fold_5	tr|A0A6L8P7E9|A0A6L8P7E9_BACAN	OTHER_RARE	Bacillus	matched_negative
+tr|A0A7I2V636|A0A7I2V636_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	40	L03_long_peptide	fold_5	tr|A0A7I2V636|A0A7I2V636_HUMAN	OTHER_RARE	Homo	matched_negative
+tr|A0A7P0T8B2|A0A7P0T8B2_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	40	L03_long_peptide	fold_4	tr|A0A7P0T8B2|A0A7P0T8B2_HUMAN	OTHER_RARE	NA	matched_negative
+tr|A0A8Q3SHQ4|A0A8Q3SHQ4_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	3003	L06_long_protein	fold_4	tr|A0A8Q3SHQ4|A0A8Q3SHQ4_HUMAN	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|A0A8V8QE22|A0A8V8QE22_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	40	L03_long_peptide	fold_2	tr|A0A8V8QE22|A0A8V8QE22_HUMAN	OTHER_RARE	Homo	matched_negative
+tr|A0A994J4S4|A0A994J4S4_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	42	L03_long_peptide	fold_2	tr|A0A994J4S4|A0A994J4S4_HUMAN	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|A0AA75HR15|A0AA75HR15_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	1637	L06_long_protein	fold_5	tr|A0AA75HR15|A0AA75HR15_HUMAN	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|A0ACI8PTP0|A0ACI8PTP0_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	263	L05_medium_protein	fold_1	tr|A0ACI8PTP0|A0ACI8PTP0_HUMAN	OTHER_RARE	Homo	matched_negative
+tr|A0ACI8TIE6|A0ACI8TIE6_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	648	L06_long_protein	fold_3	tr|A0ACI8TIE6|A0ACI8TIE6_HUMAN	OTHER_RARE	NA	matched_negative
+tr|A0ACI8UM72|A0ACI8UM72_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	533	L06_long_protein	fold_3	tr|A0ACI8UM72|A0ACI8UM72_HUMAN	OTHER_RARE	Norovirus	matched_negative
+tr|A0ACI8VFM0|A0ACI8VFM0_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	512	L06_long_protein	fold_2	tr|A0ACI8VFM0|A0ACI8VFM0_HUMAN	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|A5K105|A5K105_PLAVS	negative	neg_matched	probable	neg_matched	Plasmodium vivax (strain Salvador I)	126793	388	L05_medium_protein	fold_5	tr|A5K105|A5K105_PLAVS	genus:Plasmodium	Plasmodium	matched_negative
+tr|A5K1L6|A5K1L6_PLAVS	negative	neg_matched	probable	neg_matched	Plasmodium vivax (strain Salvador I)	126793	69	L04_short_protein	fold_1	tr|A5K1L6|A5K1L6_PLAVS	genus:Plasmodium	Plasmodium	matched_negative
+tr|A5K3R3|A5K3R3_PLAVS	negative	neg_matched	probable	neg_matched	Plasmodium vivax (strain Salvador I)	126793	84	L04_short_protein	fold_4	tr|A5K3R3|A5K3R3_PLAVS	genus:Plasmodium	Plasmodium	matched_negative
+tr|A5K3Y1|A5K3Y1_PLAVS	negative	neg_matched	probable	neg_matched	Plasmodium vivax (strain Salvador I)	126793	3001	L06_long_protein	fold_3	AS_P04934.2_42d42132bce1	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|A5KBC7|A5KBC7_PLAVS	negative	neg_matched	probable	neg_matched	Plasmodium vivax (strain Salvador I)	126793	3008	L06_long_protein	fold_2	tr|A5KBC7|A5KBC7_PLAVS	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|B3L8A9|B3L8A9_PLAKH	negative	neg_matched	probable	neg_matched	Plasmodium knowlesi (strain H)	5851	3394	L06_long_protein	fold_2	tr|B3L8A9|B3L8A9_PLAKH	OTHER_RARE	Orthoflavivirus	matched_negative
+tr|D6RDW8|D6RDW8_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	44	L03_long_peptide	fold_1	tr|D6RDW8|D6RDW8_HUMAN	OTHER_RARE	Deltaretrovirus	matched_negative
+tr|D6RFW4|D6RFW4_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	32	L03_long_peptide	fold_5	tr|D6RFW4|D6RFW4_HUMAN	OTHER_RARE	Homo	matched_negative
+tr|E5RJ16|E5RJ16_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	33	L03_long_peptide	fold_1	tr|E5RJ16|E5RJ16_HUMAN	OTHER_RARE	Homo	matched_negative
+tr|E5RJV6|E5RJV6_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	37	L03_long_peptide	fold_2	tr|E5RJV6|E5RJV6_HUMAN	OTHER_RARE	Homo	matched_negative
+tr|F8VZQ9|F8VZQ9_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	213	L05_medium_protein	fold_3	tr|F8VZQ9|F8VZQ9_HUMAN	OTHER_RARE	Homo	matched_negative
+tr|F8WC19|F8WC19_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	37	L03_long_peptide	fold_3	tr|F8WC19|F8WC19_HUMAN	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|G3V314|G3V314_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	215	L05_medium_protein	fold_1	tr|G3V314|G3V314_HUMAN	OTHER_RARE	Homo	matched_negative
+tr|W7JKU7|W7JKU7_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	687	L06_long_protein	fold_4	tr|W7JKU7|W7JKU7_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7JLA0|W7JLA0_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	41	L03_long_peptide	fold_4	tr|W7JLA0|W7JLA0_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7JLJ7|W7JLJ7_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	31	L03_long_peptide	fold_1	tr|W7JLJ7|W7JLJ7_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7JNL5|W7JNL5_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	31	L03_long_peptide	fold_1	tr|W7JNL5|W7JNL5_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7JQ56|W7JQ56_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	36	L03_long_peptide	fold_3	tr|W7JQ56|W7JQ56_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7JY45|W7JY45_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	38	L03_long_peptide	fold_3	tr|W7JY45|W7JY45_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7JYF3|W7JYF3_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	254	L05_medium_protein	fold_3	tr|W7JYF3|W7JYF3_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7JZ92|W7JZ92_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	2082	L06_long_protein	fold_3	AS_P04934.2_42d42132bce1	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7K5E8|W7K5E8_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	44	L03_long_peptide	fold_2	tr|W7K5E8|W7K5E8_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7K5S5|W7K5S5_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	43	L03_long_peptide	fold_2	tr|W7K5S5|W7K5S5_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7K6V3|W7K6V3_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	45	L03_long_peptide	fold_5	tr|W7K6V3|W7K6V3_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7K816|W7K816_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	207	L05_medium_protein	fold_3	tr|W7K816|W7K816_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7K875|W7K875_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	33	L03_long_peptide	fold_5	tr|W7K875|W7K875_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7KB75|W7KB75_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	400	L05_medium_protein	fold_1	tr|W7KB75|W7KB75_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7KC11|W7KC11_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	1730	L06_long_protein	fold_2	tr|W7KC11|W7KC11_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7KDN8|W7KDN8_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	32	L03_long_peptide	fold_4	tr|W7KDN8|W7KDN8_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7KFZ4|W7KFZ4_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	42	L03_long_peptide	fold_5	tr|W7KFZ4|W7KFZ4_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7KJG3|W7KJG3_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	343	L05_medium_protein	fold_4	tr|W7KJG3|W7KJG3_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7KKR3|W7KKR3_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	41	L03_long_peptide	fold_4	tr|W7KKR3|W7KKR3_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7KLQ1|W7KLQ1_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	40	L03_long_peptide	fold_1	tr|W7KLQ1|W7KLQ1_PLAFO	genus:Plasmodium	Plasmodium	matched_negative

@@ -1,0 +1,125 @@
+id	class	label	confidence_level	type_group	organism	taxid	length	length_bin	cv_homology_fold	cluster_id	cv_lopo_group	genus	source
+EPI_35ce534481bd	positive	POS_EPITOPE_STRONG	strong_positive	epitope			40	L03_long_peptide	fold_4	EPI_095e20642717	OTHER_RARE	NA	input_metadata
+EPI_e8f7dc6c598a	positive	POS_EPITOPE_STRONG	strong_positive	epitope			40	L03_long_peptide	fold_1	AS_P03308.1_ce0120812827	OTHER_RARE	NA	input_metadata
+EPI_337bf665a177	positive	POS_EPITOPE_STRONG	strong_positive	epitope			40	L03_long_peptide	fold_1	AS_P03308.1_ce0120812827	OTHER_RARE	NA	input_metadata
+EPI_ae0d858fcfa2	positive	POS_EPITOPE_STRONG	strong_positive	epitope			40	L03_long_peptide	fold_1	AS_P03308.1_ce0120812827	OTHER_RARE	NA	input_metadata
+EPI_095e20642717	positive	POS_EPITOPE_STRONG	strong_positive	epitope			40	L03_long_peptide	fold_4	EPI_095e20642717	OTHER_RARE	NA	input_metadata
+EPI_2679d9ffe766	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Hepatitis B virus subtype adw2	10408	47	L03_long_peptide	fold_2	SA_P03141_5a712b5751c1	OTHER_RARE	Orthohepadnavirus	input_metadata
+EPI_ce97da4bf049	positive	POS_EPITOPE_STRONG	strong_positive	epitope			39	L03_long_peptide	fold_5	EPI_ce97da4bf049	OTHER_RARE	NA	input_metadata
+EPI_d761d26534e8	positive	POS_EPITOPE_STRONG	strong_positive	epitope			53	L03_long_peptide	fold_1	AS_P03308.1_ce0120812827	OTHER_RARE	NA	input_metadata
+EPI_0a924ff442bd	positive	POS_EPITOPE_STRONG	strong_positive	epitope			39	L03_long_peptide	fold_1	AS_P03308.1_ce0120812827	OTHER_RARE	NA	input_metadata
+EPI_140d30d01b81	positive	POS_EPITOPE_STRONG	strong_positive	epitope			41	L03_long_peptide	fold_1	AS_P03308.1_ce0120812827	OTHER_RARE	NA	input_metadata
+EPI_9090ff497044	positive	POS_EPITOPE_STRONG	strong_positive	epitope			41	L03_long_peptide	fold_1	AS_P03308.1_ce0120812827	OTHER_RARE	NA	input_metadata
+EPI_271c9d22e56e	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Foot-and-mouth disease virus - type SAT 1 (Strain Bot 1/68)	10000992	35	L03_long_peptide	fold_3	EPI_271c9d22e56e	genus:Aphthovirus	Aphthovirus	input_metadata
+EPI_8bc1a1f412b8	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Foot-and-mouth disease virus - type SAT 3 (Strain Bec 1/65)	10000994	35	L03_long_peptide	fold_4	EPI_8bc1a1f412b8	genus:Aphthovirus	Aphthovirus	input_metadata
+EPI_b4daf8dd1a8c	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Foot-and-mouth disease virus (strain O1) (O1BFS)	10000515	30	L02_short_peptide	fold_1	AS_P03308.1_ce0120812827	genus:Aphthovirus	Aphthovirus	input_metadata
+EPI_e67a15c8fd00	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Foot-and-mouth disease virus - type SAT 2 (Strain Ken 3/57)	10000993	32	L03_long_peptide	fold_2	EPI_e67a15c8fd00	genus:Aphthovirus	Aphthovirus	input_metadata
+FRAG_48a2ea30dae8	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Hepatitis C virus (isolate H77)	63746	278	L05_medium_protein	fold_5	FRAG_d6c98e8ff0f9	OTHER_RARE	Hepacivirus	input_metadata
+FRAG_d6c98e8ff0f9	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Hepatitis C virus (isolate H77)	63746	278	L05_medium_protein	fold_5	FRAG_d6c98e8ff0f9	OTHER_RARE	Hepacivirus	input_metadata
+FRAG_8cb38767e159	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	SARS-CoV1	10002316	34	L03_long_peptide	fold_2	FRAG_8cb38767e159	OTHER_RARE	Betacoronavirus	input_metadata
+FRAG_477e00186eb8	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Human herpesvirus 3 H-551	10000406	61	L04_short_protein	fold_3	FRAG_477e00186eb8	OTHER_RARE	Varicellovirus	input_metadata
+SA_650767C_568643cbf0bd	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Tobacco mosaic virus	12242	158	L05_medium_protein	fold_3	SA_650767C_568643cbf0bd	OTHER_RARE	Tobamovirus	input_metadata
+SA_AAW23130.1_e19f6bbd595c	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Human alphaherpesvirus 2	10310	393	L05_medium_protein	fold_3	SA_CAB06713.1_f4cb36af0195	OTHER_RARE	Simplexvirus	input_metadata
+SA_AEL75044.1_ae4edf4f87f4	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	avian paramyxovirus 1	2560319	577	L06_long_protein	fold_4	SA_AEL75044.1_ae4edf4f87f4	OTHER_RARE	Orthoavulavirus	input_metadata
+SA_BAF42669.1_87dc32404019	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Hepatitis B virus	10407	226	L05_medium_protein	fold_2	SA_P03141_5a712b5751c1	OTHER_RARE	Orthohepadnavirus	input_metadata
+SA_P03101.3_1d4e94ac4bd8	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Human papillomavirus 16	333760	505	L06_long_protein	fold_5	SA_P03101.3_1d4e94ac4bd8	OTHER_RARE	Alphapapillomavirus	input_metadata
+SA_P03172.1_fa51e1611f47	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Human alphaherpesvirus 2	10310	393	L05_medium_protein	fold_3	SA_CAB06713.1_f4cb36af0195	OTHER_RARE	Simplexvirus	input_metadata
+SA_P03308.1_5a11a3810177	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Foot-and-mouth disease virus (strain A12)	12114	2332	L06_long_protein	fold_1	AS_P03308.1_ce0120812827	genus:Aphthovirus	Aphthovirus	input_metadata
+SA_P08669.1_26f030f310bd	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Lassa virus Josiah	11622	491	L06_long_protein	fold_3	AS_P08669.1_ce4dab135689	OTHER_RARE	Mammarenavirus	input_metadata
+EPI_e4ea64997860	positive	POS_EPITOPE_WEAK	weak_positive	epitope	SARS-CoV1	10002316	32	L03_long_peptide	fold_5	EPI_e4ea64997860	OTHER_RARE	Betacoronavirus	input_metadata
+EPI_612d5f1afd3f	positive	POS_EPITOPE_WEAK	weak_positive	epitope	SARS-CoV1	10002316	31	L03_long_peptide	fold_2	EPI_612d5f1afd3f	OTHER_RARE	Betacoronavirus	input_metadata
+EPI_141acf4dc477	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Foot-and-mouth disease virus Asia 1	110195	31	L03_long_peptide	fold_5	EPI_141acf4dc477	genus:Aphthovirus	Aphthovirus	input_metadata
+EPI_adeb5926704e	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Streptococcus pyogenes	1314	34	L03_long_peptide	fold_3	EPI_adeb5926704e	OTHER_RARE	Streptococcus	input_metadata
+EPI_54a3af16577b	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Foot-and-mouth disease virus (strain A12)	12114	35	L03_long_peptide	fold_1	AS_P03308.1_ce0120812827	genus:Aphthovirus	Aphthovirus	input_metadata
+EPI_19914fc0a3f5	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Foot-and-mouth disease virus (strain A12)	12114	32	L03_long_peptide	fold_1	AS_P03308.1_ce0120812827	genus:Aphthovirus	Aphthovirus	input_metadata
+EPI_9f13f9142fa7	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Hepatitis B virus	10407	43	L03_long_peptide	fold_2	SA_P03141_5a712b5751c1	OTHER_RARE	Orthohepadnavirus	input_metadata
+EPI_70c4e5bf8dda	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Human papillomavirus 16	333760	30	L02_short_peptide	fold_5	EPI_70c4e5bf8dda	OTHER_RARE	Alphapapillomavirus	input_metadata
+FRAG_754a1a7af199	positive	POS_FRAGMENT_WEAK	weak_positive	fragment	Porcine circovirus 2	85708	190	L05_medium_protein	fold_4	AS_ACE78292.1_fa89d8dfe1ad	OTHER_RARE	Circovirus	input_metadata
+FRAG_13fbc73bd4db	positive	POS_FRAGMENT_WEAK	weak_positive	fragment	Foot-and-mouth disease virus (strain O1) (O1BFS 1860)	10000514	31	L03_long_peptide	fold_1	AS_P03308.1_ce0120812827	genus:Aphthovirus	Aphthovirus	input_metadata
+SA_ACE78292.1_d869ac3892d0	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Porcine circovirus 2	85708	233	L05_medium_protein	fold_4	AS_ACE78292.1_fa89d8dfe1ad	OTHER_RARE	Circovirus	input_metadata
+SA_AJT39522.1_280add09a5c9	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Porcine parvovirus	10796	579	L06_long_protein	fold_4	SA_AJT39522.1_280add09a5c9	OTHER_RARE	Protoparvovirus	input_metadata
+SA_BAF44879.1_8712abd1f5b9	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Hepatitis B virus	10407	226	L05_medium_protein	fold_2	SA_P03141_5a712b5751c1	OTHER_RARE	Orthohepadnavirus	input_metadata
+SA_CAB06713.1_f4cb36af0195	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Human alphaherpesvirus 2	10310	393	L05_medium_protein	fold_3	SA_CAB06713.1_f4cb36af0195	OTHER_RARE	Simplexvirus	input_metadata
+SA_NP_001166492.1_5d8ba862fdc3	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Cavia porcellus	10141	529	L06_long_protein	fold_4	SA_NP_001166492.1_5d8ba862fdc3	OTHER_RARE	Cavia	input_metadata
+SA_P03141_5a712b5751c1	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Hepatitis B virus subtype adw2	10408	400	L05_medium_protein	fold_2	SA_P03141_5a712b5751c1	OTHER_RARE	Orthohepadnavirus	input_metadata
+SA_Q2N0S6_48d44957a315	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Human immunodeficiency virus 1	11676	860	L06_long_protein	fold_2	SA_Q2N0S6_48d44957a315	OTHER_RARE	Lentivirus	input_metadata
+AS_1FPN_2_bcc307404035	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	rhinovirus A2	12130	261	L05_medium_protein	fold_1	AS_P03308.1_ce0120812827	OTHER_RARE	Enterovirus	input_metadata
+AS_AAL01687.1_3d314b091c14	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Mammarenavirus choriomeningitidis	3052303	498	L06_long_protein	fold_3	AS_P08669.1_ce4dab135689	OTHER_RARE	Mammarenavirus	input_metadata
+AS_AAQ19944.1_21d873a8d5d2	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	rhinovirus A89	12132	292	L05_medium_protein	fold_1	AS_P03308.1_ce0120812827	OTHER_RARE	Enterovirus	input_metadata
+AS_AAQ90285.1_16b389fd48f9	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Foot-and-mouth disease virus Asia 1	110195	2329	L06_long_protein	fold_1	AS_P03308.1_ce0120812827	genus:Aphthovirus	Aphthovirus	input_metadata
+AS_AAT01759.1_0645c4cdf42e	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Foot-and-mouth disease virus (strain O1) (O1BFS 1860)	10000514	2332	L06_long_protein	fold_1	AS_P03308.1_ce0120812827	genus:Aphthovirus	Aphthovirus	input_metadata
+AS_ACC63133.1_d618afdef967	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Foot-and-mouth disease virus (strain O1) (O1BFS)	10000515	213	L05_medium_protein	fold_1	AS_P03308.1_ce0120812827	genus:Aphthovirus	Aphthovirus	input_metadata
+AS_ACE78292.1_fa89d8dfe1ad	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Porcine circovirus 2	85708	233	L05_medium_protein	fold_4	AS_ACE78292.1_fa89d8dfe1ad	OTHER_RARE	Circovirus	input_metadata
+AS_ADK87038.1_90cce2a9bd91	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Mycoplasmoides pneumoniae FH	722438	1634	L06_long_protein	fold_5	AS_P11311.2_b751e7a40a23	OTHER_RARE	Mycoplasmoides	input_metadata
+AS_AET43040.1_7271a0c399f6	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Foot-and-mouth disease virus O	12118	2332	L06_long_protein	fold_1	AS_P03308.1_ce0120812827	genus:Aphthovirus	Aphthovirus	input_metadata
+AS_NP_072854.1_e815d8368d3a	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Mycoplasmoides genitalium G37	243273	1444	L06_long_protein	fold_5	AS_P11311.2_b751e7a40a23	OTHER_RARE	Mycoplasmoides	input_metadata
+AS_P03305_243b35c2460c	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Foot-and-mouth disease virus (strain O1) (O1 Kaufbeuren)	10000513	2332	L06_long_protein	fold_1	AS_P03308.1_ce0120812827	genus:Aphthovirus	Aphthovirus	input_metadata
+AS_P03305.1_d9f812f2b0a5	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Foot-and-mouth disease virus (strain O1)	73482	2332	L06_long_protein	fold_1	AS_P03308.1_ce0120812827	genus:Aphthovirus	Aphthovirus	input_metadata
+AS_P03308.1_ce0120812827	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Foot-and-mouth disease virus (strain A12)	12114	2332	L06_long_protein	fold_1	AS_P03308.1_ce0120812827	genus:Aphthovirus	Aphthovirus	input_metadata
+AS_P07210_34031cfba3f3	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Human rhinovirus 2 Wellcome | rhinovirus A2 | rhinovirus A89	10000988 | 12130 | 12132	2164	L06_long_protein	fold_1	AS_P03308.1_ce0120812827	OTHER_RARE	Enterovirus	input_metadata
+AS_P07210.3_b896f5348abe	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Human rhinovirus 89 ATCC VR-1199	650130	2164	L06_long_protein	fold_1	AS_P03308.1_ce0120812827	OTHER_RARE	Enterovirus	input_metadata
+AS_P08669.1_ce4dab135689	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Mammarenavirus lassaense	3052310	491	L06_long_protein	fold_3	AS_P08669.1_ce4dab135689	OTHER_RARE	Mammarenavirus	input_metadata
+AS_P11311.2_b751e7a40a23	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Mycoplasmoides pneumoniae	2104	1627	L06_long_protein	fold_5	AS_P11311.2_b751e7a40a23	OTHER_RARE	Mycoplasmoides	input_metadata
+AS_P12568.1_716b174e741f	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Human respiratory syncytial virus A strain Long	11260	574	L06_long_protein	fold_2	AS_P12568.1_716b174e741f	OTHER_RARE	Orthopneumovirus	input_metadata
+sp|A0A663DJA2|ORF10_SARS2	negative	neg_matched	probable	neg_matched	Severe acute respiratory syndrome coronavirus 2	2697049	38	L03_long_peptide	fold_4	sp|A0A663DJA2|ORF10_SARS2	OTHER_RARE	Orthohepadnavirus	matched_negative
+sp|O36632|SH_HRSVB	negative	neg_matched	probable	neg_matched	Human respiratory syncytial virus B (strain B1)	79692	65	L04_short_protein	fold_4	sp|O36632|SH_HRSVB	OTHER_RARE	Orthohepadnavirus	matched_negative
+sp|P09267|ORF2_VZVD	negative	neg_matched	probable	neg_matched	Varicella-zoster virus (strain Dumas)	10338	238	L05_medium_protein	fold_5	sp|P09267|ORF2_VZVD	OTHER_RARE	Circovirus	matched_negative
+sp|P09276|TRX1_VZVD	negative	neg_matched	probable	neg_matched	Varicella-zoster virus (strain Dumas)	10338	483	L06_long_protein	fold_1	sp|P09276|TRX1_VZVD	OTHER_RARE	Mammarenavirus	matched_negative
+sp|P09279|SCP_VZVD	negative	neg_matched	probable	neg_matched	Varicella-zoster virus (strain Dumas)	10338	235	L05_medium_protein	fold_1	sp|P09279|SCP_VZVD	OTHER_RARE	Orthohepadnavirus	matched_negative
+sp|P09282|UL32_VZVD	negative	neg_matched	probable	neg_matched	Varicella-zoster virus (strain Dumas)	10338	585	L06_long_protein	fold_2	sp|P09282|UL32_VZVD	OTHER_RARE	Orthoavulavirus	matched_negative
+sp|P09287|CVC2_VZVD	negative	neg_matched	probable	neg_matched	Varicella-zoster virus (strain Dumas)	10338	579	L06_long_protein	fold_2	tr|G9I246|G9I246_HHV2	OTHER_RARE	Protoparvovirus	matched_negative
+sp|P09288|UL24_VZVD	negative	neg_matched	probable	neg_matched	Varicella-zoster virus (strain Dumas)	10338	258	L05_medium_protein	fold_1	tr|A7U890|A7U890_HHV2	OTHER_RARE	Enterovirus	matched_negative
+sp|P09296|UL13_VZVD	negative	neg_matched	probable	neg_matched	Varicella-zoster virus (strain Dumas)	10338	510	L06_long_protein	fold_1	sp|P09296|UL13_VZVD	OTHER_RARE	Alphapapillomavirus	matched_negative
+sp|P09305|ORF57_VZVD	negative	neg_matched	probable	neg_matched	Varicella-zoster virus (strain Dumas)	10338	71	L04_short_protein	fold_2	sp|P09305|ORF57_VZVD	OTHER_RARE	Varicellovirus	matched_negative
+sp|P0C765|V_NDVB1	negative	neg_matched	probable	neg_matched	Newcastle disease virus (strain Chicken/United States/B1/48)	652953	239	L05_medium_protein	fold_4	sp|Q9DLD6|PHOSP_NDVB1	OTHER_RARE	Orthohepadnavirus	matched_negative
+sp|P0C766|W_NDVB1	negative	neg_matched	probable	neg_matched	Newcastle disease virus (strain Chicken/United States/B1/48)	652953	179	L05_medium_protein	fold_4	sp|Q9DLD6|PHOSP_NDVB1	OTHER_RARE	Tobamovirus	matched_negative
+sp|P0DE50|RL36_STRP3	negative	neg_matched	probable	neg_matched	Streptococcus pyogenes serotype M3 (strain ATCC BAA-595 / MGAS315)	198466	38	L03_long_peptide	fold_3	sp|P52864|RL36_MYCPN	OTHER_RARE	NA	matched_negative
+sp|P0DJZ2|NS2_MUMIP	negative	neg_matched	probable	neg_matched	Murine minute virus (strain MVM prototype)	648235	188	L05_medium_protein	fold_5	sp|P0DJZ2|NS2_MUMIP	OTHER_RARE	Circovirus	matched_negative
+sp|P0DTF1|ORF3B_SARS2	negative	neg_matched	probable	neg_matched	Severe acute respiratory syndrome coronavirus 2	2697049	22	L02_short_peptide	fold_2	sp|P0DTF1|ORF3B_SARS2	genus:Aphthovirus	Aphthovirus	matched_negative
+sp|P0DTG0|ORF3D_SARS2	negative	neg_matched	probable	neg_matched	Severe acute respiratory syndrome coronavirus 2	2697049	57	L03_long_peptide	fold_5	sp|P0DTG0|ORF3D_SARS2	OTHER_RARE	Betacoronavirus	matched_negative
+sp|P0DTG1|ORF3C_SARS2	negative	neg_matched	probable	neg_matched	Severe acute respiratory syndrome coronavirus 2	2697049	41	L03_long_peptide	fold_2	sp|P0DTG1|ORF3C_SARS2	genus:Aphthovirus	Aphthovirus	matched_negative
+sp|P47277|DPO3_MYCGE	negative	neg_matched	probable	neg_matched	Mycoplasmoides genitalium (strain ATCC 33530 / DSM 19775 / NCTC 10195 / G37)	243273	1451	L06_long_protein	fold_2	sp|P47277|DPO3_MYCGE	OTHER_RARE	Mycoplasmoides	matched_negative
+sp|P52864|RL36_MYCPN	negative	neg_matched	probable	neg_matched	Mycoplasmoides pneumoniae (strain ATCC 29342 / M129 / Subtype 1)	272634	37	L03_long_peptide	fold_3	sp|P52864|RL36_MYCPN	OTHER_RARE	NA	matched_negative
+sp|Q49429|P200_MYCGE	negative	neg_matched	probable	neg_matched	Mycoplasmoides genitalium (strain ATCC 33530 / DSM 19775 / NCTC 10195 / G37)	243273	1616	L06_long_protein	fold_5	sp|Q49429|P200_MYCGE	OTHER_RARE	Mycoplasmoides	matched_negative
+sp|Q9DLD6|PHOSP_NDVB1	negative	neg_matched	probable	neg_matched	Newcastle disease virus (strain Chicken/United States/B1/48)	652953	395	L05_medium_protein	fold_4	sp|Q9DLD6|PHOSP_NDVB1	OTHER_RARE	Orthohepadnavirus	matched_negative
+tr|A0A0H2UUK8|A0A0H2UUK8_STRP3	negative	neg_matched	probable	neg_matched	Streptococcus pyogenes serotype M3 (strain ATCC BAA-595 / MGAS315)	198466	40	L03_long_peptide	fold_2	tr|A0A0H2UUK8|A0A0H2UUK8_STRP3	OTHER_RARE	NA	matched_negative
+tr|A0A0H2UV75|A0A0H2UV75_STRP3	negative	neg_matched	probable	neg_matched	Streptococcus pyogenes serotype M3 (strain ATCC BAA-595 / MGAS315)	198466	57	L03_long_peptide	fold_3	tr|A0A0H2UV75|A0A0H2UV75_STRP3	OTHER_RARE	NA	matched_negative
+tr|A0A0H2UWF3|A0A0H2UWF3_STRP3	negative	neg_matched	probable	neg_matched	Streptococcus pyogenes serotype M3 (strain ATCC BAA-595 / MGAS315)	198466	44	L03_long_peptide	fold_4	tr|A0A0H2UWF3|A0A0H2UWF3_STRP3	OTHER_RARE	Streptococcus	matched_negative
+tr|A0A286XCT0|A0A286XCT0_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	31	L03_long_peptide	fold_4	tr|A0A286XCT0|A0A286XCT0_CAVPO	OTHER_RARE	NA	matched_negative
+tr|A0A286XDI5|A0A286XDI5_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	39	L03_long_peptide	fold_2	tr|A0A286XDI5|A0A286XDI5_CAVPO	genus:Aphthovirus	Aphthovirus	matched_negative
+tr|A0A286XEQ4|A0A286XEQ4_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	2328	L06_long_protein	fold_3	tr|A0A286XEQ4|A0A286XEQ4_CAVPO	genus:Aphthovirus	Aphthovirus	matched_negative
+tr|A0A286XF54|A0A286XF54_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	34	L03_long_peptide	fold_5	tr|A0A286XF54|A0A286XF54_CAVPO	OTHER_RARE	NA	matched_negative
+tr|A0A286XFM3|A0A286XFM3_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	2168	L06_long_protein	fold_5	tr|H0V8B5|H0V8B5_CAVPO	OTHER_RARE	Enterovirus	matched_negative
+tr|A0A286XII0|A0A286XII0_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	37	L03_long_peptide	fold_3	tr|A0A286XII0|A0A286XII0_CAVPO	genus:Aphthovirus	Aphthovirus	matched_negative
+tr|A0A286XJL0|A0A286XJL0_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	36	L03_long_peptide	fold_3	tr|A0A286XJL0|A0A286XJL0_CAVPO	OTHER_RARE	NA	matched_negative
+tr|A0A286XM11|A0A286XM11_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	36	L03_long_peptide	fold_2	tr|A0A286XM11|A0A286XM11_CAVPO	genus:Aphthovirus	Aphthovirus	matched_negative
+tr|A0A286XMA9|A0A286XMA9_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	41	L03_long_peptide	fold_3	tr|A0A286XMA9|A0A286XMA9_CAVPO	genus:Aphthovirus	Aphthovirus	matched_negative
+tr|A0A286XMN2|A0A286XMN2_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	37	L03_long_peptide	fold_2	tr|A0A286XMN2|A0A286XMN2_CAVPO	OTHER_RARE	NA	matched_negative
+tr|A0A286XTA3|A0A286XTA3_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	41	L03_long_peptide	fold_5	tr|A0A286XTA3|A0A286XTA3_CAVPO	OTHER_RARE	NA	matched_negative
+tr|A0A286XVW1|A0A286XVW1_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	31	L03_long_peptide	fold_5	tr|A0A286XVW1|A0A286XVW1_CAVPO	genus:Aphthovirus	Aphthovirus	matched_negative
+tr|A0A286Y4Q4|A0A286Y4Q4_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	859	L06_long_protein	fold_2	tr|A0A286Y4Q4|A0A286Y4Q4_CAVPO	OTHER_RARE	Lentivirus	matched_negative
+tr|A0A286Y4V0|A0A286Y4V0_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	44	L03_long_peptide	fold_4	tr|A0A286Y4V0|A0A286Y4V0_CAVPO	OTHER_RARE	NA	matched_negative
+tr|A7U890|A7U890_HHV2	negative	neg_matched	probable	neg_matched	Human herpesvirus 2	10310	281	L05_medium_protein	fold_1	tr|A7U890|A7U890_HHV2	OTHER_RARE	Hepacivirus	matched_negative
+tr|G9I228|G9I228_HHV2	negative	neg_matched	probable	neg_matched	Human herpesvirus 2	10310	296	L05_medium_protein	fold_1	tr|G9I228|G9I228_HHV2	OTHER_RARE	Enterovirus	matched_negative
+tr|G9I241|G9I241_HHV2	negative	neg_matched	probable	neg_matched	Human herpesvirus 2	10310	222	L05_medium_protein	fold_2	tr|G9I241|G9I241_HHV2	genus:Aphthovirus	Aphthovirus	matched_negative
+tr|G9I246|G9I246_HHV2	negative	neg_matched	probable	neg_matched	Human herpesvirus 2	10310	585	L06_long_protein	fold_2	tr|G9I246|G9I246_HHV2	OTHER_RARE	Orthopneumovirus	matched_negative
+tr|G9I256|G9I256_HHV2	negative	neg_matched	probable	neg_matched	Human herpesvirus 2	10310	276	L05_medium_protein	fold_3	tr|G9I256|G9I256_HHV2	OTHER_RARE	Hepacivirus	matched_negative
+tr|G9I263|G9I263_HHV2	negative	neg_matched	probable	neg_matched	Human herpesvirus 2	10310	492	L06_long_protein	fold_4	tr|G9I263|G9I263_HHV2	OTHER_RARE	Mammarenavirus	matched_negative
+tr|G9I265|G9I265_HHV2	negative	neg_matched	probable	neg_matched	Human herpesvirus 2	10310	414	L06_long_protein	fold_1	tr|G9I265|G9I265_HHV2	OTHER_RARE	Simplexvirus	matched_negative
+tr|G9I270|G9I270_HHV2	negative	neg_matched	probable	neg_matched	Human herpesvirus 2	10310	490	L06_long_protein	fold_4	tr|G9I270|G9I270_HHV2	OTHER_RARE	Mammarenavirus	matched_negative
+tr|G9I279|G9I279_HHV2	negative	neg_matched	probable	neg_matched	Human herpesvirus 2	10310	235	L05_medium_protein	fold_5	tr|G9I279|G9I279_HHV2	OTHER_RARE	Circovirus	matched_negative
+tr|G9I283|G9I283_HHV2	negative	neg_matched	probable	neg_matched	Human herpesvirus 2	10310	414	L06_long_protein	fold_3	tr|G9I283|G9I283_HHV2	OTHER_RARE	Simplexvirus	matched_negative
+tr|H0V8B5|H0V8B5_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	2335	L06_long_protein	fold_5	tr|H0V8B5|H0V8B5_CAVPO	genus:Aphthovirus	Aphthovirus	matched_negative
+tr|H0VCW1|H0VCW1_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	38	L03_long_peptide	fold_3	tr|H0VCW1|H0VCW1_CAVPO	OTHER_RARE	Betacoronavirus	matched_negative
+tr|H0VGR9|H0VGR9_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	2335	L06_long_protein	fold_3	tr|H0VGR9|H0VGR9_CAVPO	genus:Aphthovirus	Aphthovirus	matched_negative
+tr|H0VHH1|H0VHH1_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	2326	L06_long_protein	fold_4	tr|H0VHH1|H0VHH1_CAVPO	genus:Aphthovirus	Aphthovirus	matched_negative
+tr|H0VKI2|H0VKI2_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	2322	L06_long_protein	fold_4	tr|H0VKI2|H0VKI2_CAVPO	genus:Aphthovirus	Aphthovirus	matched_negative
+tr|H0VNR5|H0VNR5_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	2318	L06_long_protein	fold_1	tr|H0VNR5|H0VNR5_CAVPO	genus:Aphthovirus	Aphthovirus	matched_negative
+tr|H0VU73|H0VU73_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	37	L03_long_peptide	fold_5	tr|H0VU73|H0VU73_CAVPO	OTHER_RARE	Betacoronavirus	matched_negative
+tr|H0VUZ4|H0VUZ4_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	1630	L06_long_protein	fold_1	tr|H0VUZ4|H0VUZ4_CAVPO	OTHER_RARE	Mycoplasmoides	matched_negative
+tr|H0W0E6|H0W0E6_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	2164	L06_long_protein	fold_3	tr|H0W0E6|H0W0E6_CAVPO	OTHER_RARE	Enterovirus	matched_negative
+tr|H0W7X0|H0W7X0_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	527	L06_long_protein	fold_3	tr|H0W7X0|H0W7X0_CAVPO	OTHER_RARE	Cavia	matched_negative
+tr|H0WA32|H0WA32_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	2320	L06_long_protein	fold_1	tr|H0WA32|H0WA32_CAVPO	genus:Aphthovirus	Aphthovirus	matched_negative
+tr|Q6L709|Q6L709_HHV2	negative	neg_matched	probable	neg_matched	Human herpesvirus 2	10310	376	L05_medium_protein	fold_5	tr|Q6L709|Q6L709_HHV2	OTHER_RARE	Simplexvirus	matched_negative
+tr|Q76W03|Q76W03_MUMIP	negative	neg_matched	probable	neg_matched	Murine minute virus (strain MVM prototype)	648235	14	L01_very_short	fold_4	tr|Q76W03|Q76W03_MUMIP	genus:Aphthovirus	Aphthovirus	matched_negative
+tr|Q76W04|Q76W04_MUMIP	negative	neg_matched	probable	neg_matched	Murine minute virus (strain MVM prototype)	648235	9	L01_very_short	fold_1	tr|Q76W04|Q76W04_MUMIP	OTHER_RARE	Alphapapillomavirus	matched_negative

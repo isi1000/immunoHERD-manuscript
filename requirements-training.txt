@@ -1,0 +1,11 @@
+# Entorno con el que se entrenaron los modelos publicados (data/entorno.json).
+# Reentrenar con otras versiones puede dar resultados ligeramente distintos:
+# el entrenamiento no es determinista (op_determinism: false, GPU).
+python==3.13.16
+tensorflow==2.21.0
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy==1.16.3
+optuna==5.0.0
+fair-esm                # ESM-2 esm2_t33_650M_UR50D para los embeddings

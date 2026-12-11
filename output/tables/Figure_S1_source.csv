@@ -1,0 +1,126 @@
+panel,host_or_genus,measure,value
+a,Bos taurus,studies,48
+a,Bos taurus,studies_1980,1
+a,Bos taurus,studies_1982,1
+a,Bos taurus,studies_1988,1
+a,Bos taurus,studies_1989,1
+a,Bos taurus,studies_1991,1
+a,Bos taurus,studies_1994,1
+a,Bos taurus,studies_1995,1
+a,Bos taurus,studies_1996,1
+a,Bos taurus,studies_1997,1
+a,Bos taurus,studies_1998,2
+a,Bos taurus,studies_2004,1
+a,Bos taurus,studies_2005,1
+a,Bos taurus,studies_2006,3
+a,Bos taurus,studies_2007,1
+a,Bos taurus,studies_2009,1
+a,Bos taurus,studies_2013,2
+a,Bos taurus,studies_2014,2
+a,Bos taurus,studies_2015,2
+a,Bos taurus,studies_2016,4
+a,Bos taurus,studies_2017,2
+a,Bos taurus,studies_2018,4
+a,Bos taurus,studies_2020,2
+a,Bos taurus,studies_2021,3
+a,Bos taurus,studies_2022,1
+a,Bos taurus,studies_2023,4
+a,Bos taurus,studies_2025,3
+a,Bos taurus,studies_2026,1
+a,Gallus gallus,studies,15
+a,Gallus gallus,studies_2007,1
+a,Gallus gallus,studies_2014,1
+a,Gallus gallus,studies_2015,1
+a,Gallus gallus,studies_2016,1
+a,Gallus gallus,studies_2017,2
+a,Gallus gallus,studies_2019,2
+a,Gallus gallus,studies_2020,1
+a,Gallus gallus,studies_2022,1
+a,Gallus gallus,studies_2023,1
+a,Gallus gallus,studies_2024,1
+a,Gallus gallus,studies_2025,3
+a,Sus scrofa,studies,24
+a,Sus scrofa,studies_2008,3
+a,Sus scrofa,studies_2009,1
+a,Sus scrofa,studies_2011,2
+a,Sus scrofa,studies_2012,3
+a,Sus scrofa,studies_2013,2
+a,Sus scrofa,studies_2014,2
+a,Sus scrofa,studies_2015,1
+a,Sus scrofa,studies_2017,2
+a,Sus scrofa,studies_2019,2
+a,Sus scrofa,studies_2020,1
+a,Sus scrofa,studies_2023,3
+a,Sus scrofa,studies_2024,2
+a,Canis sp.,studies,23
+a,Canis sp.,studies_1999,1
+a,Canis sp.,studies_2001,1
+a,Canis sp.,studies_2003,1
+a,Canis sp.,studies_2004,1
+a,Canis sp.,studies_2007,1
+a,Canis sp.,studies_2009,1
+a,Canis sp.,studies_2012,1
+a,Canis sp.,studies_2014,1
+a,Canis sp.,studies_2015,1
+a,Canis sp.,studies_2016,5
+a,Canis sp.,studies_2017,1
+a,Canis sp.,studies_2019,2
+a,Canis sp.,studies_2021,1
+a,Canis sp.,studies_2023,1
+a,Canis sp.,studies_2025,3
+a,Canis sp.,studies_2026,1
+a,Equus caballus,studies,16
+a,Equus caballus,studies_2001,1
+a,Equus caballus,studies_2009,2
+a,Equus caballus,studies_2013,4
+a,Equus caballus,studies_2017,2
+a,Equus caballus,studies_2021,1
+a,Equus caballus,studies_2022,2
+a,Equus caballus,studies_2023,1
+a,Equus caballus,studies_2024,2
+a,Equus caballus,studies_2025,1
+b,Homo sapiens,literature_only,14
+b,Homo sapiens,shared,51
+b,Homo sapiens,iedb_only,89
+b,Bos taurus,literature_only,14
+b,Bos taurus,shared,15
+b,Bos taurus,iedb_only,8
+b,Gallus gallus,literature_only,5
+b,Gallus gallus,shared,3
+b,Gallus gallus,iedb_only,22
+b,Sus scrofa,literature_only,6
+b,Sus scrofa,shared,3
+b,Sus scrofa,iedb_only,19
+b,Equus caballus,literature_only,8
+b,Equus caballus,shared,5
+b,Equus caballus,iedb_only,10
+b,Canis sp.,literature_only,15
+b,Canis sp.,shared,4
+b,Canis sp.,iedb_only,2
+c,Orthoflavivirus,positives,489
+c,Hepacivirus,positives,356
+c,Betacoronavirus,positives,355
+c,Plasmodium,positives,261
+c,Streptococcus,positives,196
+c,Mycobacterium,positives,182
+c,Eimeria,positives,172
+c,Leishmania,positives,150
+c,Lymphocryptovirus,positives,135
+c,Histomonas,positives,116
+c,Chlamydia,positives,111
+c,Trypanosoma,positives,109
+c,Staphylococcus,positives,94
+c,Trichinella,positives,92
+c,Aspergillus,positives,89
+d,Homo sapiens,ks_length,0.057035
+d,Homo sapiens,tv_composition,0.067106
+d,Bos taurus,ks_length,0.022676
+d,Bos taurus,tv_composition,0.046595
+d,Gallus gallus,ks_length,0.017391
+d,Gallus gallus,tv_composition,0.075233
+d,Sus scrofa,ks_length,0.026515
+d,Sus scrofa,tv_composition,0.047743
+d,Equus caballus,ks_length,0.014925
+d,Equus caballus,tv_composition,0.066199
+d,Canis sp.,ks_length,0.014205
+d,Canis sp.,tv_composition,0.055296

@@ -1,0 +1,55 @@
+{
+  "dropout": [
+    0.5925879806965068,
+    0.37986951286334386,
+    0.4056937753654446
+  ],
+  "lr": 0.00015304852121831474,
+  "alpha": 0.046450412719997725,
+  "units": [
+    1024,
+    256,
+    64
+  ],
+  "n_trials": 25,
+  "seed": 42,
+  "epochs": 35,
+  "n_train": 21235,
+  "n_val_early_stopping": 0,
+  "n_total_deleaked": 21235,
+  "species_order": [
+    "Bos_taurus",
+    "Gallus_gallus",
+    "Homo_sapiens",
+    "Equus_caballus",
+    "Sus_scrofa",
+    "Canis_sp",
+    "Camelidae",
+    "Capra_hircus",
+    "Cavia_porcellus",
+    "Macaca_sp_",
+    "Mus_musculus",
+    "Non_human_primate",
+    "Oryctolagus_cuniculus",
+    "Ovis_aries",
+    "Rattus_sp_"
+  ],
+  "sp2id": {
+    "Bos_taurus": 0,
+    "Gallus_gallus": 1,
+    "Homo_sapiens": 2,
+    "Equus_caballus": 3,
+    "Sus_scrofa": 4,
+    "Canis_sp": 5,
+    "Camelidae": 6,
+    "Capra_hircus": 7,
+    "Cavia_porcellus": 8,
+    "Macaca_sp_": 9,
+    "Mus_musculus": 10,
+    "Non_human_primate": 11,
+    "Oryctolagus_cuniculus": 12,
+    "Ovis_aries": 13,
+    "Rattus_sp_": 14
+  },
+  "bench_host": "Homo_sapiens"
+}

@@ -1,0 +1,7 @@
+host,positives,AUROC,sd_AUROC_folds
+Homo_sapiens,3358,0.9145,0.0077
+Bos_taurus,423,0.7799,0.0564
+Sus_scrofa,490,0.8185,0.0186
+Gallus_gallus,450,0.8395,0.034
+Canis_sp,339,0.7677,0.0487
+Equus_caballus,331,0.891,0.0234

@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "immunoHERD-manuscript: research compendium for HERD"
+message: >-
+  If you use this compendium, cite both the article and this deposit.
+type: software
+# Complete this list so that it matches the author list of the article,
+# in the same order, before creating the release.
+authors:
+  - given-names: Isidro
+    family-names: Sobrino
+    affiliation: "SaBio, IREC (CSIC-UCLM-JCCM), Universidad de Castilla-La Mancha"
+    email: isidro.sobrino@uclm.es
+  - given-names: José
+    family-names: de la Fuente
+    affiliation: "SaBio, IREC (CSIC-UCLM-JCCM), Universidad de Castilla-La Mancha"
+license: MIT
+repository-code: "https://github.com/isi1000/immunoHERD-manuscript"
+abstract: >-
+  Data, code and checks behind every table and figure of the HERD article, a
+  pan-species, host-aware deep learning framework for protein immunogenicity
+  prediction. The prediction tool for end users is a separate repository.
+keywords:
+  - immunogenicity
+  - protective antigens
+  - protein language models
+  - veterinary vaccines
+  - reproducibility
+# Fill in once the deposit exists and the article is accepted.
+version: "1.0.0"
+# doi: 10.5281/zenodo.XXXXXXX
+# date-released: YYYY-MM-DD
+# preferred-citation:
+#   type: article
+#   title: ...
+#   journal: ...
+#   year: ...
+#   doi: ...
+#   authors: ...

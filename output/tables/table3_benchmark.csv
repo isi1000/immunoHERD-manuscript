@@ -1,0 +1,21 @@
+host,method,n,precision,recall,f1,mcc
+Bos_taurus,HERD (integrated),863,0.775,0.690,0.730,0.501
+Bos_taurus,HERD (individual),863,0.721,0.702,0.711,0.441
+Bos_taurus,IApred,863,0.679,0.641,0.659,0.351
+Bos_taurus,Vaxign-ML,842,0.578,0.576,0.577,0.171
+Sus_scrofa,HERD (integrated),1018,0.795,0.712,0.751,0.547
+Sus_scrofa,HERD (individual),1018,0.764,0.702,0.732,0.504
+Sus_scrofa,IApred,1018,0.648,0.533,0.585,0.269
+Sus_scrofa,Vaxign-ML,1006,0.566,0.438,0.494,0.129
+Gallus_gallus,HERD (integrated),910,0.764,0.749,0.756,0.523
+Gallus_gallus,HERD (individual),910,0.781,0.744,0.762,0.541
+Gallus_gallus,IApred,910,0.552,0.576,0.564,0.119
+Gallus_gallus,Vaxign-ML,895,0.610,0.192,0.292,0.095
+Canis_sp,HERD (integrated),691,0.750,0.690,0.719,0.471
+Canis_sp,HERD (individual),691,0.751,0.614,0.675,0.426
+Canis_sp,IApred,691,0.630,0.552,0.588,0.241
+Canis_sp,Vaxign-ML,677,0.655,0.229,0.339,0.150
+Equus_caballus,HERD (integrated),666,0.813,0.840,0.826,0.649
+Equus_caballus,HERD (individual),666,0.815,0.852,0.833,0.661
+Equus_caballus,IApred,666,0.678,0.668,0.673,0.354
+Equus_caballus,Vaxign-ML,666,0.750,0.326,0.455,0.266

@@ -1,0 +1,317 @@
+id	class	label	confidence_level	type_group	organism	taxid	length	length_bin	cv_homology_fold	cluster_id	cv_lopo_group	genus	source
+EPI_007198ad4880	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Pseudomonas aeruginosa	287	30	L02_short_peptide	fold_4	EPI_007198ad4880	OTHER_RARE	Pseudomonas	input_metadata
+EPI_6f94f66e454d	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Pseudomonas aeruginosa	287	33	L03_long_peptide	fold_1	EPI_6f94f66e454d	OTHER_RARE	Pseudomonas	input_metadata
+EPI_55bc30ffc866	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Homo sapiens	9606	30	L02_short_peptide	fold_3	FRAG_41fa36bfcaa6	genus:Homo	Homo	input_metadata
+EPI_d8e7c2cb88b4	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Plasmodium falciparum FCR-3/Gambia	5838	34	L03_long_peptide	fold_3	EPI_d8e7c2cb88b4	genus:Plasmodium	Plasmodium	input_metadata
+EPI_609dbeb70e48	positive	POS_EPITOPE_STRONG	strong_positive	epitope			30	L02_short_peptide	fold_2	EPI_609dbeb70e48	OTHER_RARE	NA	input_metadata
+EPI_05f5919d54d7	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Homo sapiens	9606	40	L03_long_peptide	fold_3	EPI_05f5919d54d7	genus:Homo	Homo	input_metadata
+EPI_f29a934b1d0d	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Homo sapiens	9606	33	L03_long_peptide	fold_3	FRAG_41fa36bfcaa6	genus:Homo	Homo	input_metadata
+EPI_74b646f6ebb0	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Homo sapiens	9606	36	L03_long_peptide	fold_4	SA_EDL75510.1_272016cb320b	genus:Homo	Homo	input_metadata
+EPI_eba69fe12417	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Human T-cell leukemia virus type I	11908	30	L02_short_peptide	fold_4	SA_A45714_f5f372b11e73	OTHER_RARE	Deltaretrovirus	input_metadata
+EPI_8ae258d24cf8	positive	POS_EPITOPE_STRONG	strong_positive	epitope	Schistosoma mansoni	6183	34	L03_long_peptide	fold_4	SA_P09792_6e2b04433bf3	OTHER_RARE	Schistosoma	input_metadata
+FRAG_41fa36bfcaa6	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Homo sapiens	9606	331	L05_medium_protein	fold_3	FRAG_41fa36bfcaa6	genus:Homo	Homo	input_metadata
+FRAG_24bf687272c8	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Homo sapiens	9606	42	L03_long_peptide	fold_1	EPI_bf5841065ca2	genus:Homo	Homo	input_metadata
+FRAG_6f0ae672262d	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Hepatitis C virus (isolate H)	11108	278	L05_medium_protein	fold_1	SA_AAB67037.1_a0e0038ecdfc	genus:Hepacivirus	Hepacivirus	input_metadata
+FRAG_b4cba5230a1c	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Hepatitis C virus (isolate H77)	63746	278	L05_medium_protein	fold_1	SA_AAB67037.1_a0e0038ecdfc	genus:Hepacivirus	Hepacivirus	input_metadata
+FRAG_04a8bbb7181b	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Cavia porcellus	10141	44	L03_long_peptide	fold_5	SA_P25188.1_c5d8989063a5	OTHER_RARE	Cavia	input_metadata
+FRAG_c37b1e0a61af	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Bos taurus	9913	45	L03_long_peptide	fold_3	SA_AAA30378.1_3ecba560eb25	genus:Bos	Bos	input_metadata
+FRAG_fe93dcca1a69	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Hepatitis C virus (isolate H77)	63746	344	L05_medium_protein	fold_1	SA_AAB67037.1_a0e0038ecdfc	genus:Hepacivirus	Hepacivirus	input_metadata
+FRAG_0528f023f2ab	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Bos taurus	9913	47	L03_long_peptide	fold_3	SA_AAA30378.1_3ecba560eb25	genus:Bos	Bos	input_metadata
+FRAG_55f914ff64f3	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Homo sapiens	9606	39	L03_long_peptide	fold_4	FRAG_55f914ff64f3	genus:Homo	Homo	input_metadata
+FRAG_e0f5a9336771	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Gallus gallus	9031	143	L04_short_protein	fold_5	FRAG_e0f5a9336771	OTHER_RARE	Gallus	input_metadata
+FRAG_1eecc2699ba3	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Homo sapiens	9606	645	L06_long_protein	fold_1	FRAG_1eecc2699ba3	genus:Homo	Homo	input_metadata
+FRAG_9dc8cba7c2ed	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Bos taurus	9913	124	L04_short_protein	fold_3	SA_AAA30378.1_3ecba560eb25	genus:Bos	Bos	input_metadata
+FRAG_abc1d57d51e5	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Mus musculus	10090	458	L06_long_protein	fold_5	SA_P05556_499bf8a4b9aa	genus:Mus	Mus	input_metadata
+FRAG_a8af3845ba94	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Homo sapiens	9606	101	L04_short_protein	fold_2	FRAG_a8af3845ba94	genus:Homo	Homo	input_metadata
+FRAG_18bb53cd625d	positive	POS_FRAGMENT_STRONG	strong_positive	fragment	Human T-cell leukemia virus type I	11908	30	L02_short_peptide	fold_4	SA_A45714_f5f372b11e73	OTHER_RARE	Deltaretrovirus	input_metadata
+SA_0804188A_2e8db16b1cf6	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Bos taurus	9913	506	L06_long_protein	fold_5	SA_1202365A_160ecb305a0f	genus:Bos	Bos	input_metadata
+SA_1304281A_c485f35d7b6f	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	1170	L06_long_protein	fold_3	SA_1304281A_c485f35d7b6f	genus:Homo	Homo	input_metadata
+SA_AAA24736.1_3bb3f3be929e	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Escherichia coli	562	287	L05_medium_protein	fold_5	SA_AAA24736.1_3bb3f3be929e	OTHER_RARE	Escherichia	input_metadata
+SA_AAA30378.1_3ecba560eb25	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Bos taurus	9913	404	L06_long_protein	fold_3	SA_AAA30378.1_3ecba560eb25	genus:Bos	Bos	input_metadata
+SA_AAA49276.1_9665552ee4be	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Tetronarce californica	7787	506	L06_long_protein	fold_2	SA_P02718.1_54d8912a93e8	OTHER_RARE	Tetronarce	input_metadata
+SA_AAA51698.1_20e65aba062f	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	653	L06_long_protein	fold_5	SA_AAA51698.1_20e65aba062f	genus:Homo	Homo	input_metadata
+SA_AAA58483.1_70539fe2d0aa	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	93	L04_short_protein	fold_1	SA_AAA58483.1_70539fe2d0aa	genus:Homo	Homo	input_metadata
+SA_AAA93236.1_c692022bffb3	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Murine polyomavirus strain A2	10636	384	L05_medium_protein	fold_1	SA_AAA93236.1_c692022bffb3	OTHER_RARE	Alphapolyomavirus	input_metadata
+SA_AAA96674.1_ab46d7ea9c71	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Human T-cell leukemia virus type I	11908	488	L06_long_protein	fold_4	SA_A45714_f5f372b11e73	OTHER_RARE	Deltaretrovirus	input_metadata
+SA_AAA96705.1_bc97e8b6fe2b	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Tetronarce californica	7787	461	L06_long_protein	fold_2	SA_P02718.1_54d8912a93e8	OTHER_RARE	Tetronarce	input_metadata
+SA_AAB67036.1_a8559e17bedb	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Hepatitis C virus (isolate H77)	63746	3011	L06_long_protein	fold_1	SA_AAB67037.1_a0e0038ecdfc	genus:Hepacivirus	Hepacivirus	input_metadata
+SA_AAB67037.1_a0e0038ecdfc	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Hepatitis C virus (isolate H77)	63746	3011	L06_long_protein	fold_1	SA_AAB67037.1_a0e0038ecdfc	genus:Hepacivirus	Hepacivirus	input_metadata
+SA_AAD04751.1_15d4f16844e4	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	307	L05_medium_protein	fold_2	tr|E1BKN2|E1BKN2_BOVIN	genus:Homo	Homo	input_metadata
+SA_AAH08749.3_422c8f15097b	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	171	L05_medium_protein	fold_5	SA_P25188.1_c5d8989063a5	genus:Homo	Homo	input_metadata
+SA_AAH24376.1_bb003e29fbb9	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Mus musculus	10090	210	L05_medium_protein	fold_4	SA_AAH24376.1_bb003e29fbb9	genus:Mus	Mus	input_metadata
+SA_AAK94500.1_70ecc765d815	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Streptococcus mutans	1309	431	L06_long_protein	fold_3	SA_AAK94500.1_70ecc765d815	OTHER_RARE	Streptococcus	input_metadata
+SA_AAL05538.1_3cef2c623368	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Human T-cell leukemia virus type I	11908	488	L06_long_protein	fold_4	SA_A45714_f5f372b11e73	OTHER_RARE	Deltaretrovirus	input_metadata
+SA_AAL05539.1_5ca5acd64533	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Human T-cell leukemia virus type I	11908	488	L06_long_protein	fold_4	SA_A45714_f5f372b11e73	OTHER_RARE	Deltaretrovirus	input_metadata
+SA_AAQ73926.1_3f7d4cacdcec	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Plasmodium falciparum FCR-3/Gambia	5838	3064	L06_long_protein	fold_3	SA_AAS89259.1_6bb422f13721	genus:Plasmodium	Plasmodium	input_metadata
+SA_ABS79820.1_1e30e97f5d50	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Plasmodium falciparum FCR-3/Gambia	5838	2712	L06_long_protein	fold_3	SA_AAS89259.1_6bb422f13721	genus:Plasmodium	Plasmodium	input_metadata
+SA_ADG84885.1_0b1fbf7167bd	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Hepatitis C virus subtype 1b	31647	186	L05_medium_protein	fold_1	SA_AAB67037.1_a0e0038ecdfc	genus:Hepacivirus	Hepacivirus	input_metadata
+SA_BAD73974.1_95c01cbd26dc	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Hepatitis C virus subtype 1b	31647	3010	L06_long_protein	fold_1	SA_AAB67037.1_a0e0038ecdfc	genus:Hepacivirus	Hepacivirus	input_metadata
+SA_CAA28796.1_b45a5e70fa49	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Schistosoma mansoni	6183	211	L05_medium_protein	fold_4	SA_P09792_6e2b04433bf3	OTHER_RARE	Schistosoma	input_metadata
+SA_CAA73831.1_972f081994ef	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Plasmodium falciparum	5833	2706	L06_long_protein	fold_3	SA_AAS89259.1_6bb422f13721	genus:Plasmodium	Plasmodium	input_metadata
+SA_EAW67174.1_15426ca08a91	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	647	L06_long_protein	fold_2	SA_EAW67174.1_15426ca08a91	genus:Homo	Homo	input_metadata
+SA_NP_000030.1_7a9a4b577bc2	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	267	L05_medium_protein	fold_4	SA_NP_000030.1_7a9a4b577bc2	genus:Homo	Homo	input_metadata
+SA_NP_000198.1_7a4ea639e14f	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	110	L04_short_protein	fold_1	SA_NP_000198.1_7a4ea639e14f	genus:Homo	Homo	input_metadata
+SA_NP_000675.1_005af155b4d1	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	477	L06_long_protein	fold_2	SA_NP_000675.1_005af155b4d1	genus:Homo	Homo	input_metadata
+SA_NP_002196.4_da5b2b9df410	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	1049	L06_long_protein	fold_4	SA_NP_002196.4_da5b2b9df410	genus:Homo	Homo	input_metadata
+SA_NP_003637.2_d4bea1e36aaa	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	929	L06_long_protein	fold_5	SA_NP_003637.2_d4bea1e36aaa	genus:Homo	Homo	input_metadata
+SA_NP_066924.1_96334fc327c4	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	211	L05_medium_protein	fold_4	SA_NP_066924.1_96334fc327c4	genus:Homo	Homo	input_metadata
+SA_NP_776945.1_a53cf7061743	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Bos taurus	9913	1364	L06_long_protein	fold_5	SA_P05539.2_9a9d6e76cecf	genus:Bos	Bos	input_metadata
+SA_NP_989512.1_ad529b5ee1c6	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Gallus gallus	9031	502	L06_long_protein	fold_2	FRAG_ab9145ff9180	OTHER_RARE	Gallus	input_metadata
+SA_P01579_1260258efe44	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	166	L05_medium_protein	fold_3	SA_P01579_1260258efe44	genus:Homo	Homo	input_metadata
+SA_P01889_3f39e80d0c87	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	362	L05_medium_protein	fold_3	SA_AAF05898.1_6b734da984ba	genus:Homo	Homo	input_metadata
+SA_P02453.3_2a14dfaadb08	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Bos taurus	9913	1463	L06_long_protein	fold_5	SA_P05539.2_9a9d6e76cecf	genus:Bos	Bos	input_metadata
+SA_P02708_794173b40674	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	457	L06_long_protein	fold_2	SA_P02718.1_54d8912a93e8	genus:Homo	Homo	input_metadata
+SA_P02710.1_01d546e70abd	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Tetronarce californica	7787	461	L06_long_protein	fold_2	SA_P02718.1_54d8912a93e8	OTHER_RARE	Tetronarce	input_metadata
+SA_P02712.1_9ccdad57846f	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Tetronarce californica	7787	493	L06_long_protein	fold_2	SA_P02718.1_54d8912a93e8	OTHER_RARE	Tetronarce	input_metadata
+SA_P02714.1_a49a494f18ee	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Tetronarce californica	7787	506	L06_long_protein	fold_2	SA_P02718.1_54d8912a93e8	OTHER_RARE	Tetronarce	input_metadata
+SA_P04351.1_5f20249803b0	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Mus musculus	10090	169	L05_medium_protein	fold_1	SA_P04351.1_5f20249803b0	genus:Mus	Mus	input_metadata
+SA_P04776.2_9579bcd2ae77	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Glycine max	3847	495	L06_long_protein	fold_5	SA_P04776.2_9579bcd2ae77	OTHER_RARE	Glycine	input_metadata
+SA_P05113.1_b55925e79c2f	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	134	L04_short_protein	fold_4	SA_P05113.1_b55925e79c2f	genus:Homo	Homo	input_metadata
+SA_P05231_bf411e7a6ab6	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	212	L05_medium_protein	fold_3	SA_P05231_bf411e7a6ab6	genus:Homo	Homo	input_metadata
+SA_P05556_499bf8a4b9aa	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	798	L06_long_protein	fold_5	SA_P05556_499bf8a4b9aa	genus:Homo	Homo	input_metadata
+SA_P07197.2_071bb29f285c	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	916	L06_long_protein	fold_4	SA_AAA35748.1_58d038e4331f	genus:Homo	Homo	input_metadata
+SA_P09792_6e2b04433bf3	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Schistosoma mansoni	6183	211	L05_medium_protein	fold_4	SA_P09792_6e2b04433bf3	OTHER_RARE	Schistosoma	input_metadata
+SA_P0ABB4.2_9db18a1167b4	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Escherichia coli K-12	83333	460	L06_long_protein	fold_4	SA_P0ABB4.2_9db18a1167b4	OTHER_RARE	Escherichia	input_metadata
+SA_P10300.1_3b0754f94e8c	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Mus musculus	10090	213	L05_medium_protein	fold_2	SA_P10300.1_3b0754f94e8c	genus:Mus	Mus	input_metadata
+SA_P10600_38f2ddef4068	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	412	L06_long_protein	fold_3	SA_P10600_38f2ddef4068	genus:Homo	Homo	input_metadata
+SA_P10761.4_0f6ca000f5f5	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Mus musculus	10090	424	L06_long_protein	fold_1	SA_P10761.4_0f6ca000f5f5	genus:Mus	Mus	input_metadata
+SA_P11609.3_a110df615ca5	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Mus musculus	10090	336	L05_medium_protein	fold_1	SA_P11609.3_a110df615ca5	genus:Mus	Mus	input_metadata
+SA_P11827_29382d3ee752	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Glycine max	3847	621	L06_long_protein	fold_5	SA_P25974.1_9de117dfc6e8	OTHER_RARE	Glycine	input_metadata
+SA_P13671_c1be901d948d	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	934	L06_long_protein	fold_3	SA_P13671_c1be901d948d	genus:Homo	Homo	input_metadata
+SA_P13761.1_a6a5e6c53bf6	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	266	L05_medium_protein	fold_1	SA_P13761.1_a6a5e6c53bf6	genus:Homo	Homo	input_metadata
+SA_P13916.2_3b842f087a26	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Glycine max	3847	605	L06_long_protein	fold_5	SA_P25974.1_9de117dfc6e8	OTHER_RARE	Glycine	input_metadata
+SA_P16410_ecae6c4ce590	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	223	L05_medium_protein	fold_2	SA_P16410_ecae6c4ce590	genus:Homo	Homo	input_metadata
+SA_P17931_d32df716e12d	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	250	L05_medium_protein	fold_4	SA_P17931_d32df716e12d	genus:Homo	Homo	input_metadata
+SA_P22301_4e7c964a2f5a	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	178	L05_medium_protein	fold_5	SA_P22301_4e7c964a2f5a	genus:Homo	Homo	input_metadata
+SA_P23504.2_e6f42dd450b8	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Streptococcus mutans | Streptococcus mutans OMZ175	1309 | 857099	1562	L06_long_protein	fold_3	SA_P23504.2_e6f42dd450b8	OTHER_RARE	Streptococcus	input_metadata
+SA_P25188.1_c5d8989063a5	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Cavia porcellus	10141	167	L05_medium_protein	fold_5	SA_P25188.1_c5d8989063a5	OTHER_RARE	Cavia	input_metadata
+SA_P25974_0f3f188b2ba2	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Glycine max	3847	439	L06_long_protein	fold_5	SA_P25974.1_9de117dfc6e8	OTHER_RARE	Glycine	input_metadata
+SA_P50492.1_463a81e1f06f	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Plasmodium falciparum | Plasmodium falciparum 7G8	57266 | 5833	622	L06_long_protein	fold_3	SA_Q7KQK5_53cd6219d4e7	genus:Plasmodium	Plasmodium	input_metadata
+SA_P51678_db0719870e3d	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Mus musculus	10090	359	L05_medium_protein	fold_3	SA_P51678_db0719870e3d	genus:Mus	Mus	input_metadata
+SA_Q02223_7a16dcdd08e1	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	184	L05_medium_protein	fold_2	SA_Q02223_7a16dcdd08e1	genus:Homo	Homo	input_metadata
+SA_Q15116_4790d76914cd	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	288	L05_medium_protein	fold_1	SA_Q15116_4790d76914cd	genus:Homo	Homo	input_metadata
+SA_Q3U0X8_44c31bebfaf9	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Mus musculus	10090	602	L06_long_protein	fold_1	SA_Q3U0X8_44c31bebfaf9	genus:Mus	Mus	input_metadata
+SA_Q54510_93af5f3003b6	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Streptococcus pyogenes	1314	457	L06_long_protein	fold_2	SA_P02977.2_9cc4eaab962b	OTHER_RARE	Streptococcus	input_metadata
+SA_Q5GLC3_952022bcb129	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Borna disease virus	12455	201	L05_medium_protein	fold_2	SA_Q5GLC3_952022bcb129	OTHER_RARE	NA	input_metadata
+SA_Q7KQK5_53cd6219d4e7	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Plasmodium falciparum 3D7	36329	622	L06_long_protein	fold_3	SA_Q7KQK5_53cd6219d4e7	genus:Plasmodium	Plasmodium	input_metadata
+SA_Q8NBP7_38d84f132221	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	692	L06_long_protein	fold_5	SA_Q8NBP7_38d84f132221	genus:Homo	Homo	input_metadata
+SA_Q8TDQ0_690b8308c3af	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	301	L05_medium_protein	fold_1	SA_Q8TDQ0_690b8308c3af	genus:Homo	Homo	input_metadata
+SA_Q9HBE5_e67aa084c2d8	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Homo sapiens	9606	538	L06_long_protein	fold_1	SA_Q9HBE5_e67aa084c2d8	genus:Homo	Homo	input_metadata
+SA_XP_011433684.1_1c671638ac59	positive	POS_SOURCE_ANTIGEN_STRONG	strong_positive	source_antigen	Magallana gigas	29159	179	L05_medium_protein	fold_5	SA_XP_011433684.1_1c671638ac59	OTHER_RARE	Magallana	input_metadata
+EPI_599997f0defb	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Homo sapiens	9606	30	L02_short_peptide	fold_5	EPI_599997f0defb	genus:Homo	Homo	input_metadata
+EPI_549d509f237f	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Homo sapiens	9606	40	L03_long_peptide	fold_1	EPI_bf5841065ca2	genus:Homo	Homo	input_metadata
+EPI_bf5841065ca2	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Homo sapiens	9606	42	L03_long_peptide	fold_1	EPI_bf5841065ca2	genus:Homo	Homo	input_metadata
+EPI_9fe00d5c06b9	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Bos taurus	9913	32	L03_long_peptide	fold_4	EPI_9fe00d5c06b9	genus:Bos	Bos	input_metadata
+EPI_e4440b0ca755	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Bos taurus	9913	31	L03_long_peptide	fold_2	EPI_e4440b0ca755	genus:Bos	Bos	input_metadata
+EPI_62ffcabbbf13	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Bos taurus	9913	32	L03_long_peptide	fold_2	EPI_62ffcabbbf13	genus:Bos	Bos	input_metadata
+EPI_3b3a85297ec8	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Bos taurus	9913	30	L02_short_peptide	fold_5	EPI_3b3a85297ec8	genus:Bos	Bos	input_metadata
+EPI_d475878ea775	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Homo sapiens	9606	30	L02_short_peptide	fold_5	EPI_d475878ea775	genus:Homo	Homo	input_metadata
+EPI_14f6f4a03052	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Bos taurus	9913	31	L03_long_peptide	fold_4	SA_NP_001014890.1_77566a87d18a	genus:Bos	Bos	input_metadata
+EPI_138c183dee29	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Bos taurus	9913	30	L02_short_peptide	fold_1	EPI_138c183dee29	genus:Bos	Bos	input_metadata
+EPI_f4c9d828f45b	positive	POS_EPITOPE_WEAK	weak_positive	epitope	Bos taurus	9913	30	L02_short_peptide	fold_2	EPI_f4c9d828f45b	genus:Bos	Bos	input_metadata
+EPI_86b30f5ee5ee	positive	POS_EPITOPE_WEAK	weak_positive	epitope			48	L03_long_peptide	fold_1	EPI_86b30f5ee5ee	OTHER_RARE	NA	input_metadata
+FRAG_2d5bb34e090f	positive	POS_FRAGMENT_WEAK	weak_positive	fragment	Gallus gallus	9031	108	L04_short_protein	fold_2	FRAG_ab9145ff9180	OTHER_RARE	Gallus	input_metadata
+FRAG_ab9145ff9180	positive	POS_FRAGMENT_WEAK	weak_positive	fragment	Gallus gallus	9031	117	L04_short_protein	fold_2	FRAG_ab9145ff9180	OTHER_RARE	Gallus	input_metadata
+FRAG_8ce1480af94f	positive	POS_FRAGMENT_WEAK	weak_positive	fragment	Paslahepevirus balayani	1678143	267	L05_medium_protein	fold_4	FRAG_8ce1480af94f	OTHER_RARE	Paslahepevirus	input_metadata
+FRAG_85caf649d94f	positive	POS_FRAGMENT_WEAK	weak_positive	fragment	Homo sapiens	9606	235	L05_medium_protein	fold_2	SA_P02718.1_54d8912a93e8	genus:Homo	Homo	input_metadata
+SA_1202365A_160ecb305a0f	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Rattus norvegicus	10116	527	L06_long_protein	fold_5	SA_1202365A_160ecb305a0f	OTHER_RARE	Rattus	input_metadata
+SA_A45714_f5f372b11e73	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Human T-cell leukemia virus type I	11908	488	L06_long_protein	fold_4	SA_A45714_f5f372b11e73	OTHER_RARE	Deltaretrovirus	input_metadata
+SA_AAA16300.1_7ddd33c3e982	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Hepacivirus hominis	3052230	430	L06_long_protein	fold_1	SA_AAB67037.1_a0e0038ecdfc	genus:Hepacivirus	Hepacivirus	input_metadata
+SA_AAA30411.1_805153e18f0c	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Bos taurus	9913	151	L05_medium_protein	fold_5	SA_AAA30411.1_805153e18f0c	genus:Bos	Bos	input_metadata
+SA_AAA35748.1_58d038e4331f	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Homo sapiens	9606	483	L06_long_protein	fold_4	SA_AAA35748.1_58d038e4331f	genus:Homo	Homo	input_metadata
+SA_AAB08089.1_ec414f349458	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Homo sapiens	9606	223	L05_medium_protein	fold_5	SA_AAB08089.1_ec414f349458	genus:Homo	Homo	input_metadata
+SA_AAB72238.2_5a6e6f88b429	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Rattus norvegicus	10116	230	L05_medium_protein	fold_4	SA_EDL75510.1_272016cb320b	OTHER_RARE	Rattus	input_metadata
+SA_AAD56189.1_5beabdec5ccf	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Hepacivirus hominis	3052230	3010	L06_long_protein	fold_1	SA_AAB67037.1_a0e0038ecdfc	genus:Hepacivirus	Hepacivirus	input_metadata
+SA_AAF05898.1_6b734da984ba	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Homo sapiens	9606	181	L05_medium_protein	fold_3	SA_AAF05898.1_6b734da984ba	genus:Homo	Homo	input_metadata
+SA_AAP55688.1_cbc451d48b55	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Hepacivirus hominis	3052230	3033	L06_long_protein	fold_1	SA_AAB67037.1_a0e0038ecdfc	genus:Hepacivirus	Hepacivirus	input_metadata
+SA_AAP55702.1_519e8c156db8	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Hepacivirus hominis	3052230	3033	L06_long_protein	fold_1	SA_AAB67037.1_a0e0038ecdfc	genus:Hepacivirus	Hepacivirus	input_metadata
+SA_AAR31931.1_e101b646ac09	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Plasmodium falciparum	5833	180	L05_medium_protein	fold_3	SA_AAS89259.1_6bb422f13721	genus:Plasmodium	Plasmodium	input_metadata
+SA_AAS89259.1_6bb422f13721	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Plasmodium falciparum	5833	2553	L06_long_protein	fold_3	SA_AAS89259.1_6bb422f13721	genus:Plasmodium	Plasmodium	input_metadata
+SA_ABD92294.1_ee05f0ffa7c2	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Plasmodium falciparum	5833	317	L05_medium_protein	fold_3	SA_AAS89259.1_6bb422f13721	genus:Plasmodium	Plasmodium	input_metadata
+SA_AGC11914.1_594cf2542cce	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Feline foamy virus	53182	982	L06_long_protein	fold_3	SA_AGC11914.1_594cf2542cce	OTHER_RARE	Felispumavirus	input_metadata
+SA_BAA09919.1_384723e11c67	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Hepacivirus hominis	3052230	3010	L06_long_protein	fold_1	SA_AAB67037.1_a0e0038ecdfc	genus:Hepacivirus	Hepacivirus	input_metadata
+SA_BAA25171.1_925081436b5f	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Bos taurus	9913	1364	L06_long_protein	fold_5	SA_P05539.2_9a9d6e76cecf	genus:Bos	Bos	input_metadata
+SA_BAG61904.1_3f3174fc5856	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Homo sapiens	9606	502	L06_long_protein	fold_2	SA_P02718.1_54d8912a93e8	genus:Homo	Homo	input_metadata
+SA_EDL75510.1_272016cb320b	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Rattus norvegicus	10116	1618	L06_long_protein	fold_4	SA_EDL75510.1_272016cb320b	OTHER_RARE	Rattus	input_metadata
+SA_NP_001014890.1_77566a87d18a	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Bos taurus	9913	348	L05_medium_protein	fold_4	SA_NP_001014890.1_77566a87d18a	genus:Bos	Bos	input_metadata
+SA_NP_001068707.1_1563ef1d80ed	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Bos taurus	9913	132	L04_short_protein	fold_3	SA_NP_001068707.1_1563ef1d80ed	genus:Bos	Bos	input_metadata
+SA_NP_149162.2_ae06ef9bedaa	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Homo sapiens	9606	1418	L06_long_protein	fold_5	SA_P05539.2_9a9d6e76cecf	genus:Homo	Homo	input_metadata
+SA_P01731.1_998ae8e48645	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Mus musculus	10090	247	L05_medium_protein	fold_5	SA_P01731.1_998ae8e48645	genus:Mus	Mus	input_metadata
+SA_P02687.1_8659de559fa1	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Bos taurus	9913	169	L05_medium_protein	fold_5	SA_P25188.1_c5d8989063a5	genus:Bos	Bos	input_metadata
+SA_P02718.1_54d8912a93e8	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Tetronarce californica	7787	522	L06_long_protein	fold_2	SA_P02718.1_54d8912a93e8	OTHER_RARE	Tetronarce	input_metadata
+SA_P02977.2_9cc4eaab962b	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Streptococcus pyogenes | Streptococcus pyogenes serotype M5	1314 | 301449	492	L06_long_protein	fold_2	SA_P02977.2_9cc4eaab962b	OTHER_RARE	Streptococcus	input_metadata
+SA_P04114_8b5da63b6f4e	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Homo sapiens	9606	4563	L06_long_protein	fold_3	SA_P04114_8b5da63b6f4e	genus:Homo	Homo	input_metadata
+SA_P05539.2_9a9d6e76cecf	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Rattus norvegicus	10116	1419	L06_long_protein	fold_5	SA_P05539.2_9a9d6e76cecf	OTHER_RARE	Rattus	input_metadata
+SA_P0A521.2_6f06606a6716	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Mycobacterium tuberculosis variant bovis	1765	540	L06_long_protein	fold_4	SA_P0A521.2_6f06606a6716	OTHER_RARE	Mycobacterium	input_metadata
+SA_P11672.1_aba507fab6d5	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Mus musculus	10090	200	L05_medium_protein	fold_3	SA_P11672.1_aba507fab6d5	genus:Mus	Mus	input_metadata
+SA_P13688_7147939f27de	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Homo sapiens	9606	526	L06_long_protein	fold_2	SA_P13688_7147939f27de	genus:Homo	Homo	input_metadata
+SA_P25108.1_d1b0d38c0dd6	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Rattus norvegicus	10116	457	L06_long_protein	fold_2	SA_P02718.1_54d8912a93e8	OTHER_RARE	Rattus	input_metadata
+SA_P25974.1_9de117dfc6e8	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Glycine max	3847	439	L06_long_protein	fold_5	SA_P25974.1_9de117dfc6e8	OTHER_RARE	Glycine	input_metadata
+SA_P29846_70704b06f23a	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Hepatitis C virus (isolate Glasgow)	329389	3010	L06_long_protein	fold_1	SA_AAB67037.1_a0e0038ecdfc	genus:Hepacivirus	Hepacivirus	input_metadata
+SA_XP_580317.3_d8f384ac28f7	positive	POS_SOURCE_ANTIGEN_WEAK	weak_positive	source_antigen	Bos taurus	9913	1669	L06_long_protein	fold_4	SA_EDL75510.1_272016cb320b	genus:Bos	Bos	input_metadata
+AS_AAB06278.1_fd0777cd2837	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Respirovirus muris	3052731	524	L06_long_protein	fold_2	AS_O57286.1_bddc22b3c617	OTHER_RARE	Respirovirus	input_metadata
+AS_CAR63640.1_1c5c38b1169b	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Angiostrongylus cantonensis	6313	415	L06_long_protein	fold_4	AS_CAR63640.1_1c5c38b1169b	OTHER_RARE	Angiostrongylus	input_metadata
+AS_NP_740364.1_d72963fdf034	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Equine rhinitis B virus 1 strain P1436/71	650131	324	L05_medium_protein	fold_4	AS_NP_740364.1_d72963fdf034	OTHER_RARE	Erbovirus	input_metadata
+AS_NP_740562.1_6a7877eaaaa0	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Equine rhinitis B virus 2 strain 313/75	10001929	256	L05_medium_protein	fold_2	AS_NP_740562.1_6a7877eaaaa0	OTHER_RARE	Erbovirus	input_metadata
+AS_O57286.1_bddc22b3c617	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Respirovirus muris	3052731	524	L06_long_protein	fold_2	AS_O57286.1_bddc22b3c617	OTHER_RARE	Respirovirus	input_metadata
+AS_P03300_94079676c862	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Poliovirus 3	12086	2209	L06_long_protein	fold_5	AS_P03300_94079676c862	OTHER_RARE	Enterovirus	input_metadata
+AS_P13664.1_3c62f7d83c04	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Toxoplasma gondii 76K	10000353	336	L05_medium_protein	fold_5	AS_P13664.1_3c62f7d83c04	OTHER_RARE	Toxoplasma	input_metadata
+AS_Q8I6T1_eee87fa136de	positive	POS_ASSAY_ANTIGEN_WEAK	weak_positive	assay_antigen	Plasmodium falciparum	5833	448	L06_long_protein	fold_4	AS_Q8I6T1_eee87fa136de	genus:Plasmodium	Plasmodium	input_metadata
+sp|A2AWL7|MGAP_MOUSE	negative	neg_matched	probable	neg_matched	Mus musculus	10090	3003	L06_long_protein	fold_1	tr|E9QLG3|E9QLG3_MOUSE	genus:Hepacivirus	Hepacivirus	matched_negative
+sp|O56860|GAG_FFV	negative	neg_matched	probable	neg_matched	Feline foamy virus	53182	514	L06_long_protein	fold_1	sp|O56860|GAG_FFV	OTHER_RARE	Respirovirus	matched_negative
+sp|O56862|BEL1_FFV	negative	neg_matched	probable	neg_matched	Feline foamy virus	53182	209	L05_medium_protein	fold_1	sp|O93036|BET_FFV	OTHER_RARE	NA	matched_negative
+sp|O75436|VP26A_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	327	L05_medium_protein	fold_3	sp|O75436|VP26A_HUMAN	OTHER_RARE	Erbovirus	matched_negative
+sp|O93036|BET_FFV	negative	neg_matched	probable	neg_matched	Feline foamy virus	53182	387	L05_medium_protein	fold_1	sp|O93036|BET_FFV	OTHER_RARE	Alphapolyomavirus	matched_negative
+sp|O93403|CHST3_TETCF	negative	neg_matched	probable	neg_matched	Tetronarce californica	7787	441	L06_long_protein	fold_2	sp|O93403|CHST3_TETCF	OTHER_RARE	Tetronarce	matched_negative
+sp|P0C242|CCNO_MOUSE	negative	neg_matched	probable	neg_matched	Mus musculus	10090	352	L05_medium_protein	fold_1	sp|P0C242|CCNO_MOUSE	genus:Mus	Mus	matched_negative
+sp|P0C745|HBZ_HTL1C	negative	neg_matched	probable	neg_matched	Human T-cell leukemia virus 1 (isolate Caribbea HS-35 subtype A)	11927	209	L05_medium_protein	fold_5	sp|P0C745|HBZ_HTL1C	genus:Hepacivirus	Hepacivirus	matched_negative
+sp|P0CK17|P30II_HTL1C	negative	neg_matched	probable	neg_matched	Human T-cell leukemia virus 1 (isolate Caribbea HS-35 subtype A)	11927	241	L05_medium_protein	fold_5	sp|P0CK17|P30II_HTL1C	OTHER_RARE	Paslahepevirus	matched_negative
+sp|P15506|NPMA_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	18	L02_short_peptide	fold_2	sp|P15506|NPMA_BOVIN	genus:Bos	Bos	matched_negative
+sp|P15993|AROP_ECOLI	negative	neg_matched	probable	neg_matched	Escherichia coli (strain K12)	83333	457	L06_long_protein	fold_3	tr|A0A0H2UW39|A0A0H2UW39_STRP3	OTHER_RARE	Escherichia	matched_negative
+sp|P30373|CKR1_CHICK	negative	neg_matched	probable	neg_matched	Gallus gallus	9031	509	L06_long_protein	fold_4	sp|P30373|CKR1_CHICK	OTHER_RARE	Gallus	matched_negative
+sp|P41986|ACM4_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	126	L04_short_protein	fold_5	sp|P41986|ACM4_BOVIN	genus:Bos	Bos	matched_negative
+sp|P47226|TES_MOUSE	negative	neg_matched	probable	neg_matched	Mus musculus	10090	423	L06_long_protein	fold_3	sp|P47226|TES_MOUSE	genus:Mus	Mus	matched_negative
+sp|P52638|VGLG_BDVV	negative	neg_matched	probable	neg_matched	Borna disease virus (strain V)	928296	503	L06_long_protein	fold_2	sp|P52638|VGLG_BDVV	OTHER_RARE	Deltaretrovirus	matched_negative
+sp|P81721|VACHT_TETCF	negative	neg_matched	probable	neg_matched	Tetronarce californica	7787	515	L06_long_protein	fold_5	sp|P81721|VACHT_TETCF	OTHER_RARE	Tetronarce	matched_negative
+sp|Q3T0W3|RN181_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	153	L05_medium_protein	fold_2	sp|Q3T0W3|RN181_BOVIN	genus:Bos	Bos	matched_negative
+sp|Q3UBX0|TM109_MOUSE	negative	neg_matched	probable	neg_matched	Mus musculus	10090	243	L05_medium_protein	fold_3	sp|Q3UBX0|TM109_MOUSE	genus:Mus	Mus	matched_negative
+sp|Q5M962|TM204_RAT	negative	neg_matched	probable	neg_matched	Rattus norvegicus	10116	226	L05_medium_protein	fold_3	sp|Q5M962|TM204_RAT	OTHER_RARE	Rattus	matched_negative
+sp|Q6ZW76|ANKS3_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	656	L06_long_protein	fold_4	tr|A0A8W8NPT3|A0A8W8NPT3_MAGGI	genus:Homo	Homo	matched_negative
+sp|Q8CWW2|SYH_STRMU	negative	neg_matched	probable	neg_matched	Streptococcus mutans serotype c (strain ATCC 700610 / UA159)	210007	429	L06_long_protein	fold_3	sp|Q8CWW2|SYH_STRMU	OTHER_RARE	Streptococcus	matched_negative
+sp|Q92636|FAN_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	917	L06_long_protein	fold_1	sp|Q92636|FAN_HUMAN	genus:Homo	Homo	matched_negative
+sp|Q96FV2|SCRN2_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	425	L06_long_protein	fold_5	sp|Q96FV2|SCRN2_HUMAN	genus:Hepacivirus	Hepacivirus	matched_negative
+sp|Q9NZJ4|SACS_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	4579	L06_long_protein	fold_2	sp|Q9NZJ4|SACS_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0A0C4DG06|A0A0C4DG06_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	531	L06_long_protein	fold_1	tr|A0A0C4DG06|A0A0C4DG06_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0A0G2JJ13|A0A0G2JJ13_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	178	L05_medium_protein	fold_4	tr|A0A0G2JJ13|A0A0G2JJ13_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0A0G2JYA7|A0A0G2JYA7_RAT	negative	neg_matched	probable	neg_matched	Rattus norvegicus	10116	1608	L06_long_protein	fold_4	tr|A0A0G2JYA7|A0A0G2JYA7_RAT	OTHER_RARE	Rattus	matched_negative
+tr|A0A0H2UVY4|A0A0H2UVY4_STRP3	negative	neg_matched	probable	neg_matched	Streptococcus pyogenes serotype M3 (strain ATCC BAA-595 / MGAS315)	198466	483	L06_long_protein	fold_3	tr|A0A0H2UVY4|A0A0H2UVY4_STRP3	OTHER_RARE	Streptococcus	matched_negative
+tr|A0A0H2UW39|A0A0H2UW39_STRP3	negative	neg_matched	probable	neg_matched	Streptococcus pyogenes serotype M3 (strain ATCC BAA-595 / MGAS315)	198466	459	L06_long_protein	fold_3	tr|A0A0H2UW39|A0A0H2UW39_STRP3	OTHER_RARE	Streptococcus	matched_negative
+tr|A0A0H2V7Q2|A0A0H2V7Q2_ECOL6	negative	neg_matched	probable	neg_matched	Escherichia coli O6:H1 (strain CFT073 / ATCC 700928 / UPEC)	199310	297	L05_medium_protein	fold_3	tr|A0A0H2V7Q2|A0A0H2V7Q2_ECOL6	OTHER_RARE	Escherichia	matched_negative
+tr|A0A0H2V8E0|A0A0H2V8E0_ECOL6	negative	neg_matched	probable	neg_matched	Escherichia coli O6:H1 (strain CFT073 / ATCC 700928 / UPEC)	199310	1569	L06_long_protein	fold_3	tr|A0A0H2V8E0|A0A0H2V8E0_ECOL6	OTHER_RARE	Streptococcus	matched_negative
+tr|A0A0H2ZAY5|A0A0H2ZAY5_PSEAB	negative	neg_matched	probable	neg_matched	Pseudomonas aeruginosa (strain UCBPP-PA14)	208963	32	L03_long_peptide	fold_5	tr|A0A0H2ZAY5|A0A0H2ZAY5_PSEAB	OTHER_RARE	Pseudomonas	matched_negative
+tr|A0A0H2ZFE0|A0A0H2ZFE0_PSEAB	negative	neg_matched	probable	neg_matched	Pseudomonas aeruginosa (strain UCBPP-PA14)	208963	30	L02_short_peptide	fold_1	tr|A0A0H2ZFE0|A0A0H2ZFE0_PSEAB	OTHER_RARE	Pseudomonas	matched_negative
+tr|A0A0R0GSC1|A0A0R0GSC1_SOYBN	negative	neg_matched	probable	neg_matched	Glycine max	3847	487	L06_long_protein	fold_5	tr|A0A0R0GSC1|A0A0R0GSC1_SOYBN	OTHER_RARE	Glycine	matched_negative
+tr|A0A0R0IS26|A0A0R0IS26_SOYBN	negative	neg_matched	probable	neg_matched	Glycine max	3847	612	L06_long_protein	fold_2	tr|A0A0R0IS26|A0A0R0IS26_SOYBN	OTHER_RARE	Glycine	matched_negative
+tr|A0A0R0KU08|A0A0R0KU08_SOYBN	negative	neg_matched	probable	neg_matched	Glycine max	3847	481	L06_long_protein	fold_4	tr|A0A0R0KU08|A0A0R0KU08_SOYBN	OTHER_RARE	Deltaretrovirus	matched_negative
+tr|A0A0R4J1R1|A0A0R4J1R1_MOUSE	negative	neg_matched	probable	neg_matched	Mus musculus	10090	612	L06_long_protein	fold_2	tr|A0A0R4J1R1|A0A0R4J1R1_MOUSE	genus:Mus	Mus	matched_negative
+tr|A0A0U1RQI8|A0A0U1RQI8_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	20	L02_short_peptide	fold_1	tr|A0A0U1RQI8|A0A0U1RQI8_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0A143ZVB3|A0A143ZVB3_PLAF7	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate 3D7)	36329	617	L06_long_protein	fold_3	tr|A0A143ZVB3|A0A143ZVB3_PLAF7	genus:Plasmodium	Plasmodium	matched_negative
+tr|A0A158PBI8|A0A158PBI8_ANGCA	negative	neg_matched	probable	neg_matched	Angiostrongylus cantonensis	6313	406	L06_long_protein	fold_1	tr|A0A158PBI8|A0A158PBI8_ANGCA	OTHER_RARE	Angiostrongylus	matched_negative
+tr|A0A1R3Y1V3|A0A1R3Y1V3_MYCBO	negative	neg_matched	probable	neg_matched	Mycobacterium bovis (strain ATCC BAA-935 / AF2122/97)	233413	528	L06_long_protein	fold_5	tr|A0A1R3Y1V3|A0A1R3Y1V3_MYCBO	OTHER_RARE	Mycobacterium	matched_negative
+tr|A0A1W2PRM4|A0A1W2PRM4_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	51	L03_long_peptide	fold_2	tr|A0A1W2PRM4|A0A1W2PRM4_HUMAN	OTHER_RARE	NA	matched_negative
+tr|A0A286XLB8|A0A286XLB8_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	169	L05_medium_protein	fold_3	tr|A0A286XLB8|A0A286XLB8_CAVPO	OTHER_RARE	Cavia	matched_negative
+tr|A0A286XTA3|A0A286XTA3_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	41	L03_long_peptide	fold_3	tr|A0A286XTA3|A0A286XTA3_CAVPO	OTHER_RARE	Cavia	matched_negative
+tr|A0A286YCI6|A0A286YCI6_MOUSE	negative	neg_matched	probable	neg_matched	Mus musculus	10090	343	L05_medium_protein	fold_1	tr|A0A286YCI6|A0A286YCI6_MOUSE	genus:Mus	Mus	matched_negative
+tr|A0A2R8Y5C8|A0A2R8Y5C8_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	227	L05_medium_protein	fold_2	tr|A0A2R8Y5C8|A0A2R8Y5C8_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0A3Q0KUE7|A0A3Q0KUE7_SCHMA	negative	neg_matched	probable	neg_matched	Schistosoma mansoni	6183	219	L05_medium_protein	fold_1	tr|A0A3Q0KUE7|A0A3Q0KUE7_SCHMA	OTHER_RARE	Schistosoma	matched_negative
+tr|A0A3Q1LSE8|A0A3Q1LSE8_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	25	L02_short_peptide	fold_5	tr|A0A3Q1LSE8|A0A3Q1LSE8_BOVIN	genus:Bos	Bos	matched_negative
+tr|A0A3Q1LW22|A0A3Q1LW22_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	400	L05_medium_protein	fold_4	tr|A0A3Q1LW22|A0A3Q1LW22_BOVIN	genus:Bos	Bos	matched_negative
+tr|A0A3Q1LWV1|A0A3Q1LWV1_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	985	L06_long_protein	fold_3	tr|A0A3Q1LWV1|A0A3Q1LWV1_BOVIN	OTHER_RARE	Felispumavirus	matched_negative
+tr|A0A3Q1LXR1|A0A3Q1LXR1_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	44	L03_long_peptide	fold_2	tr|A0A3Q1LXR1|A0A3Q1LXR1_BOVIN	genus:Bos	Bos	matched_negative
+tr|A0A3Q1MB76|A0A3Q1MB76_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	31	L03_long_peptide	fold_4	tr|A0A3Q1MB76|A0A3Q1MB76_BOVIN	genus:Bos	Bos	matched_negative
+tr|A0A3Q1MGZ2|A0A3Q1MGZ2_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	1668	L06_long_protein	fold_1	tr|A0A3Q1MGZ2|A0A3Q1MGZ2_BOVIN	genus:Bos	Bos	matched_negative
+tr|A0A494C0K4|A0A494C0K4_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	459	L06_long_protein	fold_1	tr|A0A494C0K4|A0A494C0K4_HUMAN	OTHER_RARE	Tetronarce	matched_negative
+tr|A0A5F9ZI70|A0A5F9ZI70_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	262	L05_medium_protein	fold_2	tr|A0A5F9ZI70|A0A5F9ZI70_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0A669KBA5|A0A669KBA5_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	20	L02_short_peptide	fold_4	tr|A0A669KBA5|A0A669KBA5_HUMAN	OTHER_RARE	Deltaretrovirus	matched_negative
+tr|A0A6Q8PGZ3|A0A6Q8PGZ3_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	303	L05_medium_protein	fold_2	tr|A0A6Q8PGZ3|A0A6Q8PGZ3_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0A8I5KV07|A0A8I5KV07_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	250	L05_medium_protein	fold_5	tr|A0A8I5KV07|A0A8I5KV07_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0A8I5ZL56|A0A8I5ZL56_RAT	negative	neg_matched	probable	neg_matched	Rattus norvegicus	10116	276	L05_medium_protein	fold_3	tr|A0A8I5ZL56|A0A8I5ZL56_RAT	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|A0A8I5ZZD3|A0A8I5ZZD3_RAT	negative	neg_matched	probable	neg_matched	Rattus norvegicus	10116	1423	L06_long_protein	fold_2	tr|A0A8I5ZZD3|A0A8I5ZZD3_RAT	OTHER_RARE	Rattus	matched_negative
+tr|A0A8I6A1A3|A0A8I6A1A3_RAT	negative	neg_matched	probable	neg_matched	Rattus norvegicus	10116	3008	L06_long_protein	fold_5	tr|A0A8V0Y0J1|A0A8V0Y0J1_CHICK	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|A0A8V0Y0J1|A0A8V0Y0J1_CHICK	negative	neg_matched	probable	neg_matched	Gallus gallus	9031	3013	L06_long_protein	fold_5	tr|A0A8V0Y0J1|A0A8V0Y0J1_CHICK	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|A0A8V0YIZ2|A0A8V0YIZ2_CHICK	negative	neg_matched	probable	neg_matched	Gallus gallus	9031	148	L04_short_protein	fold_4	tr|A0A8V0YIZ2|A0A8V0YIZ2_CHICK	OTHER_RARE	Gallus	matched_negative
+tr|A0A8V0YX24|A0A8V0YX24_CHICK	negative	neg_matched	probable	neg_matched	Gallus gallus	9031	118	L04_short_protein	fold_5	tr|A0A8V0YX24|A0A8V0YX24_CHICK	OTHER_RARE	Gallus	matched_negative
+tr|A0A8V0ZIE8|A0A8V0ZIE8_CHICK	negative	neg_matched	probable	neg_matched	Gallus gallus	9031	111	L04_short_protein	fold_4	tr|A0A8V0ZIE8|A0A8V0ZIE8_CHICK	OTHER_RARE	Gallus	matched_negative
+tr|A0A8V0ZVH9|A0A8V0ZVH9_CHICK	negative	neg_matched	probable	neg_matched	Gallus gallus	9031	487	L06_long_protein	fold_2	tr|A0A8V0ZVH9|A0A8V0ZVH9_CHICK	OTHER_RARE	Tetronarce	matched_negative
+tr|A0A8W8MZ14|A0A8W8MZ14_MAGGI	negative	neg_matched	probable	neg_matched	Magallana gigas	29159	275	L05_medium_protein	fold_1	tr|A0A8W8MZ14|A0A8W8MZ14_MAGGI	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|A0A8W8NPT3|A0A8W8NPT3_MAGGI	negative	neg_matched	probable	neg_matched	Magallana gigas	29159	177	L05_medium_protein	fold_4	tr|A0A8W8NPT3|A0A8W8NPT3_MAGGI	OTHER_RARE	Magallana	matched_negative
+tr|A0A994J5X6|A0A994J5X6_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	191	L05_medium_protein	fold_5	tr|A0A994J5X6|A0A994J5X6_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0AA82N841|A0AA82N841_SCHMA	negative	neg_matched	probable	neg_matched	Schistosoma mansoni	6183	32	L03_long_peptide	fold_5	tr|A0AA82N841|A0AA82N841_SCHMA	OTHER_RARE	Schistosoma	matched_negative
+tr|A0AAA9S3K7|A0AAA9S3K7_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	128	L04_short_protein	fold_1	tr|A0AAA9S3K7|A0AAA9S3K7_BOVIN	genus:Bos	Bos	matched_negative
+tr|A0AAA9SLK5|A0AAA9SLK5_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	21	L02_short_peptide	fold_4	tr|A0AAA9SLK5|A0AAA9SLK5_BOVIN	genus:Bos	Bos	matched_negative
+tr|A0AAA9SYG8|A0AAA9SYG8_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	507	L06_long_protein	fold_1	tr|A0AAA9SYG8|A0AAA9SYG8_BOVIN	genus:Bos	Bos	matched_negative
+tr|A0AAA9SZB7|A0AAA9SZB7_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	1359	L06_long_protein	fold_3	tr|A0AAA9SZB7|A0AAA9SZB7_BOVIN	genus:Bos	Bos	matched_negative
+tr|A0AAA9T672|A0AAA9T672_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	170	L05_medium_protein	fold_4	tr|A0AAA9T672|A0AAA9T672_BOVIN	genus:Bos	Bos	matched_negative
+tr|A0AAA9TUG0|A0AAA9TUG0_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	43	L03_long_peptide	fold_5	tr|A0AAA9TUG0|A0AAA9TUG0_BOVIN	genus:Bos	Bos	matched_negative
+tr|A0AAA9U080|A0AAA9U080_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	49	L03_long_peptide	fold_5	tr|A0AAA9U080|A0AAA9U080_BOVIN	genus:Bos	Bos	matched_negative
+tr|A0ABI0NP82|A0ABI0NP82_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	43	L03_long_peptide	fold_2	tr|A0ABI0NP82|A0ABI0NP82_BOVIN	genus:Bos	Bos	matched_negative
+tr|A0ABI0P1D4|A0ABI0P1D4_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	35	L03_long_peptide	fold_4	tr|A0ABI0P1D4|A0ABI0P1D4_BOVIN	genus:Bos	Bos	matched_negative
+tr|A0ACI8PLS2|A0ACI8PLS2_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	931	L06_long_protein	fold_4	tr|A0ACI8PLS2|A0ACI8PLS2_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8Q083|A0ACI8Q083_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	528	L06_long_protein	fold_4	tr|A0ACI8Q083|A0ACI8Q083_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8QI74|A0ACI8QI74_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	294	L05_medium_protein	fold_1	tr|A0ACI8QI74|A0ACI8QI74_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8QK43|A0ACI8QK43_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	218	L05_medium_protein	fold_4	tr|A0ACI8QK43|A0ACI8QK43_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8QKE0|A0ACI8QKE0_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	343	L05_medium_protein	fold_3	tr|A0ACI8QKE0|A0ACI8QKE0_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8QNU9|A0ACI8QNU9_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	1421	L06_long_protein	fold_2	tr|A0ACI8QNU9|A0ACI8QNU9_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8QPL3|A0ACI8QPL3_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	262	L05_medium_protein	fold_2	tr|A0ACI8QPL3|A0ACI8QPL3_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8QUK5|A0ACI8QUK5_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	1169	L06_long_protein	fold_4	tr|A0ACI8QUK5|A0ACI8QUK5_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8RCL1|A0ACI8RCL1_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	224	L05_medium_protein	fold_4	tr|A0ACI8RCL1|A0ACI8RCL1_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8RQQ1|A0ACI8RQQ1_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	650	L06_long_protein	fold_1	tr|A0ACI8RQQ1|A0ACI8RQQ1_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8RWW5|A0ACI8RWW5_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	807	L06_long_protein	fold_3	tr|A0ACI8RWW5|A0ACI8RWW5_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8RX62|A0ACI8RX62_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	496	L06_long_protein	fold_5	tr|A0ACI8RX62|A0ACI8RX62_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8RX70|A0ACI8RX70_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	171	L05_medium_protein	fold_3	tr|A0ACI8RX70|A0ACI8RX70_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8S275|A0ACI8S275_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	41	L03_long_peptide	fold_1	tr|A0ACI8S275|A0ACI8S275_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8SND1|A0ACI8SND1_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	483	L06_long_protein	fold_5	tr|A0ACI8SND1|A0ACI8SND1_HUMAN	OTHER_RARE	Deltaretrovirus	matched_negative
+tr|A0ACI8T3K9|A0ACI8T3K9_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	369	L05_medium_protein	fold_4	tr|A0ACI8T3K9|A0ACI8T3K9_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8T743|A0ACI8T743_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	637	L06_long_protein	fold_4	tr|A0ACI8T743|A0ACI8T743_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8TGM9|A0ACI8TGM9_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	1040	L06_long_protein	fold_5	tr|A0ACI8TGM9|A0ACI8TGM9_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8TQC0|A0ACI8TQC0_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	494	L06_long_protein	fold_5	tr|A0ACI8TQC0|A0ACI8TQC0_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8TXM1|A0ACI8TXM1_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	919	L06_long_protein	fold_2	tr|A0ACI8TXM1|A0ACI8TXM1_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8TZ02|A0ACI8TZ02_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	221	L05_medium_protein	fold_3	tr|A0ACI8TZ02|A0ACI8TZ02_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8U8U4|A0ACI8U8U4_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	474	L06_long_protein	fold_2	tr|A0ACI8U8U4|A0ACI8U8U4_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8UDQ1|A0ACI8UDQ1_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	305	L05_medium_protein	fold_3	tr|A0ACI8UDQ1|A0ACI8UDQ1_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8UPJ8|A0ACI8UPJ8_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	455	L06_long_protein	fold_5	tr|A0ACI8UPJ8|A0ACI8UPJ8_HUMAN	genus:Homo	Homo	matched_negative
+tr|A0ACI8VN74|A0ACI8VN74_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	703	L06_long_protein	fold_1	tr|A0ACI8VN74|A0ACI8VN74_HUMAN	genus:Homo	Homo	matched_negative
+tr|C0H4Z1|C0H4Z1_PLAF7	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate 3D7)	36329	2216	L06_long_protein	fold_2	tr|C0H4Z1|C0H4Z1_PLAF7	OTHER_RARE	Enterovirus	matched_negative
+tr|C9JED2|C9JED2_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	173	L05_medium_protein	fold_2	tr|C9JED2|C9JED2_HUMAN	genus:Homo	Homo	matched_negative
+tr|D3YUM1|D3YUM1_MOUSE	negative	neg_matched	probable	neg_matched	Mus musculus	10090	455	L06_long_protein	fold_4	tr|D3YUM1|D3YUM1_MOUSE	genus:Mus	Mus	matched_negative
+tr|D3ZFK9|D3ZFK9_RAT	negative	neg_matched	probable	neg_matched	Rattus norvegicus	10116	459	L06_long_protein	fold_4	tr|D3ZFK9|D3ZFK9_RAT	OTHER_RARE	Rattus	matched_negative
+tr|D3ZJX6|D3ZJX6_RAT	negative	neg_matched	probable	neg_matched	Rattus norvegicus	10116	506	L06_long_protein	fold_5	tr|D3ZJX6|D3ZJX6_RAT	OTHER_RARE	Tetronarce	matched_negative
+tr|D3ZYA2|D3ZYA2_RAT	negative	neg_matched	probable	neg_matched	Rattus norvegicus	10116	534	L06_long_protein	fold_2	tr|D3ZYA2|D3ZYA2_RAT	OTHER_RARE	Rattus	matched_negative
+tr|D3ZZK8|D3ZZK8_RAT	negative	neg_matched	probable	neg_matched	Rattus norvegicus	10116	258	L05_medium_protein	fold_5	tr|D3ZZK8|D3ZZK8_RAT	OTHER_RARE	Erbovirus	matched_negative
+tr|D6RFZ2|D6RFZ2_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	419	L06_long_protein	fold_5	tr|D6RFZ2|D6RFZ2_HUMAN	genus:Homo	Homo	matched_negative
+tr|E0CYT7|E0CYT7_MOUSE	negative	neg_matched	probable	neg_matched	Mus musculus	10090	203	L05_medium_protein	fold_1	tr|E0CYT7|E0CYT7_MOUSE	genus:Mus	Mus	matched_negative
+tr|E1B860|E1B860_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	1457	L06_long_protein	fold_3	tr|E1B860|E1B860_BOVIN	genus:Bos	Bos	matched_negative
+tr|E1BKN2|E1BKN2_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	1358	L06_long_protein	fold_2	tr|E1BKN2|E1BKN2_BOVIN	genus:Bos	Bos	matched_negative
+tr|E5RGQ8|E5RGQ8_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	98	L04_short_protein	fold_5	tr|E5RGQ8|E5RGQ8_HUMAN	genus:Homo	Homo	matched_negative
+tr|E5RIM8|E5RIM8_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	35	L03_long_peptide	fold_2	tr|E5RIM8|E5RIM8_HUMAN	genus:Homo	Homo	matched_negative
+tr|E5RIP5|E5RIP5_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	45	L03_long_peptide	fold_4	tr|E5RIP5|E5RIP5_HUMAN	genus:Homo	Homo	matched_negative
+tr|E5RJQ2|E5RJQ2_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	132	L04_short_protein	fold_3	tr|E5RJQ2|E5RJQ2_HUMAN	genus:Homo	Homo	matched_negative
+tr|E9QLG3|E9QLG3_MOUSE	negative	neg_matched	probable	neg_matched	Mus musculus	10090	3042	L06_long_protein	fold_1	tr|E9QLG3|E9QLG3_MOUSE	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|F6R269|F6R269_BOVIN	negative	neg_matched	probable	neg_matched	Bos taurus	9913	354	L05_medium_protein	fold_1	tr|F6R269|F6R269_BOVIN	genus:Bos	Bos	matched_negative
+tr|F6XC48|F6XC48_MOUSE	negative	neg_matched	probable	neg_matched	Mus musculus	10090	206	L05_medium_protein	fold_3	tr|F6XC48|F6XC48_MOUSE	genus:Mus	Mus	matched_negative
+tr|F7CFT8|F7CFT8_MOUSE	negative	neg_matched	probable	neg_matched	Mus musculus	10090	211	L05_medium_protein	fold_2	tr|F7CFT8|F7CFT8_MOUSE	genus:Mus	Mus	matched_negative
+tr|G4VM90|G4VM90_SCHMA	negative	neg_matched	probable	neg_matched	Schistosoma mansoni	6183	217	L05_medium_protein	fold_4	tr|G4VM90|G4VM90_SCHMA	OTHER_RARE	Schistosoma	matched_negative
+tr|H0V1Z4|H0V1Z4_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	3013	L06_long_protein	fold_1	tr|H0V1Z4|H0V1Z4_CAVPO	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|H0VF17|H0VF17_CAVPO	negative	neg_matched	probable	neg_matched	Cavia porcellus	10141	3045	L06_long_protein	fold_3	tr|H0VF17|H0VF17_CAVPO	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|H0Y4K0|H0Y4K0_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	99	L04_short_protein	fold_1	tr|H0Y4K0|H0Y4K0_HUMAN	genus:Homo	Homo	matched_negative
+tr|H0YB54|H0YB54_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	22	L02_short_peptide	fold_4	tr|H0YB54|H0YB54_HUMAN	genus:Homo	Homo	matched_negative
+tr|H0YGN0|H0YGN0_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	107	L04_short_protein	fold_3	tr|H0YGN0|H0YGN0_HUMAN	genus:Homo	Homo	matched_negative
+tr|H0YJR1|H0YJR1_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	17	L02_short_peptide	fold_3	tr|H0YJR1|H0YJR1_HUMAN	OTHER_RARE	Deltaretrovirus	matched_negative
+tr|H0YK43|H0YK43_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	19	L02_short_peptide	fold_1	tr|H0YK43|H0YK43_HUMAN	genus:Homo	Homo	matched_negative
+tr|H3BPR5|H3BPR5_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	40	L03_long_peptide	fold_5	tr|H3BPR5|H3BPR5_HUMAN	genus:Homo	Homo	matched_negative
+tr|H3BR97|H3BR97_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	27	L02_short_peptide	fold_2	tr|H3BR97|H3BR97_HUMAN	OTHER_RARE	NA	matched_negative
+tr|H3BRE5|H3BRE5_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	40	L03_long_peptide	fold_2	tr|H3BRE5|H3BRE5_HUMAN	genus:Homo	Homo	matched_negative
+tr|H7C5G8|H7C5G8_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	186	L05_medium_protein	fold_5	tr|H7C5G8|H7C5G8_HUMAN	genus:Homo	Homo	matched_negative
+tr|I1J5P4|I1J5P4_SOYBN	negative	neg_matched	probable	neg_matched	Glycine max	3847	450	L06_long_protein	fold_4	tr|I1J5P4|I1J5P4_SOYBN	OTHER_RARE	Glycine	matched_negative
+tr|I1JHD9|I1JHD9_SOYBN	negative	neg_matched	probable	neg_matched	Glycine max	3847	485	L06_long_protein	fold_3	tr|I1JHD9|I1JHD9_SOYBN	OTHER_RARE	Deltaretrovirus	matched_negative
+tr|I1K0S2|I1K0S2_SOYBN	negative	neg_matched	probable	neg_matched	Glycine max	3847	630	L06_long_protein	fold_3	tr|I1K0S2|I1K0S2_SOYBN	OTHER_RARE	Glycine	matched_negative
+tr|I1MNM6|I1MNM6_SOYBN	negative	neg_matched	probable	neg_matched	Glycine max	3847	438	L06_long_protein	fold_4	tr|I1MNM6|I1MNM6_SOYBN	OTHER_RARE	Glycine	matched_negative
+tr|J3KRL3|J3KRL3_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	32	L03_long_peptide	fold_1	tr|J3KRL3|J3KRL3_HUMAN	genus:Homo	Homo	matched_negative
+tr|K7ESP5|K7ESP5_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	213	L05_medium_protein	fold_1	tr|K7ESP5|K7ESP5_HUMAN	genus:Homo	Homo	matched_negative
+tr|K7LCY1|K7LCY1_SOYBN	negative	neg_matched	probable	neg_matched	Glycine max	3847	523	L06_long_protein	fold_4	tr|K7LCY1|K7LCY1_SOYBN	OTHER_RARE	Respirovirus	matched_negative
+tr|O97292|O97292_PLAF7	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate 3D7)	36329	2706	L06_long_protein	fold_2	tr|O97292|O97292_PLAF7	genus:Plasmodium	Plasmodium	matched_negative
+tr|Q5L4J7|Q5L4J7_SENDN	negative	neg_matched	probable	neg_matched	Sendai virus (strain Nagoya)	317654	348	L05_medium_protein	fold_4	tr|Q5L4J7|Q5L4J7_SENDN	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|Q91492|Q91492_TETCF	negative	neg_matched	probable	neg_matched	Tetronarce californica	7787	488	L06_long_protein	fold_4	tr|Q91492|Q91492_TETCF	OTHER_RARE	Tetronarce	matched_negative
+tr|R4GMU3|R4GMU3_HUMAN	negative	neg_matched	probable	neg_matched	Homo sapiens	9606	43	L03_long_peptide	fold_5	tr|R4GMU3|R4GMU3_HUMAN	genus:Homo	Homo	matched_negative
+tr|S4R2R1|S4R2R1_MOUSE	negative	neg_matched	probable	neg_matched	Mus musculus	10090	176	L05_medium_protein	fold_2	tr|S4R2R1|S4R2R1_MOUSE	genus:Mus	Mus	matched_negative
+tr|V4YIG7|V4YIG7_TOXGV	negative	neg_matched	probable	neg_matched	Toxoplasma gondii (strain ATCC 50861 / VEG)	432359	340	L05_medium_protein	fold_2	tr|V4YIG7|V4YIG7_TOXGV	OTHER_RARE	Toxoplasma	matched_negative
+tr|W7JLW6|W7JLW6_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	444	L06_long_protein	fold_1	tr|W7JLW6|W7JLW6_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7JPW4|W7JPW4_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	3061	L06_long_protein	fold_2	tr|W7JPW4|W7JPW4_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7JRB0|W7JRB0_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	2704	L06_long_protein	fold_3	tr|W7K661|W7K661_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7JT20|W7JT20_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	317	L05_medium_protein	fold_2	tr|W7JT20|W7JT20_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7JV33|W7JV33_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	628	L06_long_protein	fold_5	tr|W7JV33|W7JV33_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7JYI6|W7JYI6_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	169	L05_medium_protein	fold_1	tr|W7JYI6|W7JYI6_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7K661|W7K661_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	3014	L06_long_protein	fold_3	tr|W7K661|W7K661_PLAFO	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|W7K7J4|W7K7J4_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	2565	L06_long_protein	fold_3	tr|W7K7J4|W7K7J4_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
+tr|W7K9D3|W7K9D3_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	3012	L06_long_protein	fold_1	tr|W7K9D3|W7K9D3_PLAFO	genus:Hepacivirus	Hepacivirus	matched_negative
+tr|W7KDN8|W7KDN8_PLAFO	negative	neg_matched	probable	neg_matched	Plasmodium falciparum (isolate NF54)	5843	32	L03_long_peptide	fold_5	tr|W7KDN8|W7KDN8_PLAFO	genus:Plasmodium	Plasmodium	matched_negative
